@@ -1,57 +1,4413 @@
 {
  "synced": "2026-11-23",
  "stats": {
-  "bands": 10,
-  "liked": 10,
-  "releases": 108,
-  "heard": 19,
+  "bands": 16,
+  "liked": 16,
+  "releases": 145,
+  "heard": 32,
   "countries": [
    "墨西哥",
    "日本",
+   "柬埔寨",
    "法国",
    "美国"
   ],
   "newest": {
-   "name": "The Electric Prunes",
-   "id": "the-electric-prunes",
+   "name": "Pan Ron",
+   "id": "pan-ron",
    "added": "2026-11-23"
   }
  },
  "timeline": {
-  "start": 1960,
+  "start": 1950,
   "end": 2027,
   "ticks": [
    {
-    "year": 1960,
+    "year": 1950,
     "at": 0.0
    },
    {
+    "year": 1960,
+    "at": 12.99
+   },
+   {
     "year": 1970,
-    "at": 14.93
+    "at": 25.97
    },
    {
     "year": 1980,
-    "at": 29.85
+    "at": 38.96
    },
    {
     "year": 1990,
-    "at": 44.78
+    "at": 51.95
    },
    {
     "year": 2000,
-    "at": 59.7
+    "at": 64.94
    },
    {
     "year": 2010,
-    "at": 74.63
+    "at": 77.92
    },
    {
     "year": 2020,
-    "at": 89.55
+    "at": 90.91
    }
   ]
  },
  "bands": [
+  {
+   "id": "sinn-sisamouth",
+   "name": "Sinn Sisamouth",
+   "aliases": [
+    "ស៊ីន ស៊ីសាមុត",
+    "Sin Sisamuth"
+   ],
+   "country": "柬埔寨",
+   "city": "金边",
+   "where": "金边，柬埔寨",
+   "formed": 1953,
+   "ended": 1975,
+   "years": "1953–1975",
+   "status": "like",
+   "status_label": "喜欢",
+   "note": "听过《Cambodian Rocks》和《Cambodian Nuggets》。\n柬埔寨五十到七十年代最重要的歌手和词曲作者，常被叫作“高棉音乐之王”或“柬埔寨的猫王”。出生在东北部的上丁省，在金边读医科时开始在国家电台唱歌。从传统高棉音乐和抒情歌起步，后来唱拉丁爵士、恰恰，再到用摇滚乐队伴奏的迷幻摇滚，还把不少西方歌曲换上高棉语歌词。和 Ros Serey Sothea、Pen Ran 的对唱最有名。确认出自他手的歌就超过一千首。\n日期都不确定：生日一般记作 1933 年 8 月 23 日，也有 1932、1935 年的说法；起始年 1953 取的是他大约进国家电台的时间。1975 年红色高棉进城后他失踪，普遍认为死于红色高棉统治时期，有证词说是 1976 年被处决，但从未证实，遗骸也没有找到，所以结束年记作 1975。",
+   "added": "2026-11-23",
+   "genres": [
+    "高棉流行",
+    "迷幻摇滚",
+    "车库摇滚",
+    "抒情歌",
+    "拉丁爵士",
+    "恰恰"
+   ],
+   "dims": [
+    {
+     "key": "genres",
+     "label": "类型",
+     "values": [
+      "高棉流行",
+      "迷幻摇滚",
+      "车库摇滚",
+      "抒情歌",
+      "拉丁爵士",
+      "恰恰"
+     ]
+    },
+    {
+     "key": "scenes",
+     "label": "场景与运动",
+     "values": [
+      "柬埔寨六七十年代摇滚"
+     ]
+    },
+    {
+     "key": "labels",
+     "label": "厂牌",
+     "values": [
+      "Chan Chhaya"
+     ]
+    },
+    {
+     "key": "members",
+     "label": "成员",
+     "values": [
+      "Sinn Sisamouth"
+     ]
+    },
+    {
+     "key": "influences",
+     "label": "受谁影响",
+     "values": [
+      "Baksey Cham Krong"
+     ]
+    },
+    {
+     "key": "sound",
+     "label": "声音",
+     "values": [
+      "低吟唱腔",
+      "男女对唱",
+      "摇滚乐队伴奏",
+      "fuzz 吉他"
+     ]
+    },
+    {
+     "key": "moods",
+     "label": "气质",
+     "values": [
+      "深情",
+      "忧郁",
+      "欢快"
+     ]
+    },
+    {
+     "key": "themes",
+     "label": "主题与文化关联",
+     "values": [
+      "爱情",
+      "柬埔寨风景",
+      "爱国歌曲"
+     ]
+    },
+    {
+     "key": "languages",
+     "label": "语言",
+     "values": [
+      "高棉语"
+     ]
+    },
+    {
+     "key": "x:翻唱过",
+     "label": "翻唱过",
+     "values": [
+      "Santana",
+      "The Beatles",
+      "Procol Harum",
+      "The Searchers"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "/images/music/05682093de2d1121ec6b61af5240bfbe.webp",
+    "width": 216,
+    "height": 337
+   },
+   "photo_credit": "1965 年美国新闻署（USIA）影片《Royal Ballet of Cambodia》的画面截图（裁切版），公有领域，Wikimedia Commons：File:Sinn Sisamouth (cropped).jpg",
+   "heard": 2,
+   "strip": {
+    "first": 1953,
+    "last": 2026,
+    "width": 640,
+    "pad": 14,
+    "dots": [
+     {
+      "x": 374.5,
+      "y": 37,
+      "year": 1996,
+      "title": "Cambodian Rocks",
+      "heard": true
+     },
+     {
+      "x": 433.2,
+      "y": 37,
+      "year": 2003,
+      "title": "Music from the Motion Picture City of Ghosts",
+      "heard": false
+     },
+     {
+      "x": 533.8,
+      "y": 37,
+      "year": 2015,
+      "title": "Don't Think I've Forgotten: Cambodia's Lost Rock and Roll",
+      "heard": false
+     },
+     {
+      "x": 567.3,
+      "y": 37,
+      "year": 2019,
+      "title": "Cambodian Nuggets",
+      "heard": true
+     },
+     {
+      "x": 626.0,
+      "y": 37,
+      "year": 2026,
+      "title": "Pous Meas Vol. 3",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 27,
+      "year": 2026,
+      "title": "Chett Chit Kbot / Nov Tae Brathna",
+      "heard": false
+     }
+    ]
+   },
+   "releases": [
+    {
+     "title": "Cambodian Rocks",
+     "year": 1996,
+     "kind": "合集",
+     "note": "Parallel World 发行的合集，黑胶版 13 首，后来的 CD 版 22 首。发行时不署任何歌名和歌手，后来靠网友一起才全部认出来。他独唱的是第 5 首（改编自 Santana 的〈Black Magic Woman〉）和第 12 首；第 11 首和 Ros Sereysothea、Pan Ron、Dara Jamchan 合唱，第 21 首和 Meas Samon、Yol Aularong 合唱。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/1ed23ac3e2d77c6efa7b7bb7a547cb57.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Srolanh Srey Touch (I Love Petite Girls)",
+      "Maok Pi Naok (Where Are You From?)",
+      "Phneit Oun Mean Evey (What Are Your Eyes Made Of?)",
+      "Komlos Teng Bey (Three Gentlemen)"
+     ],
+     "stories": [
+      {
+       "index": 5,
+       "title": "Pen Ran 靠和他对唱成了明星"
+      },
+      {
+       "index": 7,
+       "title": "把 Santana 改成〈Srolanh Srey Touch〉"
+      }
+     ]
+    },
+    {
+     "title": "Music from the Motion Picture City of Ghosts",
+     "year": 2003,
+     "kind": "原声",
+     "note": "Matt Dillon 导演的电影《City of Ghosts》的原声，Lakeshore Records 发行。维基百科说里面有 Sinn Sisamouth、Pen Ran、Ros Serey Sothea 等人的歌，这是继《Cambodian Rocks》之后西方听众接触他的又一个入口。具体曲目我没有查到。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/dbb7b30613d0e650165a3e666f1b5add.webp",
+      "width": 317,
+      "height": 314
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Don't Think I've Forgotten: Cambodia's Lost Rock and Roll",
+     "year": 2015,
+     "kind": "原声",
+     "note": "同名纪录片的原声，Dust-to-Digital 发行，20 首都是没有经过翻混的原始录音，很多是从极少见的黑胶上修复的。他的歌有 5 首，其中〈Thevary My Love〉是和 Ros Serey Sothea 的对唱（1972），片名曲〈Don't Think I've Forgotten〉标为 1974 年。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/5ea04e70a1e4142d22d3f693ff38f568.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Under the Sound of the Rain",
+      "Dance A Go Go",
+      "Thevary My Love",
+      "Navy A Go Go",
+      "Don't Think I've Forgotten"
+     ],
+     "stories": [
+      {
+       "index": 9,
+       "title": "纪录片的名字来自他的一首歌"
+      }
+     ]
+    },
+    {
+     "title": "Cambodian Nuggets",
+     "year": 2019,
+     "kind": "合集",
+     "note": "Akenaton Records 的 12 首黑胶合集（AKENAT 002LP），只压了 500 张。他的歌是第 7 首〈Navy A Go Go〉，这首也收在《Don't Think I've Forgotten》的原声里。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6bd906c179c4dad7d4d30499088bfb1e.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Navy A Go Go"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Pous Meas Vol. 3",
+     "year": 2026,
+     "kind": "合集",
+     "note": "柬埔寨老音乐档案馆（CVMA）在 Bandcamp 上数字重发的一盘老卡带。按 CVMA 的介绍，这是“Pous Meas”（金蛇）卡带系列第 1 到 5 辑里卖得最好的一辑。17 首里有 10 首是他唱的，有独唱，也有和 Pen Ran、Ros Sereysothea 的对唱。原卡带的年份页面上没有写。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/bc68cf530138b4a6572c69daa5bc90dd.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Tov Leng Bun Pchum",
+      "Rey Meas Sdok Sdom",
+      "Yihub Pailin",
+      "Sunny Bondol Chet",
+      "Touk Thnoat",
+      "Sa'ob Bros Dek Ph'ieng",
+      "Lea Phoum Sek Sork",
+      "Lea Heuy Kolab Battambang",
+      "Ram Surprise Party",
+      "Sro'aem Khmao Ster"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Chett Chit Kbot / Nov Tae Brathna",
+     "year": 2026,
+     "kind": "单曲",
+     "note": "CVMA 数字重发的一张老单曲，原编号 Chan Chhaya C-7094，两面都是他独唱。年份是 Bandcamp 上的数字发行日期，原单曲哪年出的页面上没有写。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/b2e7cdb977f7c455ed377010b21c7aa2.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Chett Chit Kbot",
+      "Nov Tae Brathna"
+     ],
+     "stories": []
+    }
+   ],
+   "people": [
+    {
+     "name": "Sinn Sisamouth",
+     "role": "主唱、作曲、作词",
+     "years": "约 1953 到 1975",
+     "note": "生于上丁省，生日一般记作 1933 年 8 月 23 日，也有 1932、1935 年的说法。父亲 Sinn Leang 当过兵，也当过监狱看守。在金边读医科、当过护士，之后进国家电台唱歌。家人说他话很少，在大场面上会怯场、忘词。1975 年后失踪，死亡时间和地点都没有定论。",
+     "projects": [
+      {
+       "name": "Vong Phleng Preah Reach Troap（王室财政部古典乐团）",
+       "id": null
+      }
+     ],
+     "stories": [
+      {
+       "index": 0,
+       "title": "学医的人也能唱歌"
+      },
+      {
+       "index": 1,
+       "title": "从护士到电台歌手"
+      }
+     ]
+    },
+    {
+     "name": "Ros Serey Sothea",
+     "role": "对唱搭档",
+     "years": "1964 到 1975",
+     "note": "来自马德望。一般认为 Sinn Sisamouth 参与了把她带到国家电台的发掘，并教她识谱。两人合录了大量对唱，也一起唱电影插曲。她离婚后一度想放弃唱歌，是他劝她回到金边。《Cambodian Rocks》22 首里有 10 首是她唱的。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 4,
+       "title": "教 Ros Serey Sothea 识谱"
+      },
+      {
+       "index": 6,
+       "title": "电影插曲，和他自己拍的电影"
+      }
+     ]
+    },
+    {
+     "name": "Pen Ran",
+     "role": "对唱搭档",
+     "years": "1966 起",
+     "note": "也拼作 Pan Ron。1963 年就有热门歌，1966 年开始和 Sinn Sisamouth 一起录音后成了全国明星，也借着这些对唱转向摇滚。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 5,
+       "title": "Pen Ran 靠和他对唱成了明星"
+      }
+     ]
+    },
+    {
+     "name": "Voy Ho",
+     "role": "作词",
+     "years": "七十年代",
+     "note": "七十年代和 Sinn Sisamouth 合作频繁的作词人。《Cambodian Rocks》的第 11 首〈Maok Pi Naok〉和第 21 首〈Komlos Teng Bey〉都署他作曲。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Sisowath Kossamak",
+     "role": "王室赞助人",
+     "years": "五十年代",
+     "note": "西哈努克的母亲。Sinn Sisamouth 在国家电台唱歌时受到她的赏识，被请进她资助的王室财政部古典乐团，在王室招待会和国家典礼上演出。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 2,
+       "title": "王后请他进王室乐团"
+      }
+     ]
+    },
+    {
+     "name": "Keo Thorng Gnu",
+     "role": "妻子",
+     "years": "五十年代起",
+     "note": "他的表妹，两人是家里安排的婚姻，有四个孩子。名字的拼法各处不同，《柬埔寨日报》写作 Khav Thorng Nhot，《纽约时报》写作 Khao Thang Nhoth。她说他演出时她得在场帮他定神。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Sinn Chanchhaya",
+     "role": "儿子",
+     "years": "2015 年去世",
+     "note": "后来也在柬埔寨的电台当歌手，但说自己比不上父亲。2014 年和母亲一起从商务部接过父亲 73 首歌的版权，2015 年去世。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 8,
+       "title": "一本收了五百首歌的歌集"
+      },
+      {
+       "index": 12,
+       "title": "七十三首歌的版权回到家人手里"
+      }
+     ]
+    },
+    {
+     "name": "Sin Setsochhata",
+     "role": "孙女",
+     "years": "当代",
+     "note": "歌手、词曲作者，把柬埔寨老摇滚的元素和现代流行乐结合。在《纽约时报》2021 年的讣闻里讲了祖父的不少家事。",
+     "projects": [],
+     "stories": []
+    }
+   ],
+   "stories": [
+    {
+     "title": "学医的人也能唱歌",
+     "text": "一般认为他生于 1933 年 8 月 23 日，出生地是东北部的上丁省，也有资料写 1932 或 1935 年。据《纽约时报》2021 年补发的讣闻，父亲 Sinn Leang 当过监狱看守。他七八岁时搬到西部的马德望省，一位叔叔带他学弹高棉传统弦乐器，比如胡琴 tro khmer 和弹拨乐器 chapei。十七岁那年他到金边读医科，打算当护士，但一直没放下音乐。孙女 Sin Setsochhata 说，他会给病人唱歌让他们放松，休息时坐在树下弹曼陀林。维基百科的说法略有出入：六七岁开始学琴，十六岁左右到金边。",
+     "year": 1933,
+     "source": "The New York Times（网页存档）",
+     "person": "Sinn Sisamouth",
+     "release": "",
+     "url": "https://web.archive.org/web/20251005230303/https://www.nytimes.com/2021/09/09/obituaries/overlooked-sinn-sisamouth.html"
+    },
+    {
+     "title": "从护士到电台歌手",
+     "text": "他从医科毕业，大约就在柬埔寨 1953 年脱离法国独立的时候。他先在金边一家医院当护士，不久被国家电台请去给电台乐队唱歌。差不多同一时期，他按家里的安排娶了表妹 Keo Thorng Gnu。五十年代中期，小提琴手 Hass Salan 写的抒情歌〈Violon Sneha〉让他在全国走红。人们把他的低吟比作 Nat King Cole，把他的台风比作 Frank Sinatra。",
+     "year": 1953,
+     "source": "Wikipedia",
+     "person": "Sinn Sisamouth",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Sinn_Sisamouth"
+    },
+    {
+     "title": "王后请他进王室乐团",
+     "text": "西哈努克当政时，政府各部常有自己的乐团或合唱团，在国家典礼和王室招待会上演出。西哈努克的母亲 Sisowath Kossamak 王后资助了王室财政部的古典乐团 Vong Phleng Preah Reach Troap，大约在 1957 年请年轻的 Sinn Sisamouth 加入，这是他第一份职业音乐工作。《纽约时报》的讣闻还写到，他早年跟着西哈努克组建的传统乐队去过印度、香港等地，台上穿笔挺的西装、打领结，头发往后梳。",
+     "year": 1957,
+     "source": "Wikipedia",
+     "person": "Sisowath Kossamak",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Cambodian_rock_(1960s%E2%80%931970s)"
+    },
+    {
+     "title": "被一支少年乐队带向摇滚",
+     "text": "1959 年，少年兄弟 Mol Kagnol 和 Mol Kamach 组了 Baksey Cham Krong，一般被看作柬埔寨第一支摇滚乐队，学的是 The Ventures、Chuck Berry 和 Cliff Richard 与 The Shadows。他们的走红，促使 Sinn Sisamouth 这些年纪大些的歌手在曲目里加进摇滚。到六十年代中期，他的歌里已经有迷幻摇滚和车库摇滚的成分；越战期间美军电台的广播，又把西方摇滚和灵魂乐带进了这一带。他找比自己年轻的摇滚乐手合作，给他们写歌，也让他们给自己伴奏。《Cambodian Rocks》的维基条目说，六十年代他独唱时用的是摇滚乐队，而不是传统的管乐伴奏。",
+     "year": 1959,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Cambodian_rock_(1960s%E2%80%931970s)"
+    },
+    {
+     "title": "教 Ros Serey Sothea 识谱",
+     "text": "Ros Serey Sothea 来自马德望，1963 年在一次地区歌唱比赛里拿了第一，之后跟着戏班在当地餐馆演唱。金边来的艺人把她的名字带回首都，1964 年她被请到国家电台唱歌，一般认为 Sinn Sisamouth 参与了这次发掘。到了金边，作曲家 Peou Sipho 带她和电台乐队排歌，Sinn Sisamouth 教她识谱，后来她成了他固定的对唱搭档。她离婚后一度回马德望不想再唱，也是他劝她回了金边。她出道的年份各处说法不一：她本人的维基条目写 1964 年，柬埔寨摇滚的条目写 1967 年；《纽约时报》说两人是在她十七岁时于国家电台认识的，之后合作了十多年。",
+     "year": 1964,
+     "source": "Wikipedia",
+     "person": "Ros Serey Sothea",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "Pen Ran 靠和他对唱成了明星",
+     "text": "Pen Ran 在 1963 年就有一首热门歌〈Phka Kabah〉（棉花），但她真正成为全国明星，是 1966 年开始和 Sinn Sisamouth 一起录音之后。她一边和他对唱，一边继续自己的独唱事业；柬埔寨摇滚的条目说，她从传统流行歌转向摇滚，也是借着这些对唱。在《Cambodian Rocks》上她的名字拼作 Pan Ron，第 11 首〈Maok Pi Naok〉就是她和 Sinn Sisamouth、Ros Sereysothea、Dara Jamchan 一起唱的。",
+     "year": 1966,
+     "source": "Wikipedia",
+     "person": "Pen Ran",
+     "release": "Cambodian Rocks",
+     "url": "https://en.wikipedia.org/wiki/Pen_Ran"
+    },
+    {
+     "title": "电影插曲，和他自己拍的电影",
+     "text": "1967 年，Ros Serey Sothea 第一次给电影唱插曲，就是和 Sinn Sisamouth 的对唱，用在电影《Leak Sinavong and Pream Kesor》里。后来他又给许多受欢迎的电影写歌，他的维基条目举了《Orn Euy Srey Orn》《Tep Sodachan》《Thavory Meas Bong》。他还自己拍过电影：Ros Serey Sothea 的条目写的是 1973 年的《The Unplanned Song》，她在片中第一次演主要角色，演一位歌手，两人还在放映前到各地影院现场演唱。《纽约时报》的讣闻则说这部片叫《Unexpected Song》，是他 1974 年编剧并导演的。两处的年份对不上。",
+     "year": 1967,
+     "source": "Wikipedia",
+     "person": "Ros Serey Sothea",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "把 Santana 改成〈Srolanh Srey Touch〉",
+     "text": "他常把西方的流行歌和摇滚歌换上高棉语歌词来唱。Santana 的〈Black Magic Woman〉成了〈Srolanh Srey Touch〉，英文合集译作“我爱娇小的女孩”；The Beatles 的〈Hey Jude〉、Procol Harum 的〈A Whiter Shade of Pale〉、The Searchers 的〈Love Potion No. 9〉也都有他的版本。到七十年代，他和作词人 Voy Ho 合作频繁，还把一些泰国歌曲改编进自己的曲目。1970 年高棉共和国成立后，他和其他歌手一样被要求录爱国歌曲，表态支持共和国对抗红色高棉。〈Srolanh Srey Touch〉后来成了《Cambodian Rocks》的第 5 首。",
+     "year": 1970,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "Cambodian Rocks",
+     "url": "https://en.wikipedia.org/wiki/Sinn_Sisamouth"
+    },
+    {
+     "title": "一本收了五百首歌的歌集",
+     "text": "他写歌极多，已经确认的就超过一千首，实际可能多得多。儿子 Sinn Chanchhaya 估计，父亲做职业音乐人的近二十年里，差不多每天写一首。1973 年，出版商 Kruorch Bunlyhe 出了一本《A Collection of Sentimental Songs》，收了他五百首歌。这些歌大多已经失传，留下来的也常被翻录贩卖，家里拿不到任何收益。",
+     "year": 1973,
+     "source": "Wikipedia",
+     "person": "Sinn Chanchhaya",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Sinn_Sisamouth"
+    },
+    {
+     "title": "纪录片的名字来自他的一首歌",
+     "text": "美国导演 John Pirozzi 在柬埔寨拍《City of Ghosts》时，有人给了他一张《Cambodian Rocks》，他由此开始追查唱片里的歌手。最后做成的纪录片叫《Don't Think I've Forgotten》（别以为我忘了），片名取自 Sinn Sisamouth 的一首歌。原声唱片把这首歌的年份标为 1974 年，作词作曲都是他自己。这首歌的高棉语原名，我没有查到。",
+     "year": 1974,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "Don't Think I've Forgotten: Cambodia's Lost Rock and Roll",
+     "url": "https://en.wikipedia.org/wiki/Don%27t_Think_I%27ve_Forgotten"
+    },
+    {
+     "title": "撤离金边之后",
+     "text": "1975 年 4 月 17 日，红色高棉把金边居民全部赶出城。纪录片里，女歌手 Sieng Vanthy 说，她、Sinn Sisamouth、Yol Aularong 和几家人一起被疏散到城郊，后来 Sinn Sisamouth 和 Yol Aularong 被命令回城，替红色高棉做事。他是否真的回了城，没有人知道，也可能被直接送进了监狱。像他这样受西方影响的名歌手，向来是红色高棉厌恶的对象，很可能一开始就被盯上。导演 Pirozzi 对 NPR 说，Sinn Sisamouth 和 Ros Serey Sothea 名气太大，根本藏不住身份。",
+     "year": 1975,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Sinn_Sisamouth"
+    },
+    {
+     "title": "一份证词，至今没有被证实",
+     "text": "他的结局没有定论，各种说法互相矛盾，儿子在纪录片里也说，很多人跟他讲过不同的版本。流传很广的一个故事说，他在行刑前请求再唱最后一首歌，想打动士兵，结果还是被枪杀；维基百科把它当作不可靠的传闻。2006 年，《Khmer Apsara》杂志登出前共和国士兵 Keo Chamnab 的长篇访谈。他说自己和 Sinn Sisamouth 一起关在 Prek Ta Duong 村的监狱，1976 年 11 月的一个傍晚，Sinn Sisamouth 和另外四五个犯人被点名带走处决，临走前抱了抱他，没有唱歌。家属认为这是最可信的说法，因为 Keo Chamnab 在共和国时期和他一起在军中演出过。《纽约时报》2021 年的讣闻则写到，家人根据儿子的调查认为他是在干拉省失踪的，也有人说他死在劳改营。他的遗骸始终没有找到。",
+     "year": 2006,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Sinn_Sisamouth"
+    },
+    {
+     "title": "七十三首歌的版权回到家人手里",
+     "text": "2014 年 12 月，柬埔寨商务部在一场仪式上，把 Sinn Sisamouth 73 首歌的知识产权交给了他 75 岁的遗孀和儿子 Sinn Chanchhaya，前提是家人拿出了这些歌由他创作的证据。部长说，以后谁要用这些歌都得经家人同意并付费，但没说怎么执行；报道指出，柬埔寨的知识产权保护实际上几乎不存在。Sinn Chanchhaya 当场唱了歌，说家里还会争取更多歌的权利。维基百科写的是家属拿到了“超过 180 首”歌的版权，和这篇报道的 73 首对不上。",
+     "year": 2014,
+     "source": "The Cambodia Daily",
+     "person": "Sinn Chanchhaya",
+     "release": "",
+     "url": "https://english.cambodiadaily.com/2014/12/18/sisamouths-family-awarded-copyright-for-73-songs/"
+    },
+    {
+     "title": "“既是猫王，也是辛纳屈”",
+     "text": "2015 年 4 月，花了十年做成的《Don't Think I've Forgotten》在纽约上映。导演 John Pirozzi 对 NPR 的 Robert Siegel 说，他觉得 Sinn Sisamouth 既是 Elvis Presley，也是 Frank Sinatra。NPR 的报道说，他至今仍被看作柬埔寨最伟大的歌手，是把西方风格改造给本国听众的人。Pirozzi 还提到，五十年代的金边已经有舞厅，Perry Como、Pat Boone、Sinatra 的唱片是留法回国的富家子弟带进来的；后来附近美军电台的广播，让更多普通人听到了西方音乐。",
+     "year": 2015,
+     "source": "NPR",
+     "person": "",
+     "release": "",
+     "url": "https://www.npr.org/2015/04/22/401020275/the-nearly-lost-story-of-cambodian-rock-n-roll"
+    }
+   ],
+   "shows": [],
+   "shows_checked": "",
+   "shows_source": "",
+   "links": [
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 29.0,
+     "reasons": [
+      "她最常合作的合唱搭档，《Cambodian Rocks》上也有他",
+      "他最重要的对唱搭档，一般认为是他把她带进了国家电台",
+      "同样来自柬埔寨",
+      "都是 高棉流行、迷幻摇滚、车库摇滚",
+      "同属 柬埔寨六七十年代摇滚",
+      "气质都偏 忧郁",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "都通向 Pen Ran、Yol Aularong、Huoy Meas、Mao Sareth"
+     ]
+    },
+    {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 23.5,
+     "reasons": [
+      "《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉的另一位歌手",
+      "和他一起唱《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉，1975 年和他一起被命令回城",
+      "同在金边",
+      "都是 迷幻摇滚、车库摇滚",
+      "同属 柬埔寨六七十年代摇滚",
+      "声音上都有 fuzz 吉他",
+      "都用高棉语演唱",
+      "都通向 Ros Serey Sothea、Meas Samon"
+     ]
+    },
+    {
+     "id": "huoy-meas",
+     "name": "Huoy Meas",
+     "score": 22.0,
+     "reasons": [
+      "〈Nuit de Sekong〉的词曲作者，也和她对唱过很多首",
+      "同时代的歌手和电台摇滚节目主持人，他的名气也没有盖过她",
+      "同样来自柬埔寨",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "声音上都有 男女对唱",
+      "气质都偏 忧郁",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "都通向 Pen Ran、Mao Sareth"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 21.5,
+     "reasons": [
+      "1966 年起的主要合唱搭档，CVMA 出过两人的合唱集",
+      "1966 年起和他对唱，借此成了全国明星",
+      "同样来自柬埔寨",
+      "都是 迷幻摇滚、车库摇滚、恰恰",
+      "同属 柬埔寨六七十年代摇滚",
+      "声音上都有 fuzz 吉他",
+      "都用高棉语演唱",
+      "都通向 Meas Samon"
+     ]
+    },
+    {
+     "id": "chhoun-malay",
+     "name": "Chhoun Malay",
+     "score": 18.0,
+     "reasons": [
+      "Wikipedia 说两人有直接合作，CVMA 重发过两人的合唱",
+      "同样来自柬埔寨",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "都通向 Ros Serey Sothea、Huoy Meas、Mao Sareth"
+     ]
+    },
+    {
+     "id": "the-electric-prunes",
+     "name": "The Electric Prunes",
+     "score": 5,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚",
+      "声音上都有 fuzz 吉他"
+     ]
+    },
+    {
+     "id": "yura-yura-teikoku",
+     "name": "ゆらゆら帝国（摇摆帝国）",
+     "score": 4,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚"
+     ]
+    },
+    {
+     "id": "sun-city-girls",
+     "name": "Sun City Girls",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "ogre-you-asshole",
+     "name": "Ogre You Asshole",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "maya-ongaku",
+     "name": "maya ongaku",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    }
+   ],
+   "leads": [
+    {
+     "name": "Meas Samon",
+     "why": "同样参与了《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉"
+    },
+    {
+     "name": "Baksey Cham Krong",
+     "why": "柬埔寨第一支摇滚乐队，他们的走红促使他在曲目里加进摇滚"
+    },
+    {
+     "name": "Mao Sareth",
+     "why": "最早的流行歌星之一，和他直接合作过"
+    },
+    {
+     "name": "Sin Setsochhata",
+     "why": "他的孙女，把柬埔寨老摇滚和现代流行乐结合起来"
+    }
+   ],
+   "timeline": {
+    "left": 3.9,
+    "width": 28.57,
+    "dots": [
+     {
+      "at": 3.9,
+      "year": 1953,
+      "title": "从护士到电台歌手"
+     },
+     {
+      "at": 9.09,
+      "year": 1957,
+      "title": "王后请他进王室乐团"
+     },
+     {
+      "at": 11.69,
+      "year": 1959,
+      "title": "被一支少年乐队带向摇滚"
+     },
+     {
+      "at": 18.18,
+      "year": 1964,
+      "title": "教 Ros Serey Sothea 识谱"
+     },
+     {
+      "at": 20.78,
+      "year": 1966,
+      "title": "Pen Ran 靠和他对唱成了明星"
+     },
+     {
+      "at": 22.08,
+      "year": 1967,
+      "title": "电影插曲，和他自己拍的电影"
+     },
+     {
+      "at": 25.97,
+      "year": 1970,
+      "title": "把 Santana 改成〈Srolanh Srey Touch〉"
+     },
+     {
+      "at": 29.87,
+      "year": 1973,
+      "title": "一本收了五百首歌的歌集"
+     },
+     {
+      "at": 31.17,
+      "year": 1974,
+      "title": "纪录片的名字来自他的一首歌"
+     },
+     {
+      "at": 32.47,
+      "year": 1975,
+      "title": "撤离金边之后"
+     },
+     {
+      "at": 72.73,
+      "year": 2006,
+      "title": "一份证词，至今没有被证实"
+     },
+     {
+      "at": 83.12,
+      "year": 2014,
+      "title": "七十三首歌的版权回到家人手里"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "“既是猫王，也是辛纳屈”"
+     }
+    ]
+   }
+  },
+  {
+   "id": "yol-aularong",
+   "name": "Yol Aularong",
+   "aliases": [
+    "យស អូឡារាំង",
+    "Yos Olarang"
+   ],
+   "country": "柬埔寨",
+   "city": "金边",
+   "where": "金边，柬埔寨",
+   "formed": 1960,
+   "ended": 1975,
+   "years": "1960–1975",
+   "status": "like",
+   "status_label": "喜欢",
+   "note": "听过《Cambodian Rocks》和《Cambodian Nuggets》两张合集。\nYol Aularong 是六七十年代金边摇滚圈的歌手兼吉他手，声音偏车库摇滚，歌词爱讽刺、爱调侃，常被叫作那个圈子的“坏小子”。\n他的生年没有可靠记录。1960 这个起点取自维基百科写的活跃期（1960 到 1975 年），并不确定。1975 年红色高棉撤空金边后他下落不明，一般推定死于随后几年，但没有确切的时间和地点，1975 只是他最后一次被人见到的年份。\n原版唱片几乎没有留下可靠目录，现在能听到的基本都来自后来的合集。Discogs 上有一张 Monorom Disque 出的七寸单曲（编号 MR-7707，年份不详），A 面是 Ros Serey Sothea，B 面是他的〈ណាវ៉ាន់នីគឺខ្ញុំ〉，大意是“我就是 Navany”。高棉文名字按维基百科和 Discogs 写作 យស អូឡារាំង。",
+   "added": "2026-11-23",
+   "genres": [
+    "车库摇滚",
+    "迷幻摇滚",
+    "灵魂乐",
+    "放克"
+   ],
+   "dims": [
+    {
+     "key": "genres",
+     "label": "类型",
+     "values": [
+      "车库摇滚",
+      "迷幻摇滚",
+      "灵魂乐",
+      "放克"
+     ]
+    },
+    {
+     "key": "scenes",
+     "label": "场景与运动",
+     "values": [
+      "柬埔寨六七十年代摇滚"
+     ]
+    },
+    {
+     "key": "labels",
+     "label": "厂牌",
+     "values": [
+      "Monorom Disque"
+     ]
+    },
+    {
+     "key": "members",
+     "label": "成员",
+     "values": [
+      "Yol Aularong"
+     ]
+    },
+    {
+     "key": "sound",
+     "label": "声音",
+     "values": [
+      "fuzz 吉他",
+      "失真吉他",
+      "go-go 风琴",
+      "混响"
+     ]
+    },
+    {
+     "key": "moods",
+     "label": "气质",
+     "values": [
+      "戏谑",
+      "叛逆",
+      "迷幻"
+     ]
+    },
+    {
+     "key": "themes",
+     "label": "主题与文化关联",
+     "values": [
+      "社会讽刺",
+      "日常生活",
+      "金边街头"
+     ]
+    },
+    {
+     "key": "languages",
+     "label": "语言",
+     "values": [
+      "高棉语"
+     ]
+    },
+    {
+     "key": "x:翻唱过",
+     "label": "翻唱过",
+     "values": [
+      "Them"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "/images/music/ae8917e98f84de5cd703deccff0ff4ac.webp",
+    "width": 305,
+    "height": 326
+   },
+   "photo_credit": "Yol Aularong 七十年代初演出的画面，取自纪录片《Don't Think I've Forgotten》用到的档案影像，原摄影者不详；非自由授权（英文维基百科按合理使用收录）：File:YolAularong_DTIF.jpg",
+   "heard": 2,
+   "strip": {
+    "first": 1960,
+    "last": 2019,
+    "width": 640,
+    "pad": 14,
+    "dots": [
+     {
+      "x": 387.4,
+      "y": 37,
+      "year": 1996,
+      "title": "Cambodian Rocks",
+      "heard": true
+     },
+     {
+      "x": 501.5,
+      "y": 37,
+      "year": 2007,
+      "title": "Yol Aularong：Rebel Soul Of Cambodian",
+      "heard": false
+     },
+     {
+      "x": 574.1,
+      "y": 37,
+      "year": 2014,
+      "title": "The Rough Guide To Psychedelic Cambodia",
+      "heard": false
+     },
+     {
+      "x": 584.5,
+      "y": 37,
+      "year": 2015,
+      "title": "Don't Think I've Forgotten: Cambodia's Lost Rock and Roll",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 37,
+      "year": 2019,
+      "title": "Cambodian Nuggets",
+      "heard": true
+     }
+    ]
+   },
+   "releases": [
+    {
+     "title": "Cambodian Rocks",
+     "year": 1996,
+     "kind": "合集",
+     "note": "纽约厂牌 Parallel World 出的合集，素材是 1994 年一位美国游客在暹粒买的磁带。黑胶 13 首，CD 扩到 22 首，发行时没有歌名也没有艺人名，后来才被听众逐首认出。Yol Aularong 在 CD 上出现四次：第 1、13 首独唱，第 4 首和 Liev Tuk 合唱，第 21 首和 Sinn Sisamouth、Meas Samon 同唱（未署名，Voy Ho 作曲）。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/1ed23ac3e2d77c6efa7b7bb7a547cb57.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Jeas Cyclo (Riding a Cyclo)",
+      "Sou Slarp Kroam Kombut Srey (Dying Under a Woman's Sword)",
+      "Yuvajon Kouge Jet (Broken Hearted Man)",
+      "Komlos Teng Bey (Three Gentlemen)"
+     ],
+     "stories": [
+      {
+       "index": 3,
+       "title": "〈Jeas Cyclo〉：写给三轮车的歌"
+      },
+      {
+       "index": 5,
+       "title": "无名合集里的四首歌"
+      },
+      {
+       "index": 7,
+       "title": "go-go 风琴加 fuzz 吉他的〈Gloria〉"
+      }
+     ]
+    },
+    {
+     "title": "Yol Aularong：Rebel Soul Of Cambodian",
+     "year": 2007,
+     "kind": "合集",
+     "note": "Discogs 上唯一一张以他为名的唱片：澳大利亚 Camera Obscura 的宣传用 CD（advance，编号 783641），标注 2007 年 11 月 18 日，十一首。我只查到这一条记录，没找到正式发行的消息，曲目也只有英文译名。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/ad67978a98e266182ac9d901bc423619.webp",
+      "width": 400,
+      "height": 394
+     },
+     "tracks": [
+      "Worry-Free Bachelor",
+      "I Am Navani",
+      "I Love Women",
+      "Broken-Hearted Man",
+      "Number One Bachelor",
+      "Don't Be Upset",
+      "Villa and Mercedes",
+      "Coffee Day",
+      "Whiskey",
+      "Sura",
+      "Jeas Cyclo"
+     ],
+     "stories": []
+    },
+    {
+     "title": "The Rough Guide To Psychedelic Cambodia",
+     "year": 2014,
+     "kind": "合集",
+     "note": "World Music Network 的 Rough Guide 系列，2014 年出 CD，2015 年唱片店日又出过限量 1200 张的黑胶。收了他的〈Cyclo〉，也就是〈Jeas Cyclo〉。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/1585954f248073248f8d7e04fa2c0c79.webp",
+      "width": 400,
+      "height": 362
+     },
+     "tracks": [
+      "Cyclo"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Don't Think I've Forgotten: Cambodia's Lost Rock and Roll",
+     "year": 2015,
+     "kind": "原声",
+     "note": "同名纪录片的原声碟，Dust-to-Digital 2015 年 5 月 12 日发行（DTD-42），二十首，附 36 页小册子，说明由导演 John Pirozzi 和 LinDa Saphan 撰写。〈Cyclo〉在这里标为 1974 年；〈Dying Under a Woman's Sword〉的搭档署名是 Va Savoy，和《Cambodian Rocks》的说法不同。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/5ea04e70a1e4142d22d3f693ff38f568.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Dying Under a Woman's Sword",
+      "Cyclo"
+     ],
+     "stories": [
+      {
+       "index": 11,
+       "title": "原声碟上的另一个搭档"
+      }
+     ]
+    },
+    {
+     "title": "Cambodian Nuggets",
+     "year": 2019,
+     "kind": "合集",
+     "note": "Akenaton Records 的十二首黑胶合集（AKENAT 002LP），限量 500 张。收了他两首：第 2 首独唱，第 10 首和 Liev Tuk 合唱。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6bd906c179c4dad7d4d30499088bfb1e.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Yuvajon Kouge Jet (Broken Hearted Man)",
+      "Sou Slarp Kroam Kombut Srey (Rather Die Under The Woman's Sword)"
+     ],
+     "stories": [
+      {
+       "index": 12,
+       "title": "只压了 500 张的《Cambodian Nuggets》"
+      }
+     ]
+    }
+   ],
+   "people": [
+    {
+     "name": "Yol Aularong",
+     "role": "演唱、吉他、作词作曲",
+     "years": "约 1960 到 1975",
+     "note": "出身音乐家庭，父亲是外交官，小时候在法国住过一段时间。台上的形象是调情、唱讽刺歌、自称不在乎钱和名气的“坏小子”。歌里混进了灵魂乐、放克和摇滚，常用反讽写日常生活和金边中产阶层的随大流。1975 年 4 月和母亲一起被赶出金边后下落不明。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 0,
+       "title": "出身音乐家庭的外交官之子"
+      },
+      {
+       "index": 1,
+       "title": "三轮车夫围在喇叭下听歌"
+      },
+      {
+       "index": 8,
+       "title": "纪录片和《纽约时报》眼里的原始朋克"
+      },
+      {
+       "index": 10,
+       "title": "纽约台下的合唱"
+      }
+     ]
+    },
+    {
+     "name": "Sieng Vannthy",
+     "role": "伴唱、长辈亲戚",
+     "years": "",
+     "note": "维基百科说 Sieng Vannthy（也拼作 Sieng Vanthy）和歌手 Sieng Dy 都是 Yol Aularong 的 aunt。Sieng Vannthy 常和 Pen Ram 一起在他的歌里伴唱。1975 年红色高棉进城盘问职业时，Sieng Vannthy 谎称自己卖香蕉，躲了过去。在纪录片《Don't Think I've Forgotten》里，Sieng Vannthy 推测 Yol Aularong 很可能被杀了。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 4,
+       "title": "1975 年撤出金边后下落不明"
+      }
+     ]
+    },
+    {
+     "name": "Has Salan",
+     "role": "长辈亲戚（古典小提琴、作曲）",
+     "years": "",
+     "note": "维基百科称 Has Salan 是 Yol Aularong 的 uncle，是古典小提琴手和作曲家；HuffPost 拼作 Has Salon，说 Has Salan 是柬埔寨最好的小提琴手之一。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 9,
+       "title": "跟王子说：反正都要死，喝一杯"
+      }
+     ]
+    },
+    {
+     "name": "Pen Ram",
+     "role": "伴唱",
+     "years": "",
+     "note": "歌手 Pen Ran 的妹妹，常和 Sieng Vannthy 一起为 Yol Aularong 伴唱。纪录片《Don't Think I've Forgotten》也介绍了 Pen Ram。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Liev Tuk",
+     "role": "合唱",
+     "years": "",
+     "note": "《Cambodian Rocks》第 4 首〈Sou Slarp Kroam Kombut Srey〉的合唱者。Liev Tuk 唱的是美国式的灵魂乐和放克，嗓门常被拿来和 Wilson Pickett、James Brown 比。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 12,
+       "title": "只压了 500 张的《Cambodian Nuggets》"
+      }
+     ]
+    },
+    {
+     "name": "Meas Samon",
+     "role": "合唱、同代歌手",
+     "years": "",
+     "note": "和 Sinn Sisamouth、Yol Aularong 一起唱了《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉（三位绅士）。LinDa Saphan 认为七十年代只有 Meas Samon 和 Yol Aularong 两人在歌里做社会评论。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 2,
+       "title": "1970 年前后转向车库摇滚"
+      }
+     ]
+    },
+    {
+     "name": "Va Savoy",
+     "role": "合唱（据原声碟署名）",
+     "years": "",
+     "note": "《Don't Think I've Forgotten》原声碟把〈Dying Under a Woman's Sword〉署名为 Yol Aularong 和 Va Savoy（Discogs 拼作 Va Sovy），而《Cambodian Rocks》的考证记的是 Liev Tuk。两种说法哪个对，我没查到定论。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 11,
+       "title": "原声碟上的另一个搭档"
+      }
+     ]
+    }
+   ],
+   "stories": [
+    {
+     "title": "出身音乐家庭的外交官之子",
+     "text": "Yol Aularong 的家里出过好几位音乐人：歌手 Sieng Vannthy 和 Sieng Dy 是他的 aunt，古典小提琴手、作曲家 Has Salan 是他的 uncle。父亲在柬埔寨外交部门任职，他童年有一段时间在法国度过。他哪年出生、哪年开始唱歌都没有可靠记录，维基百科只把他的活跃期写作 1960 到 1975 年。",
+     "year": 1960,
+     "source": "Wikipedia",
+     "person": "Yol Aularong",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Yol_Aularong"
+    },
+    {
+     "title": "三轮车夫围在喇叭下听歌",
+     "text": "2015 年，Cyn Collins 在《Twin Cities Daily Planet》介绍纪录片时写到：1965 年国家电台和录音棚开始运作，帮 Sinn Sisamouth、Ros Sereysothea、Pen Ran 和 Yol Aularong 这些歌手红了起来，金边的三轮车夫会聚在街头的喇叭旁听他们的歌。文中说 Yol Aularong 的歌听着很正经，词却好笑又叛逆，观众很喜欢，算是一种原始朋克。",
+     "year": 1965,
+     "source": "Twin Cities Daily Planet",
+     "person": "Yol Aularong",
+     "release": "",
+     "url": "https://www.tcdailyplanet.net/cambodias-golden-age-music-illuminates-mspiff/"
+    },
+    {
+     "title": "1970 年前后转向车库摇滚",
+     "text": "1970 年朗诺政变后，高棉共和国和美国走近，金边又能收到美军电台，新的西方音乐涌进来，摇滚圈的声音、打扮和歌词从这一年前后开始变得多样。维基百科举的第一个例子就是 Yol Aularong：他受车库摇滚影响，专写挖苦保守社会的歌词。学者 LinDa Saphan 认为，七十年代只有他和 Meas Samon 两人在歌里做社会评论，Yol Aularong 用的办法是反讽，对象是柬埔寨中产阶层的随大流。",
+     "year": 1970,
+     "source": "Wikipedia（Cambodian rock 条目，引 LinDa Saphan）",
+     "person": "Meas Samon",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Cambodian_rock_(1960s%E2%80%931970s)"
+    },
+    {
+     "title": "〈Jeas Cyclo〉：写给三轮车的歌",
+     "text": "〈Jeas Cyclo〉写的是金边街头的人力三轮车。2016 年《The Diplomat》一篇写三轮车夫处境的文章，开头引的就是这首歌里乘客招呼车夫、指路左转右转的几句词。作者 Laurie Parsons 称它是柬埔寨独立后第一个时期（1953 到 1975 年）流传最久的流行歌之一，说 Yol Aularong 在 1974 年写下了对三轮车的观察：收入低，却是城市交通里少不了的一环。四十多年后，三轮车已经成了只剩游客和老派乘客会坐的旧物。纪录片原声碟同样把这首歌标为 1974 年。",
+     "year": 1974,
+     "source": "The Diplomat（网页存档）",
+     "person": "",
+     "release": "Cambodian Rocks",
+     "url": "https://web.archive.org/web/20201121052647/https://thediplomat.com/2016/06/going-nowhere-fast-the-plight-of-phnom-penhs-traditional-transport-workers/"
+    },
+    {
+     "title": "1975 年撤出金边后下落不明",
+     "text": "1975 年 4 月红色高棉占领金边，下令全城居民撤离。Yol Aularong 和母亲一起离开，之后再没有可靠的消息。纪录片里 Sieng Vannthy 推测他很可能被杀；据《纽约时报》，一位认识他的王室成员说，像他这样受西方影响、不守规矩的乐手，很可能一开始就会被抓或被处决。这些都是推测，没有确切的死亡时间和地点。维基百科写的是“推定被杀”，并把他归入在柬埔寨被强迫失踪的人。",
+     "year": 1975,
+     "source": "Wikipedia",
+     "person": "Sieng Vannthy",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Yol_Aularong"
+    },
+    {
+     "title": "无名合集里的四首歌",
+     "text": "1996 年纽约厂牌 Parallel World 出了《Cambodian Rocks》，素材是美国人 Paul Wheeler 1994 年在暹粒买的几盘磁带。唱片没有任何歌名和艺人名，像一张私录盘。AllMusic 的 Sam Samuelson 在评论里特别提到其中有一首很惊人的 Them〈Gloria〉版本，却说不出是谁唱的。后来听众在网上一首首认出了全部曲目：第 1、13 首是 Yol Aularong，第 4 首是他和 Liev Tuk 合唱，第 21 首他和 Sinn Sisamouth、Meas Samon 同唱。维基百科把那首像〈Gloria〉的歌对应到第 13 首〈Yuvajon Kouge Jet〉。",
+     "year": 1996,
+     "source": "Wikipedia（Cambodian Rocks 条目，引 AllMusic）",
+     "person": "",
+     "release": "Cambodian Rocks",
+     "url": "https://en.wikipedia.org/wiki/Cambodian_Rocks"
+    },
+    {
+     "title": "《卫报》：一个十足的疯子",
+     "text": "2007 年 Nik Cohn 在《卫报》写了一篇长文，讲自己偶然听到一位柬埔寨女歌手、然后去追查她下落的经过。文中顺带点评同一代的歌手：Sinn Sisamouth 嗓音柔滑，像 Nat King Cole；Pan Ron 的高音能震碎玻璃；Yol Aularong 则被他直接叫作十足的疯子。",
+     "year": 2007,
+     "source": "The Guardian",
+     "person": "",
+     "release": "",
+     "url": "https://www.theguardian.com/music/2007/may/20/worldmusic.features"
+    },
+    {
+     "title": "go-go 风琴加 fuzz 吉他的〈Gloria〉",
+     "text": "2009 年记者 Jack Boulware 在《American Way》写 Dengue Fever 和《Cambodian Rocks》时回忆，九十年代中期美国的地下乐迷碰上这张没有任何说明的唱片，有些歌隐约耳熟，比如用 go-go 风琴和 fuzz 吉他弹出来的〈Gloria〉。Boulware 没有点名演唱者，维基百科把这句话对应到〈Yuvajon Kouge Jet〉。学者 David Novak 2011 年在《Public Culture》的论文开头也用了同一个比方：初听这张唱片，像把收音机调到一首满是 fuzz 和混响的高棉语〈Gloria〉。",
+     "year": 2009,
+     "source": "American Way（Jack Boulware 网站存档）",
+     "person": "",
+     "release": "Cambodian Rocks",
+     "url": "https://web.archive.org/web/20180713140042/http://www.jackboulware.com/writing/journalism/dengue-fever-and-cambodian-rocks"
+    },
+    {
+     "title": "纪录片和《纽约时报》眼里的原始朋克",
+     "text": "John Pirozzi 2014 年完成的纪录片《Don't Think I've Forgotten》介绍了 Yol Aularong。2015 年 4 月，《纽约时报》的 Ben Sisario 在报道这部片子时，把他描述成一个有魅力的原始朋克（proto-punk），专门嘲弄随大流的社会。我没能直接打开《纽约时报》原文，这句评价转引自维基百科。",
+     "year": 2015,
+     "source": "Wikipedia（引《纽约时报》Ben Sisario，2015 年 4 月）",
+     "person": "Yol Aularong",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Yol_Aularong"
+    },
+    {
+     "title": "跟王子说：反正都要死，喝一杯",
+     "text": "2015 年 5 月，HuffPost 的 Todd Van Luling 根据纪录片的研究写了一篇长文。文中说 Yol Aularong 是小提琴家 Has Salan（文中拼作 Has Salon）的侄辈，后来成了金边摇滚圈里最狠的角色；在 Ros Serey Sothea 之后，他和 Pen Ran、Meas Samon 把更多性解放的意味带进了这个圈子。文章转述了他对一位王子说的话，大意是：你是王子我不是，可大家都会死，管它呢，喝一杯吧。维基百科说这位王子是 Norodom Sirivudh。文章最后说，没人知道他后来怎样，但他的名字成了年轻一代柬埔寨人彼此相认、守住自己文化的暗号。",
+     "year": 2015,
+     "source": "HuffPost",
+     "person": "Has Salan",
+     "release": "",
+     "url": "https://www.huffpost.com/entry/cambodian-rock-and-roll_n_7111934"
+    },
+    {
+     "title": "纽约台下的合唱",
+     "text": "2015 年 4 月 24 日，纽约 City Winery 办了一场配合纪录片的演出。Rebeat 的 Sally O'Rourke 记下，当晚第三段致敬献给 Yol Aularong，由兼任乐队吉他手的 Minh Sothiwan 唱了〈Navany〉和〈Jeas Cyclo〉，台下大多不懂高棉语的观众跟着一起唱。O'Rourke 认为，他颠覆、讽刺的写法和失真的迷幻吉他让他成了柬埔寨摇滚圈的小丑兼叛逆者，那股怪劲和冲劲也让他成了最合当下美国人口味的柬埔寨乐手。",
+     "year": 2015,
+     "source": "Rebeat（网页存档）",
+     "person": "Yol Aularong",
+     "release": "",
+     "url": "https://web.archive.org/web/20180719233559/http://www.rebeatmag.com/live-dont-think-ive-forgotten-cambodias-lost-rock-and-roll-at-city-winery-nyc-42415/"
+    },
+    {
+     "title": "原声碟上的另一个搭档",
+     "text": "2015 年 5 月 12 日，Dust-to-Digital 出了纪录片的原声碟，收了 Yol Aularong 两首：第 17 首〈Cyclo〉，标为 1974 年；第 14 首〈Dying Under a Woman's Sword〉，署名是 Yol Aularong 和 Va Savoy。可《Cambodian Rocks》的考证把这首歌的合唱者记作 Liev Tuk，维基百科特地注明了这处出入。2019 年的《Cambodian Nuggets》仍沿用 Liev Tuk 的署名。",
+     "year": 2015,
+     "source": "Wikipedia（Don't Think I've Forgotten 条目）",
+     "person": "Va Savoy",
+     "release": "Don't Think I've Forgotten: Cambodia's Lost Rock and Roll",
+     "url": "https://en.wikipedia.org/wiki/Don%27t_Think_I%27ve_Forgotten"
+    },
+    {
+     "title": "只压了 500 张的《Cambodian Nuggets》",
+     "text": "2019 年 Akenaton Records 出了十二首的黑胶合集《Cambodian Nuggets》，限量 500 张。Yol Aularong 有两首：第 2 首〈Yuvajon Kouge Jet〉，第 10 首和 Liev Tuk 合唱的〈Sou Slarp Kroam Kombut Srey〉，这里的英文译名是 Rather Die Under The Woman's Sword。同一张里还有 Liev Tuk 自己的〈Rom Sue Sue〉，以及 Meas Samon、Sinn Sisamouth、Ros Serey Sothea 的歌。",
+     "year": 2019,
+     "source": "Forced Exposure（网页存档）",
+     "person": "Liev Tuk",
+     "release": "Cambodian Nuggets",
+     "url": "https://web.archive.org/web/20241109224953/https://www.forcedexposure.com/Catalog/AKENAT.002LP.html"
+    },
+    {
+     "title": "舞台剧里的“the Cyclos”",
+     "text": "剧作家 Lauren Yee 的音乐剧《Cambodian Rock Band》用了〈Jeas Cyclo〉。2020 年 Yee 在 BroadwayBox 推荐五首歌时说，这是柬埔寨流传最久的流行歌之一，作者 Yol Aularong 是当年摇滚圈的坏小子，不守规矩，幽默里带着颠覆。Yee 说这首歌是后来才加进剧里的：先给剧中虚构的乐队起名叫 the Cyclos，和这首歌撞名纯属巧合。剧里的编曲出自音乐总监 Matt MacNelly 和演员兼键盘手 Jane Lui。",
+     "year": 2020,
+     "source": "BroadwayBox",
+     "person": "",
+     "release": "",
+     "url": "https://www.broadwaybox.com/daily-scoop/five-songs-to-listen-to-before-seeing-cambodian-rock-band/"
+    }
+   ],
+   "shows": [],
+   "shows_checked": "",
+   "shows_source": "",
+   "links": [
+    {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 23.5,
+     "reasons": [
+      "和他一起唱《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉，1975 年和他一起被命令回城",
+      "《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉的另一位歌手",
+      "同在金边",
+      "都是 车库摇滚、迷幻摇滚",
+      "同属 柬埔寨六七十年代摇滚",
+      "声音上都有 fuzz 吉他",
+      "都用高棉语演唱",
+      "都通向 Meas Samon、Ros Serey Sothea"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 19.5,
+     "reasons": [
+      "HuffPost 把她和 Yol Aularong、Meas Samon 并列为把更多性解放带进摇滚圈的人，她的妹妹 Pen Ram 为他伴唱",
+      "同样来自柬埔寨",
+      "都是 车库摇滚、迷幻摇滚",
+      "同属 柬埔寨六七十年代摇滚",
+      "声音上都有 fuzz 吉他",
+      "气质都偏 戏谑",
+      "都用高棉语演唱",
+      "成立时间只差 3 年",
+      "都通向 Meas Samon、Sinn Sisamouth"
+     ]
+    },
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 19.5,
+     "reasons": [
+      "《Cambodian Rocks》和《Cambodian Nuggets》上都有他，《纽约时报》称他是早期朋克式的人物",
+      "Monorom Disque 那张七寸单曲的 A 面是她，B 面是 Yol Aularong",
+      "同样来自柬埔寨",
+      "都是 车库摇滚、迷幻摇滚",
+      "同属 柬埔寨六七十年代摇滚",
+      "气质都偏 迷幻",
+      "都用高棉语演唱",
+      "都通向 Sinn Sisamouth"
+     ]
+    },
+    {
+     "id": "chhoun-malay",
+     "name": "Chhoun Malay",
+     "score": 9.5,
+     "reasons": [
+      "同样来自柬埔寨",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "成立时间只差 2 年",
+      "都通向 Sinn Sisamouth、Ros Serey Sothea"
+     ]
+    },
+    {
+     "id": "huoy-meas",
+     "name": "Huoy Meas",
+     "score": 6.5,
+     "reasons": [
+      "同样来自柬埔寨",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "都通向 Sinn Sisamouth"
+     ]
+    },
+    {
+     "id": "the-electric-prunes",
+     "name": "The Electric Prunes",
+     "score": 6,
+     "reasons": [
+      "都是 车库摇滚、迷幻摇滚",
+      "声音上都有 fuzz 吉他",
+      "气质都偏 迷幻"
+     ]
+    },
+    {
+     "id": "yura-yura-teikoku",
+     "name": "ゆらゆら帝国（摇摆帝国）",
+     "score": 4,
+     "reasons": [
+      "都是 车库摇滚、迷幻摇滚"
+     ]
+    },
+    {
+     "id": "sun-city-girls",
+     "name": "Sun City Girls",
+     "score": 3,
+     "reasons": [
+      "都是 迷幻摇滚",
+      "气质都偏 戏谑"
+     ]
+    },
+    {
+     "id": "ogre-you-asshole",
+     "name": "Ogre You Asshole",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "maya-ongaku",
+     "name": "maya ongaku",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    }
+   ],
+   "leads": [
+    {
+     "name": "Meas Samon",
+     "why": "LinDa Saphan 说七十年代只有 Meas Samon 和 Yol Aularong 在歌里做社会评论，两人也同唱过〈Komlos Teng Bey〉"
+    },
+    {
+     "name": "Liev Tuk",
+     "why": "〈Sou Slarp Kroam Kombut Srey〉的合唱者，把灵魂乐和放克带进金边"
+    },
+    {
+     "name": "Sieng Vannthy",
+     "why": "他的长辈亲戚和伴唱，熬过了红色高棉，在纪录片里谈到他"
+    },
+    {
+     "name": "Drakkar",
+     "why": "维基百科把他们和 Yol Aularong 一起列为 1970 年前后受美国音乐影响的新一波金边摇滚"
+    }
+   ],
+   "timeline": {
+    "left": 12.99,
+    "width": 19.48,
+    "dots": [
+     {
+      "at": 12.99,
+      "year": 1960,
+      "title": "出身音乐家庭的外交官之子"
+     },
+     {
+      "at": 19.48,
+      "year": 1965,
+      "title": "三轮车夫围在喇叭下听歌"
+     },
+     {
+      "at": 25.97,
+      "year": 1970,
+      "title": "1970 年前后转向车库摇滚"
+     },
+     {
+      "at": 31.17,
+      "year": 1974,
+      "title": "〈Jeas Cyclo〉：写给三轮车的歌"
+     },
+     {
+      "at": 32.47,
+      "year": 1975,
+      "title": "1975 年撤出金边后下落不明"
+     },
+     {
+      "at": 59.74,
+      "year": 1996,
+      "title": "无名合集里的四首歌"
+     },
+     {
+      "at": 74.03,
+      "year": 2007,
+      "title": "《卫报》：一个十足的疯子"
+     },
+     {
+      "at": 76.62,
+      "year": 2009,
+      "title": "go-go 风琴加 fuzz 吉他的〈Gloria〉"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "纪录片和《纽约时报》眼里的原始朋克"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "跟王子说：反正都要死，喝一杯"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "纽约台下的合唱"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "原声碟上的另一个搭档"
+     },
+     {
+      "at": 89.61,
+      "year": 2019,
+      "title": "只压了 500 张的《Cambodian Nuggets》"
+     },
+     {
+      "at": 90.91,
+      "year": 2020,
+      "title": "舞台剧里的“the Cyclos”"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chhoun-malay",
+   "name": "Chhoun Malay",
+   "aliases": [
+    "ឈួន ម៉ាឡៃ",
+    "Chhuon Malay",
+    "Choun Malai",
+    "Chhoun Malai",
+    "Chounn Malay"
+   ],
+   "country": "柬埔寨",
+   "city": "",
+   "where": "柬埔寨",
+   "formed": 1962,
+   "ended": 2012,
+   "years": "1962–2012",
+   "status": "like",
+   "status_label": "喜欢",
+   "note": "听过 CVMA 2021 年出的《ឈួន ម៉ាឡៃ》和合集《Cambodian Nuggets》。\nChhoun Malay 是柬埔寨女歌手，英文 Wikipedia 把她和 Sinn Sisamouth、Mao Sareth 等人并列为五十年代末金边流行乐圈最早的一批明星。她也和 Sinn Sisamouth、Mao Sareth 等人一起做过国家歌曲比赛 Samach Cheat 的评委。柬埔寨老歌档案馆 CVMA 说她以翻唱西方歌曲出名；她有些单曲的词是自己写的，曲子标为“外国旋律”。\n生卒年 1941 到 2012 只有 CVMA 和 MusicBrainz 两处，去世的日期和地点只有 CVMA 一处。和这个圈子里许多下落不明的歌手不同，按 CVMA 的说法，她作为难民到了美国，2012 年在俄亥俄去世。起始年 1962 是我查到最早有年份的录音，实际出道应该更早。她原版单曲大多没有标年份。",
+   "added": "2026-11-23",
+   "genres": [
+    "高棉流行",
+    "a go-go"
+   ],
+   "dims": [
+    {
+     "key": "genres",
+     "label": "类型",
+     "values": [
+      "高棉流行",
+      "a go-go"
+     ]
+    },
+    {
+     "key": "scenes",
+     "label": "场景与运动",
+     "values": [
+      "柬埔寨六七十年代摇滚"
+     ]
+    },
+    {
+     "key": "labels",
+     "label": "厂牌",
+     "values": [
+      "Independance",
+      "Chanchhaya",
+      "Wat-Phnom",
+      "Hang-Meas",
+      "Apollo",
+      "The Cambodian Vintage Music Archive"
+     ]
+    },
+    {
+     "key": "members",
+     "label": "成员",
+     "values": [
+      "Chhoun Malay"
+     ]
+    },
+    {
+     "key": "sound",
+     "label": "声音",
+     "values": [
+      "西方旋律填高棉语词",
+      "a go-go 节拍"
+     ]
+    },
+    {
+     "key": "moods",
+     "label": "气质",
+     "values": [
+      "明快"
+     ]
+    },
+    {
+     "key": "themes",
+     "label": "主题与文化关联",
+     "values": [
+      "爱情"
+     ]
+    },
+    {
+     "key": "languages",
+     "label": "语言",
+     "values": [
+      "高棉语"
+     ]
+    },
+    {
+     "key": "x:翻唱过",
+     "label": "翻唱过",
+     "values": [
+      "柴可夫斯基"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "/images/music/ecd4ede13c8a982692b85ab79ce57fe5.webp",
+    "width": 800,
+    "height": 800
+   },
+   "photo_credit": "Chhoun Malay 年轻时手持麦克风的黑白照，套在橙色底上，取自 CVMA 网站的作词人页面，摄影者与年份不详；非自由授权",
+   "heard": 2,
+   "strip": {
+    "first": 1962,
+    "last": 2026,
+    "width": 640,
+    "pad": 14,
+    "dots": [
+     {
+      "x": 14.0,
+      "y": 37,
+      "year": 1962,
+      "title": "ឱស្វាយចន្ទី",
+      "heard": false
+     },
+     {
+      "x": 520.8,
+      "y": 37,
+      "year": 2015,
+      "title": "Don't Think I've Forgotten",
+      "heard": false
+     },
+     {
+      "x": 559.1,
+      "y": 37,
+      "year": 2019,
+      "title": "Cambodian Nuggets",
+      "heard": true
+     },
+     {
+      "x": 578.2,
+      "y": 37,
+      "year": 2021,
+      "title": "ឈួន ម៉ាឡៃ",
+      "heard": true
+     },
+     {
+      "x": 578.2,
+      "y": 27,
+      "year": 2021,
+      "title": "ខ្នើយឧត្តម",
+      "heard": false
+     },
+     {
+      "x": 578.2,
+      "y": 17,
+      "year": 2021,
+      "title": "ស្រណោះទន្លេសូឡូ",
+      "heard": false
+     },
+     {
+      "x": 597.3,
+      "y": 37,
+      "year": 2023,
+      "title": "ទឹកភ្នែកស្រីមេដោះ",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 37,
+      "year": 2026,
+      "title": "The Best of Chhoun Malay, Vol. 1",
+      "heard": false
+     }
+    ]
+   },
+   "releases": [
+    {
+     "title": "ឱស្វាយចន្ទី",
+     "year": 1962,
+     "kind": "合集",
+     "note": "Independance 唱片的立体声 LP，编号 33002，十二首由 Chhoun Malay、Mao Sareth、Sieng Dy、Sam Sakhan 分唱，资料来自 Discogs。她独唱的三首后来都收进了 CVMA 的《ស្រណោះទន្លេសូឡូ》。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/54ebd720cf2633166b0a9e012ab26ef7.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "ឱស្វាយចន្ទី（与 Mao Sareth、Sieng Dy、Sam Sakhan 合唱）",
+      "ឱដួងចំប៉ា",
+      "ប្រជុំគ្នារីករាយសប្បាយចិត្ត（与 Sieng Dy、Sam Sakhan 合唱）",
+      "ច័ន្ទរះពេញវង់",
+      "ខ្ញុំស្រឡាញ់អ្នក"
+     ],
+     "stories": [
+      {
+       "index": 0,
+       "title": "和 Mao Sareth、Sieng Dy 同上一张 LP"
+      }
+     ]
+    },
+    {
+     "title": "Don't Think I've Forgotten",
+     "year": 2015,
+     "kind": "原声",
+     "note": "同名纪录片的原声，Dust-to-Digital 发行，收了她的〈The Story of My Love〉。从英文歌名看，应该就是 CVMA 合集里的〈រឿងស្នេហ៍ខ្ញុំ〉（My Love Story），但我没找到直接写明的来源。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/5ea04e70a1e4142d22d3f693ff38f568.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "The Story of My Love"
+     ],
+     "stories": [
+      {
+       "index": 5,
+       "title": "把《天鹅湖》放进 a go-go 节拍"
+      }
+     ]
+    },
+    {
+     "title": "Cambodian Nuggets",
+     "year": 2019,
+     "kind": "合集",
+     "note": "Akenaton Records 出的十二首 LP，编号 AKENAT 002LP，只压了五百张。第六首是她的歌，署名拼作 Choun Malai。这首歌在 2010 年的合集《Groove Club Vol. 2: Cambodia Rock Spectacular!》里也出现过。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6bd906c179c4dad7d4d30499088bfb1e.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Jomreang Oun Chreang"
+     ],
+     "stories": [
+      {
+       "index": 3,
+       "title": "〈Jomreang Oun Chreang〉进了西方的合集"
+      }
+     ]
+    },
+    {
+     "title": "ឈួន ម៉ាឡៃ",
+     "year": 2021,
+     "kind": "精选",
+     "note": "CVMA 2021 年 11 月 4 日在流媒体上发行，十首，标题就是她的高棉文名。头两首原本是 Chanchhaya 唱片一张单曲的两面。括号里的英文歌名取自 2026 年的《The Best of Chhoun Malay, Vol. 1》，最后两首那张没有对应的译名。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/07894d96279c7ebca5d695352c621a84.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "បងគ្មានមេត្តា (You Have No Mercy)",
+      "ទឹកហូរឆ្ងាយ (The Flowing Water Far Away)",
+      "ថ្ងៃណាបងចូលផ្ទះ (When Will You Come Home?)",
+      "សម្រស់បុប្ផា (The Beauty of the Flower)",
+      "រឿងស្នេហ៍ខ្ញុំ (My Love Story)",
+      "ចិត្តអូនសព្វថ្ងៃ (My Heart Nowadays)",
+      "ឌីសុី (Dizzy)",
+      "លាទាំងអាល័យ (Farewell with Regret)",
+      "ស្មានថាខ្ញុំស្រឡាញ់",
+      "ព្យុះជីវិត"
+     ],
+     "stories": [
+      {
+       "index": 6,
+       "title": "自己填词的外国旋律"
+      }
+     ]
+    },
+    {
+     "title": "ខ្នើយឧត្តម",
+     "year": 2021,
+     "kind": "精选",
+     "note": "CVMA 2021 年 11 月 18 日发行，十首。其中两首能对到一张带法文歌名的 Wat-Phnom 单曲。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/c2bc4251da198a6ed40842979d0b1363.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "ថើបចុះ! ថើបចុះ!",
+      "ឱ្យយតែពិតដូចវាចា",
+      "អាឌីឡា",
+      "សែនចុកឈាម",
+      "សម្បថមួយពាន់ពាក្យ",
+      "ទោសនៃនាងភឹម",
+      "មេឃមីភក្តី",
+      "ទឹកភ្នែកស្រីមេដោះ",
+      "ជាតិនេះខុសហើយ",
+      "ខ្នើយឧត្តម"
+     ],
+     "stories": [
+      {
+       "index": 7,
+       "title": "带法文歌名的单曲"
+      }
+     ]
+    },
+    {
+     "title": "ស្រណោះទន្លេសូឡូ",
+     "year": 2021,
+     "kind": "精选",
+     "note": "CVMA 2021 年 12 月 30 日发行，十首，前五首里有四首是合唱，搭档有 Eung Nary、Sinn Sisamouth、Sieng Dy 和 Chea Savoeun。第六到第八首就是 1962 年 LP《ឱស្វាយចន្ទី》里她独唱的三首。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/0e41a21554d28e89fca340fc89237cc6.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "ស្បថបំពានឬ?បង! (feat. Eung Nary)",
+      "ទីទុយពើតពើង (feat. Sinn Sisamouth)",
+      "ស្រណោះទន្លេសូឡូ",
+      "សង្ឃឹមថាបានជាគូរ (feat. Sieng Dy)",
+      "ក្រមុំរើសបុរសកម្លោះរើសប្រពន្ធ (feat. Chea Savoeun)",
+      "ខ្ញុំស្រឡាញ់អ្នក",
+      "ឱដួងចំប៉ា",
+      "ច័ន្ទរះពេញវង់",
+      "សូរិយាយាងផុត",
+      "វាលវែងឆ្ងាយ"
+     ],
+     "stories": []
+    },
+    {
+     "title": "ទឹកភ្នែកស្រីមេដោះ",
+     "year": 2023,
+     "kind": "精选",
+     "note": "CVMA 2023 年 1 月发行，九首都标着“2023 Remastered”，全是《ខ្នើយឧត្តម》里的歌重新做了母带，顺序重排。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/508d79151b8f28949ad9aac842f958fa.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "ទឹកភ្នែកស្រីមេដោះ",
+      "ឲ្យតែពិតដូចវាចា",
+      "ជាតិនេះខុសហើយ",
+      "ថើបចុះ! ថើបចុះ",
+      "ខ្នើយឧត្តម",
+      "ទោសនៃនាងភឹម",
+      "អាលឌីឡា",
+      "សែនចុកឈាម",
+      "មេឃមីភក្តី"
+     ],
+     "stories": []
+    },
+    {
+     "title": "The Best of Chhoun Malay, Vol. 1",
+     "year": 2026,
+     "kind": "精选",
+     "note": "CVMA 2026 年 4 月发行，十首。前九首都来自 2021 年的《ឈួន ម៉ាឡៃ》，第十首〈មេឃមីភក្តី〉来自《ខ្នើយឧត្តម》。这次每首都配了英文歌名。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/fde677763ad01ae2b91e88c55fbbac0c.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "ទឹកហូរឆ្ងាយ (The Flowing Water Far Away)",
+      "បងគ្មានមេត្តា (You Have No Mercy)",
+      "ថ្ងៃណាបងចូលផ្ទះ (When Will You Come Home?)",
+      "សម្រស់បុប្ផា (The Beauty of the Flower)",
+      "រឿងស្នេហ៍ខ្ញុំ (My Love Story)",
+      "ចិត្តអូនសព្វថ្ងៃ (My Heart Nowadays)",
+      "លាទាំងអាល័យ (Farewell with Regret)",
+      "ឌីសុី (Dizzy)",
+      "ស្មានថាខ្ញុំស្រឡាញ់អ្នក? (Do You Think I Love You?)",
+      "មេឃមីភក្តី (The Sky’s Devotion)"
+     ],
+     "stories": [
+      {
+       "index": 8,
+       "title": "精选第一辑，第一次有了英文歌名"
+      }
+     ]
+    }
+   ],
+   "people": [
+    {
+     "name": "Chhoun Malay",
+     "role": "演唱、作词",
+     "years": "1962 到 2012",
+     "note": "高棉文名 ឈួន ម៉ាឡៃ，拼法很多：Chhuon Malay、Choun Malai、Chounn Malay。CVMA 说她 1941 年生于柬埔寨，以翻唱西方歌曲出名，后来作为难民逃到美国，2012 年 3 月 4 日在俄亥俄去世。CVMA 同时把她列在作词人名单里。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 4,
+       "title": "作为难民去了美国，2012 年在俄亥俄去世"
+      }
+     ]
+    },
+    {
+     "name": "Mao Sareth",
+     "role": "合作歌手",
+     "years": "1962",
+     "note": "和 Chhoun Malay 同属金边最早的一批流行歌手。1962 年的 LP《ឱស្វាយចន្ទី》由 Mao Sareth、Chhoun Malay、Sieng Dy、Sam Sakhan 分唱。Wikipedia 说 Sinn Sisamouth 和 Mao Sareth、Chounn Malay 都有直接合作。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 0,
+       "title": "和 Mao Sareth、Sieng Dy 同上一张 LP"
+      }
+     ]
+    },
+    {
+     "name": "Sieng Dy",
+     "role": "合作歌手",
+     "years": "1962",
+     "note": "也拼作 Sieng Di。1962 年 LP《ឱស្វាយចន្ទី》的四位歌手之一，和 Chhoun Malay 合唱了同名曲和〈ប្រជុំគ្នារីករាយសប្បាយចិត្ត〉。CVMA 的《ស្រណោះទន្លេសូឡូ》里还有一首两人的合唱〈សង្ឃឹមថាបានជាគូរ〉。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Sinn Sisamouth",
+     "role": "合作歌手",
+     "years": "",
+     "note": "Wikipedia 的 Sinn Sisamouth 条目说 Sinn Sisamouth 和 Mao Sareth、Chounn Malay 有直接合作。CVMA 重发的作品里有两人合唱的〈ទីទុយពើតពើង〉，还有一张署两人名字的单曲。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Ros Serey Sothea",
+     "role": "同场歌手",
+     "years": "",
+     "note": "据 Wikipedia，Sothea 小时候在收音机里听 Mao Sareth 和 Chhoun Malay 的歌，跟着模仿。两人还合出过一张 Hang-Meas 单曲（H.M.3004）：A 面是 Chhoun Malay 的〈ស្មានថាខ្ញុំស្រឡាញ់〉，标为 a go-go；B 面是 Sothea 的〈កុំនៅអាល័យ〉，标为慢摇滚。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 1,
+       "title": "1974 年的一篇报道：Ros Serey Sothea 小时候学她唱"
+      }
+     ]
+    },
+    {
+     "name": "Tong Ong Kin",
+     "role": "乐队领班",
+     "years": "",
+     "note": "高棉文名 ថុង អុង ឃីន。Chanchhaya 唱片单曲〈ទឹកហូរឆ្ងាយ〉／〈បងគ្មានមេត្តា〉的唱片标注上写着由 Tong Ong Kin 带领乐队。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 6,
+       "title": "自己填词的外国旋律"
+      }
+     ]
+    }
+   ],
+   "stories": [
+    {
+     "title": "和 Mao Sareth、Sieng Dy 同上一张 LP",
+     "text": "Discogs 收录了一张 1962 年 Independance 唱片出的立体声 LP《ឱស្វាយចន្ទី》，编号 33002。十二首歌由四位歌手分唱：Choun Malai（即 Chhoun Malay）、Mao Sareth、Sieng Dy 和 Sam Sakhan。她独唱三首，另外在打头的同名曲和〈ប្រជុំគ្នារីករាយសប្បាយចិត្ត〉里和别人合唱。这是我查到她最早标有年份的录音。",
+     "year": 1962,
+     "source": "Discogs",
+     "person": "Mao Sareth",
+     "release": "ឱស្វាយចន្ទី",
+     "url": "https://www.discogs.com/release/37041747"
+    },
+    {
+     "title": "1974 年的一篇报道：Ros Serey Sothea 小时候学她唱",
+     "text": "Ros Serey Sothea 的 Wikipedia 条目写到，Sothea 小时候在收音机里听 Mao Sareth 和 Chhoun Malay 这些早期流行歌手，靠耳朵模仿这些人的唱法。条目这一段引的是 1974 年 4 月 27 日法文杂志《Réalités cambodgiennes》上的一篇报道，我没有读到原文。",
+     "year": 1974,
+     "source": "Wikipedia（Ros Serey Sothea 条目）",
+     "person": "Ros Serey Sothea",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "歌被用进《City of Ghosts》",
+     "text": "2002 年的犯罪片《City of Ghosts》故事发生在柬埔寨，原声里用了 Sinn Sisamouth、Pen Ran、Ros Serey Sothea、Meas Samon 和 Chhuon Malay 的歌。片子的制片助理 John Pirozzi 在柬埔寨拿到一张《Cambodian Rocks》，开始追查唱片上那些歌手的下落，后来拍成了纪录片《Don't Think I've Forgotten》。",
+     "year": 2002,
+     "source": "Wikipedia（Cambodian rock 条目）",
+     "person": "",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Cambodian_rock_(1960s%E2%80%931970s)"
+    },
+    {
+     "title": "〈Jomreang Oun Chreang〉进了西方的合集",
+     "text": "Discogs 记录，2010 年的合集《Groove Club Vol. 2: Cambodia Rock Spectacular!》收了她的〈Jomreang Oun Chreang〉，放在第四面第三首，署名拼作 Choun Malai。九年后同一首歌又上了 Akenaton 只压五百张的《Cambodian Nuggets》。",
+     "year": 2010,
+     "source": "Discogs",
+     "person": "",
+     "release": "Cambodian Nuggets",
+     "url": "https://www.discogs.com/master/634605"
+    },
+    {
+     "title": "作为难民去了美国，2012 年在俄亥俄去世",
+     "text": "柬埔寨老歌档案馆 CVMA 在歌手页面上写：Chhuon Malay 1941 年生于柬埔寨，以唱很多西方歌曲的翻唱出名，后来作为难民逃到美国，2012 年 3 月 4 日在美国俄亥俄州去世。这是我查到唯一写了她后半生的来源，没有说她何时、经哪里离开柬埔寨，也没有说她到美国后是否还唱歌。MusicBrainz 记的生卒年同样是 1941 到 2012。",
+     "year": 2012,
+     "source": "The Cambodian Vintage Music Archive",
+     "person": "Chhoun Malay",
+     "release": "",
+     "url": "https://www.thecvma.org/singers"
+    },
+    {
+     "title": "把《天鹅湖》放进 a go-go 节拍",
+     "text": "纪录片《Don't Think I've Forgotten》的原声收了她的〈The Story of My Love〉。Leonard Nevarez 在 Sound It Out 的评论里拿这首歌举例：想知道柴可夫斯基的《天鹅湖》配上让裙子摆起来的 a go-go 节拍是什么样，就听这首。Nevarez 还说这张原声里最出彩的是女歌手，点了 Ros Serey Sothea、Chhoun Malay、Huoy Meas、Sieng Vannthy 和 Pen Ran。",
+     "year": 2015,
+     "source": "Sound It Out（Leonard Nevarez）",
+     "person": "",
+     "release": "Don't Think I've Forgotten",
+     "url": "https://sounditout.com/2015/05/dont-think-ive-forgotten-cambodias-lost-rock-and-roll-soundtrack/"
+    },
+    {
+     "title": "自己填词的外国旋律",
+     "text": "CVMA 2021 年发行的《ឈួន ម៉ាឡៃ》，头两首〈បងគ្មានមេត្តា〉和〈ទឹកហូរឆ្ងាយ〉原本是 Chanchhaya 唱片一张单曲（C-7096）的两面。按 Discogs 录下的唱片标注，两首的词都是她自己写的，曲子标为“外国旋律”，乐队由 Tong Ong Kin 带领。单曲上没有年份，原曲是哪首外国歌也没有写。",
+     "year": 2021,
+     "source": "Discogs",
+     "person": "Tong Ong Kin",
+     "release": "ឈួន ម៉ាឡៃ",
+     "url": "https://www.discogs.com/release/10362613"
+    },
+    {
+     "title": "带法文歌名的单曲",
+     "text": "CVMA 同年出的《ខ្នើយឧត្តម》里，〈ថើបចុះ! ថើបចុះ!〉和同名曲〈ខ្នើយឧត្តម〉能在 Discogs 上对到一张 Wat-Phnom 唱片的单曲（45-5129）。两面都另标了法文歌名：〈Embrasse-Moi〉（吻我）和〈Mon Doux Oreiller〉（我柔软的枕头）。这张单曲同样没有年份。",
+     "year": 2021,
+     "source": "Discogs",
+     "person": "",
+     "release": "ខ្នើយឧត្តម",
+     "url": "https://www.discogs.com/release/17696041"
+    },
+    {
+     "title": "精选第一辑，第一次有了英文歌名",
+     "text": "2026 年 4 月 CVMA 出了《The Best of Chhoun Malay, Vol. 1》。十首里九首已经在 2021 年的《ឈួន ម៉ាឡៃ》里出过，第十首〈មេឃមីភក្តី〉来自《ខ្នើយឧត្តម》。新的是每首都配了英文歌名，比如〈ឌីសុី〉译作 Dizzy，〈បងគ្មានមេត្តា〉译作 You Have No Mercy。",
+     "year": 2026,
+     "source": "Apple Music（iTunes 曲目数据）",
+     "person": "",
+     "release": "The Best of Chhoun Malay, Vol. 1",
+     "url": "https://music.apple.com/us/album/1891493536"
+    }
+   ],
+   "shows": [],
+   "shows_checked": "",
+   "shows_source": "",
+   "links": [
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 25.0,
+     "reasons": [
+      "影响了 Ros Serey Sothea",
+      "小时候听着她和 Mao Sareth 学唱，后来两人合出过一张单曲",
+      "同样来自柬埔寨",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "同在厂牌 Chanchhaya",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "成立时间只差 2 年",
+      "都通向 Mao Sareth、Sinn Sisamouth、Huoy Meas"
+     ]
+    },
+    {
+     "id": "huoy-meas",
+     "name": "Huoy Meas",
+     "score": 19.0,
+     "reasons": [
+      "一起做过 Samach Cheat 歌曲比赛的评委，也同在《Don't Think I've Forgotten》原声里",
+      "同样来自柬埔寨",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "同在厂牌 The Cambodian Vintage Music Archive",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "成立时间只差 3 年",
+      "都通向 Mao Sareth、Sinn Sisamouth"
+     ]
+    },
+    {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 18.0,
+     "reasons": [
+      "Wikipedia 说两人有直接合作，CVMA 重发过两人的合唱",
+      "同样来自柬埔寨",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "都通向 Mao Sareth、Ros Serey Sothea、Huoy Meas"
+     ]
+    },
+    {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 9.5,
+     "reasons": [
+      "同样来自柬埔寨",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "成立时间只差 2 年",
+      "都通向 Sinn Sisamouth、Ros Serey Sothea"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 9.5,
+     "reasons": [
+      "同样来自柬埔寨",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "成立时间只差 1 年",
+      "都通向 Sinn Sisamouth、Eung Nary"
+     ]
+    }
+   ],
+   "leads": [
+    {
+     "name": "Mao Sareth",
+     "why": "同一代最早的金边流行歌手，1962 年和她同上一张 LP"
+    },
+    {
+     "name": "Sieng Dy",
+     "why": "1962 年 LP 的同伴，两人有不止一首合唱"
+    },
+    {
+     "name": "Eung Nary",
+     "why": "《ស្រណោះទន្លេសូឡូ》第一首是两人的合唱"
+    }
+   ],
+   "timeline": {
+    "left": 15.58,
+    "width": 64.94,
+    "dots": [
+     {
+      "at": 15.58,
+      "year": 1962,
+      "title": "和 Mao Sareth、Sieng Dy 同上一张 LP"
+     },
+     {
+      "at": 31.17,
+      "year": 1974,
+      "title": "1974 年的一篇报道：Ros Serey Sothea 小时候学她唱"
+     },
+     {
+      "at": 67.53,
+      "year": 2002,
+      "title": "歌被用进《City of Ghosts》"
+     },
+     {
+      "at": 77.92,
+      "year": 2010,
+      "title": "〈Jomreang Oun Chreang〉进了西方的合集"
+     },
+     {
+      "at": 80.52,
+      "year": 2012,
+      "title": "作为难民去了美国，2012 年在俄亥俄去世"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "把《天鹅湖》放进 a go-go 节拍"
+     },
+     {
+      "at": 92.21,
+      "year": 2021,
+      "title": "自己填词的外国旋律"
+     },
+     {
+      "at": 92.21,
+      "year": 2021,
+      "title": "带法文歌名的单曲"
+     },
+     {
+      "at": 98.7,
+      "year": 2026,
+      "title": "精选第一辑，第一次有了英文歌名"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pan-ron",
+   "name": "Pan Ron",
+   "aliases": [
+    "Pen Ran",
+    "Pen Ron",
+    "ប៉ែន រ៉ន"
+   ],
+   "country": "柬埔寨",
+   "city": "马德望",
+   "where": "马德望，柬埔寨",
+   "formed": 1963,
+   "ended": 1975,
+   "years": "1963–1975",
+   "status": "like",
+   "status_label": "喜欢",
+   "note": "听过《Cambodian Rocks》和《Cambodian Nuggets》。\n柬埔寨六七十年代的女歌手，高棉语名 ប៉ែន រ៉ន，英文资料里写作 Pan Ron、Pen Ran 或 Pen Ron。约 1944 年生于马德望，1963 年出道，1966 年开始和 Sinn Sisamouth 合唱后成为全国知名的歌手，六十年代末到七十年代初，歌迷站和 CVMA 都把她算作柬埔寨第二号女歌手。\n她以快节奏的舞曲和大胆的歌词出名，扭扭舞、恰恰、曼波、a go-go 都唱，不少歌是自己写的。\n1975 年红色高棉进入金边，这个圈子随之终结。她之后的下落没有定论：有说法称她活到 1978 年底越南军队打进来的时候，也有传闻说她被骗去唱歌后遭处决，都没有得到证实。时间线上的结束年份记的是 1975 年职业生涯结束，不是确定的死亡年份；出生年份各处也只写“约 1944 年”。",
+   "added": "2026-11-23",
+   "genres": [
+    "车库摇滚",
+    "迷幻摇滚",
+    "扭扭舞",
+    "恰恰",
+    "曼波"
+   ],
+   "dims": [
+    {
+     "key": "genres",
+     "label": "类型",
+     "values": [
+      "车库摇滚",
+      "迷幻摇滚",
+      "扭扭舞",
+      "恰恰",
+      "曼波"
+     ]
+    },
+    {
+     "key": "scenes",
+     "label": "场景与运动",
+     "values": [
+      "柬埔寨六七十年代摇滚"
+     ]
+    },
+    {
+     "key": "labels",
+     "label": "厂牌",
+     "values": [
+      "Cambodian Vintage Music Archive"
+     ]
+    },
+    {
+     "key": "members",
+     "label": "成员",
+     "values": [
+      "Pan Ron"
+     ]
+    },
+    {
+     "key": "sound",
+     "label": "声音",
+     "values": [
+      "fuzz 吉他",
+      "高亢女声",
+      "舞曲节奏"
+     ]
+    },
+    {
+     "key": "moods",
+     "label": "气质",
+     "values": [
+      "戏谑",
+      "欲望",
+      "明亮"
+     ]
+    },
+    {
+     "key": "themes",
+     "label": "主题与文化关联",
+     "values": [
+      "女性与婚姻",
+      "跳舞",
+      "红色高棉"
+     ]
+    },
+    {
+     "key": "languages",
+     "label": "语言",
+     "values": [
+      "高棉语"
+     ]
+    },
+    {
+     "key": "x:合唱过",
+     "label": "合唱过",
+     "values": [
+      "Sinn Sisamouth",
+      "Ros Sereysothea",
+      "Meas Samon",
+      "In Yeng",
+      "Eung Nary"
+     ]
+    },
+    {
+     "key": "x:翻唱过",
+     "label": "翻唱过",
+     "values": [
+      "Nancy Sinatra"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "/images/music/5df0a8cf73a9fae0d24f2cdd8221722e.webp",
+    "width": 963,
+    "height": 1200
+   },
+   "photo_credit": "Pan Ron 的肖像，约 1968 年（Commons 描述写 1960 到 1970 年代），摄影者不详；按柬埔寨版权法列为公有领域，Wikimedia Commons：File:Pen Ran.jpg",
+   "heard": 2,
+   "strip": {
+    "first": 1963,
+    "last": 2024,
+    "width": 640,
+    "pad": 14,
+    "dots": [
+     {
+      "x": 345.1,
+      "y": 37,
+      "year": 1996,
+      "title": "Cambodian Rocks",
+      "heard": true
+     },
+     {
+      "x": 575.8,
+      "y": 37,
+      "year": 2019,
+      "title": "Cambodian Nuggets",
+      "heard": true
+     },
+     {
+      "x": 595.9,
+      "y": 37,
+      "year": 2021,
+      "title": "ខ្ញុំពេញក្រមុំ",
+      "heard": false
+     },
+     {
+      "x": 605.9,
+      "y": 37,
+      "year": 2022,
+      "title": "មីនី a GO GO (Remastered Version)",
+      "heard": false
+     },
+     {
+      "x": 616.0,
+      "y": 37,
+      "year": 2023,
+      "title": "Sinn Sisamouth & Pen Ran (2023 Remaster)",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 37,
+      "year": 2024,
+      "title": "The Best of Pen Ran, Vol. 1",
+      "heard": false
+     }
+    ]
+   },
+   "releases": [
+    {
+     "title": "Cambodian Rocks",
+     "year": 1996,
+     "kind": "合集",
+     "note": "Parallel World 发行，最早是 13 首的黑胶，后来出了 22 首的 CD。发行时没有署任何歌手名和歌名，后来靠网上的听众一首首认出来。她独唱两首，和 In Yeng 合唱一首，还在第 11 首〈Maok Pi Naok〉里和 Sinn Sisamouth、Ros Sereysothea、Dara Jamchan 一起唱。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/1ed23ac3e2d77c6efa7b7bb7a547cb57.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Rom Jongvak Twist (Dance Twist)",
+      "Knyom Mun Sok Jet Te (I'm Unsatisfied)",
+      "Maok Pi Naok (Where Are You From?)",
+      "Srolanh Srey Chnas (I Love Mean Girls)"
+     ],
+     "stories": [
+      {
+       "index": 6,
+       "title": "《Cambodian Rocks》里的三首半"
+      },
+      {
+       "index": 9,
+       "title": "不像 Chubby Checker，倒像 Lydia Lunch"
+      }
+     ]
+    },
+    {
+     "title": "Cambodian Nuggets",
+     "year": 2019,
+     "kind": "合集",
+     "note": "黑胶是 Akenaton Records 的 12 首 LP（AKENAT 002LP），限量 500 张，唱片店的曲目表没有写第 3 首〈Why Follow Me〉的歌手。数字版 2019 年 6 月 7 日上架，版权署 Conflict & Syncope Rec.，把这首署为 Pan Ron。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6bd906c179c4dad7d4d30499088bfb1e.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Why Follow Me"
+     ],
+     "stories": [
+      {
+       "index": 11,
+       "title": "《Cambodian Nuggets》上的〈Why Follow Me〉"
+      }
+     ]
+    },
+    {
+     "title": "ខ្ញុំពេញក្រមុំ",
+     "year": 2021,
+     "kind": "合集",
+     "note": "Cambodian Vintage Music Archive（CVMA）2021 年 7 月 9 日在流媒体上发行的 12 首选集，版权署 Pen Ran 和 CVMA。第 10 首〈ឆ្នាំអូន៣១〉就是〈Chnam Oun 31〉，第 7 首是和 Chea Savoeun 的合唱。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/fa02037736a646027c50520ac9561a52.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "យើងនាំគ្នារាំ",
+      "ខ្ញុំពេញក្រមុំ",
+      "ឱ្យតែស្នេហ៍ស្មោះត្រង់",
+      "ក្រមុំក្តៅស្រួយ",
+      "មីនីសំពត់ខើច",
+      "មេម៉ាយសប្បាយចិត្ត",
+      "ស្រីឆ្នាស់ប្រុសខិល",
+      "រឿងអ្វីត្រូវខ្មាស",
+      "ដំណក់ភ្លៀងស្រក់",
+      "ឆ្នាំអូន៣១",
+      "មើលភ្លៅអូននែ៎",
+      "យក្ខមេម៉ាយ"
+     ],
+     "stories": [
+      {
+       "index": 12,
+       "title": "CVMA 把她的老唱片搬上流媒体"
+      }
+     ]
+    },
+    {
+     "title": "មីនី a GO GO (Remastered Version)",
+     "year": 2022,
+     "kind": "合集",
+     "note": "CVMA 2022 年 1 月 11 日发行的重新母带版选集，12 首，标题曲是〈មីនីអាហ្គោហ្គោ〉（Mini A Go-Go）。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/d4521ab4c4342405209f9d94d25a6e55.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "កុំសង្ឃឹម",
+      "ចង់បានគូស្នេហ៍",
+      "ចិត្តព្រាន",
+      "ត្រូវខាងណេះខុសខាងណោះ",
+      "បាត់ដំណឹងសូន្យ",
+      "បានជួបប្រុសស្នេហ៍",
+      "មិនចង់ស្គាល់ទេក្តីស្នេហ៍",
+      "មីនីអាហ្គោហ្គោ",
+      "រសជាតិស្នេហា",
+      "សូមបងឡើងរាំ",
+      "ស្មានតែខ្មោចលង",
+      "ឡាឡាឡា យើងឡើងរាំ"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Sinn Sisamouth & Pen Ran (2023 Remaster)",
+     "year": 2023,
+     "kind": "合集",
+     "note": "CVMA 2023 年 9 月 18 日发行，20 首全是她和 Sinn Sisamouth 的合唱。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/40111b910aaab80bd60e1df39e42ed22.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "The Best of Pen Ran, Vol. 1",
+     "year": 2024,
+     "kind": "合集",
+     "note": "CVMA 2024 年 9 月 23 日发行，14 首，曲名附了英文翻译，前七首都是跳舞的歌。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/52256227b067bf7b29ef2002817a795b.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Rom Chongvak Khmer Leur Moy Bod San (Dance with Khmer Loeu Rhythm)",
+      "Rom Min Chhat Te Bong (I Can't Get Enough of Dancing)",
+      "Rom! Rom! Rom! (Dance! Dance! Dance!)",
+      "Ha! Ha! Rom Sva (Ha! H! Monkey Dance)",
+      "Rom Chea Mouy Ninh Twist (Dancing Twist)",
+      "Rom Ago - Go (Dance Ago - Go)",
+      "La! La! La! Yearng Lerng Rom (La! La! La! We Gotta Dance)",
+      "Komlos Chhres Chub (The Rusty Bachelor)",
+      "Pdei Khnhom (My Husband)",
+      "Kom Songkhem (Not a Chance!)",
+      "Min Chong Skorl Te Kdei Sneh (I Don't Want to Fall in Love)",
+      "Chong Ban Ku Sneh (I Want a Lover)",
+      "Oun Penh Chet Te Bong (I Like Only You)",
+      "S'ob Nas Srorlanh Nas (The More I Hate You, the More I Love You)"
+     ],
+     "stories": []
+    }
+   ],
+   "people": [
+    {
+     "name": "Pan Ron",
+     "role": "主唱、作词作曲",
+     "years": "1963 到 1975",
+     "note": "约 1944 年生于马德望，和 Ros Sereysothea 上过同一所学校。六十年代初到金边，在 Magasin d'Etat 夜总会驻唱。1963 年以〈Pka Kabas〉（棉花）小有名气，1966 年起和 Sinn Sisamouth 合唱后走红。一生录过几百首歌，很多是自己写的。1975 年后下落不明。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 0,
+       "title": "马德望出生，和 Ros Sereysothea 同校"
+      },
+      {
+       "index": 1,
+       "title": "〈Pka Kabas〉"
+      }
+     ]
+    },
+    {
+     "name": "Sinn Sisamouth",
+     "role": "合唱搭档",
+     "years": "1966 起",
+     "note": "当时最红的男歌手和作曲家。Cole Ranch 的歌迷站说，Pan Ron 的事业是从 1966 年和他一起录音开始真正起飞的；两人合唱的歌后来被 CVMA 整理成《Sinn Sisamouth & Pen Ran (2023 Remaster)》。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 3,
+       "title": "和 Sinn Sisamouth 合唱之后走红"
+      }
+     ]
+    },
+    {
+     "name": "Ros Sereysothea",
+     "role": "同代歌手、合唱搭档",
+     "years": "1966 起",
+     "note": "也是马德望人，和 Pan Ron 上过同一所学校，比她小几岁。两人有合唱，也同在《Cambodian Rocks》的〈Maok Pi Naok〉里。Pan Ron 的〈Chnam Oun 31〉（我三十一岁）是在回应她的〈Chnam Oun 16〉（我十六岁）。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 10,
+       "title": "〈我三十一岁〉：拿婚嫁开玩笑"
+      }
+     ]
+    },
+    {
+     "name": "Pen Ram",
+     "role": "妹妹、歌手",
+     "years": "约 1971 年前后",
+     "note": "Pan Ron 的妹妹，也唱歌。她的唱片常被误记到姐姐名下。英文维基和 Cambodge Mag 都说，Pan Ron 活到 1978 年底越南入侵时这一说法出自她。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 4,
+       "title": "妹妹 Pen Ram 的唱片常被记到她名下"
+      },
+      {
+       "index": 5,
+       "title": "下落：几种说法，都没有证实"
+      }
+     ]
+    },
+    {
+     "name": "Mel Bun",
+     "role": "作曲",
+     "years": "六十年代初",
+     "note": "按 LinDa Saphan 的研究，Pan Ron 到金边后认识了这位有影响力的作曲人，随后成了 Magasin d'Etat 夜总会的当家歌手。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 2,
+       "title": "金边夜总会里的“我们的黑人歌手”"
+      }
+     ]
+    },
+    {
+     "name": "In Yeng",
+     "role": "合唱搭档",
+     "years": "",
+     "note": "和 Pan Ron 合唱〈Srolanh Srey Chnas〉（我爱凶女孩），收在《Cambodian Rocks》第 20 首。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Meas Samon",
+     "role": "合唱搭档",
+     "years": "",
+     "note": "歌手兼喜剧演员。Cole Ranch 列出的合唱里有他和 Pan Ron 的〈Deing Eiy Teh Bong〉。",
+     "projects": [],
+     "stories": []
+    }
+   ],
+   "stories": [
+    {
+     "title": "马德望出生，和 Ros Sereysothea 同校",
+     "text": "关于她的早年，能确定的事很少。英文维基写她约 1944 年生于柬埔寨西北部的马德望，和比她小几岁的 Ros Sereysothea 上过同一所学校；CVMA 的歌手介绍也写她 1944 年生于马德望。维基还说她有个妹妹叫 Pen Ram，后来也成了歌手。",
+     "year": 1944,
+     "source": "英文维基百科",
+     "person": "Pan Ron",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Pen_Ran"
+    },
+    {
+     "title": "〈Pka Kabas〉",
+     "text": "1963 年，她靠一首〈Pka Kabas〉（棉花）在柬埔寨有了点名气，但还算不上明星。Musica Obscura 的文章说，很多乐评人认为她是最能跨曲风的歌手之一，从爵士到摇滚、从民谣到曼波都唱得自如；又说她很注重隐私，所以生平留下的东西很少。",
+     "year": 1963,
+     "source": "Musica Obscura（A. Souto）",
+     "person": "Pan Ron",
+     "release": "",
+     "url": "http://adelsouto.com/musica_obscura/cambodia.html"
+    },
+    {
+     "title": "金边夜总会里的“我们的黑人歌手”",
+     "text": "社会学者 LinDa Saphan 写道，她六十年代初从马德望搬到金边，认识了作曲人 Mel Bun，很快成了有名的 Magasin d'Etat 夜总会的当家歌手（Saphan 没写具体年份）。因为唱得粗放、有灵魂乐的味道，人们管她叫“我们的黑人歌手”。在她之前，女歌手上台大多像雕像一样站着不动，她则在台上又跳又逗观众。",
+     "year": 1963,
+     "source": "LinDa Saphan，《Cambodian Popular Musical Influences from the 1950s to the Present Day》（2017，Academia.edu）",
+     "person": "Mel Bun",
+     "release": "",
+     "url": "https://www.academia.edu/35381245/Cambodian_Popular_Musical_Influences_from_the_1950s_to_the_Present_Day"
+    },
+    {
+     "title": "和 Sinn Sisamouth 合唱之后走红",
+     "text": "她六十年代初已经有些成绩，但真正走红是从 1966 年开始和 Sinn Sisamouth 一起录音。之后的热门歌有的是独唱，更多是和 Sinn Sisamouth、Meas Samon、Ros Sereysothea 等人合唱。Cole Ranch 的歌迷站说，六十年代末到七十年代初，她是柬埔寨第二有名的女歌手，一生录了几百首歌，很多是自己写的。",
+     "year": 1966,
+     "source": "khmermusic.thecoleranch.com（网页存档）",
+     "person": "Sinn Sisamouth",
+     "release": "",
+     "url": "https://web.archive.org/web/20101031105211/http://khmermusic.thecoleranch.com/panron.html"
+    },
+    {
+     "title": "妹妹 Pen Ram 的唱片常被记到她名下",
+     "text": "博客 Radiodiffusion 贴过一张 Pen Ram 和 Im Songserm 的合唱单曲，原版大约 1971 年由 Olympic 唱片发行，八十年代又被法国的 Heng Heng 为海外柬埔寨人重新压制。博主起初把歌手写成了 Pen Ran，是 CVMA 的 Nate Hun 指出应为她的妹妹 Pen Ram。评论里说，这个错从原版唱片上就有，两姐妹常被混淆，Discogs 上也有同样的误记。",
+     "year": 1971,
+     "source": "Radiodiffusion Internasionaal Annexe",
+     "person": "Pen Ram",
+     "release": "",
+     "url": "https://radiodiffusion.blog/2022/09/11/%e1%9e%94%e1%9f%89%e1%9f%82%e1%9e%93-%e1%9e%9a%e1%9f%89%e1%9e%93-%e1%9e%a2%e1%9f%8a%e1%9e%b9%e1%9e%98-%e1%9e%9f%e1%9e%bb%e1%9e%84%e1%9e%9f%e1%9e%ba%e1%9e%98/"
+    },
+    {
+     "title": "下落：几种说法，都没有证实",
+     "text": "1975 年 4 月红色高棉进入金边后，她就没有了确切消息。Cambodge Mag 和英文维基都说，她的妹妹 Pen Ram 讲过她活到了 1978 年底到 1979 年初越南军队打进来的时候，那段时间红色高棉加紧了处决。另一个更具体的说法来自 BBC 2015 年关于 Cambodian Space Project 的纪录片里的一位受访者：她被骗去唱了一首自己的歌，然后被带走处决。Cambodge Mag 特意说明这一说法没有在别处得到证实。CVMA 只写她“到 1979 年时已失踪”。",
+     "year": 1978,
+     "source": "Cambodge Mag",
+     "person": "Pen Ram",
+     "release": "",
+     "url": "https://www.cambodgemag.com/en/post/music-history-pen-ran-the-rock-voice-that-stirred-up-1960s-cambodia"
+    },
+    {
+     "title": "《Cambodian Rocks》里的三首半",
+     "text": "1994 年，美国游客 Paul Wheeler 在暹粒的市场上买了大约六盘磁带，把喜欢的歌拼成一盘混音带，纽约的 Parallel World 在 1996 年把它出成了唱片，没有标任何歌手和歌名。后来大家认出，第 6 首〈Rom Jongvak Twist〉和第 7 首〈Knyom Mun Sok Jet Te〉是她的独唱，第 20 首是她和 In Yeng 的合唱，第 11 首她也有份。这张合集也是很多西方听众第一次听到她。",
+     "year": 1996,
+     "source": "英文维基百科",
+     "person": "",
+     "release": "Cambodian Rocks",
+     "url": "https://en.wikipedia.org/wiki/Cambodian_Rocks"
+    },
+    {
+     "title": "《卫报》：能唱碎玻璃的高音",
+     "text": "作家 Nik Cohn 在电视上看了 Matt Dillon 2002 年的电影《City of Ghosts》，被配乐里的柬埔寨老歌吸引，第二天就订了原声唱片，里面除了 Ros Sereysothea，还有 Sinn Sisamouth、Pan Ron 等人的歌。他在《卫报》上给这几位歌手各写了一句评语，说 Pan Ron 唱出的高音能把玻璃震碎。",
+     "year": 2007,
+     "source": "The Guardian",
+     "person": "",
+     "release": "",
+     "url": "https://www.theguardian.com/music/2007/may/20/worldmusic.features"
+    },
+    {
+     "title": "SMH：那个年代最大胆的柬埔寨歌手",
+     "text": "《悉尼先驱晨报》的 Steve Dow 写道，她是六十年代到七十年代中期柬埔寨最大胆的女歌手，歌词挑逗，放在今天保守的柬埔寨会被禁。她在高棉传统音乐、翻唱或本地化的西方摇滚、扭扭舞、恰恰、曼波、爵士和民谣之间来回跳。文章称她据报活到了 1978 年越南入侵，又据报是在撤出金边的长途行军中失踪的。Cambodian Space Project 的吉他手 Julien Poulson 说，他相信自己在某个村子看到的那座装满头骨的佛塔里也有她的遗骨，这是他个人的推测。",
+     "year": 2013,
+     "source": "The Sydney Morning Herald",
+     "person": "",
+     "release": "",
+     "url": "https://www.smh.com.au/entertainment/art-and-design/golden-era-of-cambodian-music-given-its-second-airing-20130912-2tnbf.html"
+    },
+    {
+     "title": "不像 Chubby Checker，倒像 Lydia Lunch",
+     "text": "Nick Hanover 在 Loser City 重听《Cambodian Rocks》时说，〈Rom Jongvak Twist〉是柬埔寨版的美国舞蹈热潮，但听起来不太像 Chubby Checker，倒更像 Lydia Lunch。他也写到〈Maok Pi Naok〉：Sinn Sisamouth 和他的两位门生 Ros Sereysothea、Pen Ron 一起唱，排箫和萨克斯打头，两位女声在后面幽幽地和，是整张合集里最不车库的一首。",
+     "year": 2015,
+     "source": "Loser City",
+     "person": "",
+     "release": "Cambodian Rocks",
+     "url": "http://loser-city.com/features/cambodian-rocks"
+    },
+    {
+     "title": "〈我三十一岁〉：拿婚嫁开玩笑",
+     "text": "LinDa Saphan 把她看作和 Ros Sereysothea 不同的另一种现代女性。照她的描述，Pan Ron 留短发、穿喇叭裤，不唱抒情慢歌，喜欢让场子热起来的快歌。她的歌常拿“女人要早嫁”这类规矩开玩笑，比如〈It's Too Late, Old Man〉和〈I'm A Maiden, Not a Widow〉；Ros Sereysothea 唱〈我十六岁〉，她就录了一首〈我三十一岁〉回应。Saphan 认为，她身上的这种自由正是红色高棉所反对的。",
+     "year": 2017,
+     "source": "LinDa Saphan，《Cambodian Popular Musical Influences from the 1950s to the Present Day》（2017，Academia.edu）",
+     "person": "Ros Sereysothea",
+     "release": "",
+     "url": "https://www.academia.edu/35381245/Cambodian_Popular_Musical_Influences_from_the_1950s_to_the_Present_Day"
+    },
+    {
+     "title": "《Cambodian Nuggets》上的〈Why Follow Me〉",
+     "text": "2019 年的合集《Cambodian Nuggets》有 12 首，黑胶由 Akenaton Records 发行。黑胶的零售曲目表没写第 3 首〈Why Follow Me〉是谁唱的；2019 年 6 月 7 日上架、版权署 Conflict & Syncope Rec. 的数字版把这首署为 Pan Ron。",
+     "year": 2019,
+     "source": "Apple Music",
+     "person": "",
+     "release": "Cambodian Nuggets",
+     "url": "https://music.apple.com/us/album/cambodian-nuggets/1465637962"
+    },
+    {
+     "title": "CVMA 把她的老唱片搬上流媒体",
+     "text": "Cambodian Vintage Music Archive 在歌手介绍里称她是“柬埔寨第二号女歌手”，并说她原版的 45 转单曲和 33 转 LP 现在都能在 Apple Music、Spotify 等平台上听到。2021 年 7 月出的选集《ខ្ញុំពេញក្រមុំ》里就有那首〈Chnam Oun 31〉。之后几年 CVMA 又陆续出了重新母带的选集、她和 Sinn Sisamouth 的合唱集，以及 2024 年的《The Best of Pen Ran, Vol. 1》。",
+     "year": 2021,
+     "source": "Apple Music / CVMA",
+     "person": "",
+     "release": "ខ្ញុំពេញក្រមុំ",
+     "url": "https://music.apple.com/us/album/%E1%9E%81-%E1%9E%89-%E1%9E%96-%E1%9E%89%E1%9E%80-%E1%9E%9A%E1%9E%98/1575175724"
+    }
+   ],
+   "shows": [],
+   "shows_checked": "",
+   "shows_source": "",
+   "links": [
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 23.5,
+     "reasons": [
+      "同时期的女歌手，两人一起演出、同上过多张单曲",
+      "同乡、同校，同时期的头号女歌手，〈Chnam Oun 31〉就是回应她的歌",
+      "同在马德望",
+      "都是 车库摇滚、迷幻摇滚",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "成立时间只差 1 年",
+      "都通向 Sinn Sisamouth、Pen Ram"
+     ]
+    },
+    {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 21.5,
+     "reasons": [
+      "1966 年起和他对唱，借此成了全国明星",
+      "1966 年起的主要合唱搭档，CVMA 出过两人的合唱集",
+      "同样来自柬埔寨",
+      "都是 车库摇滚、迷幻摇滚、恰恰",
+      "同属 柬埔寨六七十年代摇滚",
+      "声音上都有 fuzz 吉他",
+      "都用高棉语演唱",
+      "都通向 Meas Samon"
+     ]
+    },
+    {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 19.5,
+     "reasons": [
+      "HuffPost 把她和 Yol Aularong、Meas Samon 并列为把更多性解放带进摇滚圈的人，她的妹妹 Pen Ram 为他伴唱",
+      "同样来自柬埔寨",
+      "都是 车库摇滚、迷幻摇滚",
+      "同属 柬埔寨六七十年代摇滚",
+      "声音上都有 fuzz 吉他",
+      "气质都偏 戏谑",
+      "都用高棉语演唱",
+      "成立时间只差 3 年",
+      "都通向 Sinn Sisamouth、Meas Samon"
+     ]
+    },
+    {
+     "id": "huoy-meas",
+     "name": "Huoy Meas",
+     "score": 17.5,
+     "reasons": [
+      "马德望的同学，1965 年底一起到金边",
+      "同在马德望",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "合唱过相同：Sinn Sisamouth、Ros Sereysothea",
+      "成立时间只差 2 年",
+      "都通向 Ros Sereysothea、Sinn Sisamouth"
+     ]
+    },
+    {
+     "id": "chhoun-malay",
+     "name": "Chhoun Malay",
+     "score": 9.5,
+     "reasons": [
+      "同样来自柬埔寨",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "成立时间只差 1 年",
+      "都通向 Sinn Sisamouth、Eung Nary"
+     ]
+    },
+    {
+     "id": "the-electric-prunes",
+     "name": "The Electric Prunes",
+     "score": 6,
+     "reasons": [
+      "都是 车库摇滚、迷幻摇滚",
+      "声音上都有 fuzz 吉他",
+      "成立时间只差 2 年"
+     ]
+    },
+    {
+     "id": "yura-yura-teikoku",
+     "name": "ゆらゆら帝国（摇摆帝国）",
+     "score": 4,
+     "reasons": [
+      "都是 车库摇滚、迷幻摇滚"
+     ]
+    },
+    {
+     "id": "sun-city-girls",
+     "name": "Sun City Girls",
+     "score": 3,
+     "reasons": [
+      "都是 迷幻摇滚",
+      "气质都偏 戏谑"
+     ]
+    },
+    {
+     "id": "ogre-you-asshole",
+     "name": "Ogre You Asshole",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "maya-ongaku",
+     "name": "maya ongaku",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    }
+   ],
+   "leads": [
+    {
+     "name": "Pen Ram",
+     "why": "妹妹，也唱歌，唱片常被记到姐姐名下"
+    },
+    {
+     "name": "Leav Tek",
+     "why": "LinDa Saphan 说 Pan Ron 是这位“柬埔寨灵魂歌手”的女版"
+    },
+    {
+     "name": "Meas Samon",
+     "why": "合唱过的歌手兼喜剧演员，也在《Cambodian Nuggets》上"
+    },
+    {
+     "name": "Eung Nary",
+     "why": "和她合唱过多首，英文维基和 CVMA 都列了"
+    },
+    {
+     "name": "In Yeng",
+     "why": "《Cambodian Rocks》上〈Srolanh Srey Chnas〉的合唱者"
+    },
+    {
+     "name": "Cambodian Space Project",
+     "why": "金边的乐队，翻唱过很多她的歌，SMH 2013 年的报道就是讲他们"
+    }
+   ],
+   "timeline": {
+    "left": 16.88,
+    "width": 15.59,
+    "dots": [
+     {
+      "at": 16.88,
+      "year": 1963,
+      "title": "〈Pka Kabas〉"
+     },
+     {
+      "at": 16.88,
+      "year": 1963,
+      "title": "金边夜总会里的“我们的黑人歌手”"
+     },
+     {
+      "at": 20.78,
+      "year": 1966,
+      "title": "和 Sinn Sisamouth 合唱之后走红"
+     },
+     {
+      "at": 27.27,
+      "year": 1971,
+      "title": "妹妹 Pen Ram 的唱片常被记到她名下"
+     },
+     {
+      "at": 36.36,
+      "year": 1978,
+      "title": "下落：几种说法，都没有证实"
+     },
+     {
+      "at": 59.74,
+      "year": 1996,
+      "title": "《Cambodian Rocks》里的三首半"
+     },
+     {
+      "at": 74.03,
+      "year": 2007,
+      "title": "《卫报》：能唱碎玻璃的高音"
+     },
+     {
+      "at": 81.82,
+      "year": 2013,
+      "title": "SMH：那个年代最大胆的柬埔寨歌手"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "不像 Chubby Checker，倒像 Lydia Lunch"
+     },
+     {
+      "at": 87.01,
+      "year": 2017,
+      "title": "〈我三十一岁〉：拿婚嫁开玩笑"
+     },
+     {
+      "at": 89.61,
+      "year": 2019,
+      "title": "《Cambodian Nuggets》上的〈Why Follow Me〉"
+     },
+     {
+      "at": 92.21,
+      "year": 2021,
+      "title": "CVMA 把她的老唱片搬上流媒体"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ros-serey-sothea",
+   "name": "Ros Serey Sothea",
+   "aliases": [
+    "រស់ សេរីសុទ្ធា",
+    "Ros Sereysothea",
+    "Ros Sothea"
+   ],
+   "country": "柬埔寨",
+   "city": "马德望",
+   "where": "马德望，柬埔寨",
+   "formed": 1964,
+   "ended": 1975,
+   "years": "1964–1975",
+   "status": "like",
+   "status_label": "喜欢",
+   "note": "听过《Cambodian Rocks》和《Cambodian Nuggets》两张合集。\n六七十年代柬埔寨最出名的女歌手，嗓音高而清亮。早期唱传统情歌和南旺舞曲，后来跟年轻乐手一起用电吉他、鼓和 Farfisa 风琴录歌，常被归入迷幻或车库摇滚；也用高棉语翻唱过西方歌曲。和 Sinn Sisamouth 合唱了大量歌曲。《Cambodian Rocks》的 22 首里有 10 首是她唱的。\n年份说明：出生年份一般写 1948 年。出道年份各处说法不一（1964、1965、1966、1967 都有人写），这里取维基百科的 1964 年。她的演唱生涯在 1975 年 4 月红色高棉进入金边时结束，之后失踪，死亡时间和方式都没有确证，时间线上的结束年份写的是 1975。",
+   "added": "2026-11-23",
+   "genres": [
+    "迷幻摇滚",
+    "车库摇滚",
+    "高棉流行",
+    "南旺舞曲"
+   ],
+   "dims": [
+    {
+     "key": "genres",
+     "label": "类型",
+     "values": [
+      "迷幻摇滚",
+      "车库摇滚",
+      "高棉流行",
+      "南旺舞曲"
+     ]
+    },
+    {
+     "key": "scenes",
+     "label": "场景与运动",
+     "values": [
+      "柬埔寨六七十年代摇滚"
+     ]
+    },
+    {
+     "key": "labels",
+     "label": "厂牌",
+     "values": [
+      "Chanchhaya",
+      "Kampuchea",
+      "Apsara（Lac-Sea）",
+      "Bokor",
+      "Haknukman"
+     ]
+    },
+    {
+     "key": "members",
+     "label": "成员",
+     "values": [
+      "Ros Serey Sothea"
+     ]
+    },
+    {
+     "key": "influences",
+     "label": "受谁影响",
+     "values": [
+      "Mao Sareth",
+      "Chhoun Malay",
+      "巴萨剧（Lakhon Bassac）",
+      "Creedence Clearwater Revival"
+     ]
+    },
+    {
+     "key": "sound",
+     "label": "声音",
+     "values": [
+      "高而清亮的女声",
+      "鬼声唱法",
+      "电吉他",
+      "Farfisa 风琴"
+     ]
+    },
+    {
+     "key": "moods",
+     "label": "气质",
+     "values": [
+      "忧郁",
+      "俏皮",
+      "迷幻"
+     ]
+    },
+    {
+     "key": "themes",
+     "label": "主题与文化关联",
+     "values": [
+      "爱情",
+      "心碎",
+      "内战"
+     ]
+    },
+    {
+     "key": "languages",
+     "label": "语言",
+     "values": [
+      "高棉语"
+     ]
+    },
+    {
+     "key": "x:翻唱过",
+     "label": "翻唱过",
+     "values": [
+      "Creedence Clearwater Revival",
+      "Sam the Sham & the Pharaohs",
+      "The Carpenters"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "/images/music/944f24800d7d186c7e6fa7ee47152b5e.webp",
+    "width": 1200,
+    "height": 1200
+   },
+   "photo_credit": "黑白半身肖像，带“Ros Serey Sothea”字样，取自 Cambodian Vintage Music Archive 在 Bandcamp 上为她开的艺人页，摄影者与年份不详；非自由授权。Wikimedia Commons 上没有找到她的自由授权照片。",
+   "heard": 2,
+   "strip": {
+    "first": 1964,
+    "last": 2026,
+    "width": 640,
+    "pad": 14,
+    "dots": [
+     {
+      "x": 329.9,
+      "y": 37,
+      "year": 1996,
+      "title": "Cambodian Rocks",
+      "heard": true
+     },
+     {
+      "x": 517.4,
+      "y": 37,
+      "year": 2015,
+      "title": "Don't Think I've Forgotten（电影原声）",
+      "heard": false
+     },
+     {
+      "x": 556.9,
+      "y": 37,
+      "year": 2019,
+      "title": "Cambodian Nuggets",
+      "heard": true
+     },
+     {
+      "x": 616.1,
+      "y": 37,
+      "year": 2025,
+      "title": "Apsara R-9055: Pka Reek Ler Meyk / Mean Roeung Ahvey?",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 37,
+      "year": 2026,
+      "title": "Apsara R-9099: Srorlanh Heuy Saorb / Chumrov Chet Oun",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 27,
+      "year": 2026,
+      "title": "Bokor Bok-1503: Nov Tae Sralanh / Oun Chreang Bampae",
+      "heard": false
+     }
+    ]
+   },
+   "releases": [
+    {
+     "title": "Cambodian Rocks",
+     "year": 1996,
+     "kind": "合集",
+     "note": "Parallel World 发行，最初是 13 首的黑胶，后来 CD 版扩到 22 首。发行时没有任何歌手和曲名信息，歌手是听众后来在网上一首首认出来的。22 首里 10 首有她：9 首独唱，1 首和 Dara Jamchan 对唱，另有一首四人合唱。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/1ed23ac3e2d77c6efa7b7bb7a547cb57.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Chnam Oun Dop-Pram Muy (I'm 16)",
+      "Tngai Neas Kyom Yam Sra (Today I Drink Wine)",
+      "Jam 10 Kai Thiet (Wait 10 More Months)",
+      "Jah Bong Ju Aim (Old Sour & Sweet)",
+      "Maok Pi Naok (Where Are You From?)",
+      "Kerh Snae Kyoum Thai (Have You Seen My Boyfriend?)",
+      "Chnang Jas Bai Chgn-ainj (Old Pot, Tasty Rice)",
+      "Kone Oksok Nas Pa (We're Very Bored, Dad!)",
+      "Kom Kung Twer Evey (Don't Be Mad)",
+      "Penh Jet Thai Bong Mouy (I Like Only You)",
+      "Retrey Yung Joup Knea (The Night We Met)"
+     ],
+     "stories": [
+      {
+       "index": 8,
+       "title": "一首歌被拍成了电影"
+      },
+      {
+       "index": 11,
+       "title": "22 首里有 10 首是她"
+      }
+     ]
+    },
+    {
+     "title": "Don't Think I've Forgotten（电影原声）",
+     "year": 2015,
+     "kind": "原声",
+     "note": "John Pirozzi 同名纪录片的原声，2015 年 5 月由 Dust-to-Digital 发行，收了片中只放了片段的歌的完整版，厂牌帮忙找到原版并重新做了母带。20 首里有她 4 首，其中一首和 Sinn Sisamouth 合唱。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/5ea04e70a1e4142d22d3f693ff38f568.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Don't Be Angry",
+      "Thevary My Love (with Sinn Sisamouth)",
+      "Heaven's Song",
+      "Old Pot Still Cooks Good Rice"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Cambodian Nuggets",
+     "year": 2019,
+     "kind": "合集",
+     "note": "Akenaton Records 发行的 12 首黑胶合集（AKENAT 002LP），限量 500 张。第一首就是她的〈Jam 10 Kai Thiet〉。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6bd906c179c4dad7d4d30499088bfb1e.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Jam 10 Kai Thiet (Wait 10 More Months)"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Apsara R-9055: Pka Reek Ler Meyk / Mean Roeung Ahvey?",
+     "year": 2025,
+     "kind": "单曲",
+     "note": "Apsara（Lac-Sea）厂牌的一张七寸单曲，原唱片年份不详。这里的年份是 Cambodian Vintage Music Archive 在 Bandcamp 上重新发行的年份，重制由 Nate Hun 完成。署名 Ros Sereysothea 和 Sinn Sisamouth。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/80bb28872c32d9cbe3bc2157a101516b.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Pka Reek Ler Meyk (Blooming Flower in the Sky)",
+      "Mean Roeung Ahvey?"
+     ],
+     "stories": [
+      {
+       "index": 13,
+       "title": "天上落下来的那朵花"
+      }
+     ]
+    },
+    {
+     "title": "Apsara R-9099: Srorlanh Heuy Saorb / Chumrov Chet Oun",
+     "year": 2026,
+     "kind": "单曲",
+     "note": "Apsara（Lac-Sea）的七寸单曲，两面都是她独唱，原唱片年份不详。2026 年 2 月由 CVMA 在 Bandcamp 重新发行。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/895c503e63d306423349fd3368e36bac.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Srorlanh Heuy Saorb (Love Turns to Hate)",
+      "Chumrov Chet Oun (The Depths of My Heart)"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Bokor Bok-1503: Nov Tae Sralanh / Oun Chreang Bampae",
+     "year": 2026,
+     "kind": "单曲",
+     "note": "Bokor 厂牌的七寸单曲，A 面是 Pen Ram 的〈Nov Tae Sralanh〉，B 面是她。原唱片年份不详，2026 年 4 月由 CVMA 在 Bandcamp 重新发行。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6044bb5e8da8e7139f4085557a461d4a.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Oun Chreang Bampae (I Will Serenade You)"
+     ],
+     "stories": []
+    }
+   ],
+   "people": [
+    {
+     "name": "Ros Serey Sothea",
+     "role": "歌手",
+     "years": "1964 到 1975",
+     "note": "本名 Ros Sothea，约 1948 年生于马德望省的农家。1964 年前后到金边为国家电台唱歌，此后十年给多家厂牌录了数百首歌，也演过几部电影，这些电影的影像几乎都没留下。1969 年获西哈努克授予“金嗓皇后”的称号。内战期间加入共和国军的空降师乐队并受过伞兵训练。1975 年后失踪，结局没有确证。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Sinn Sisamouth",
+     "role": "合唱搭档、引路人",
+     "years": "1964 到 1975",
+     "note": "那个年代最红的男歌手。据维基百科，他教她识谱，后来成了她最常合作的搭档，两人常在她金边的家里排练合唱；她离婚后想退出歌坛，也是他劝她回金边。1973 年她在他导演的电影《The Unplanned Song》里第一次演主要角色。《卫报》的说法是她 1965 年由他发现、带到金边。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 2,
+       "title": "到金边，第一首歌就红了"
+      }
+     ]
+    },
+    {
+     "name": "Pen Ran",
+     "role": "同台歌手",
+     "years": "1960 年代到 1975",
+     "note": "同时期的女歌手。两人一起在 SKD（柬埔寨酿酒公司）的乐队里唱过，1975 年前一起飞到拜林演出，那是她最后一次已知的公开演出。CVMA 重新发行的不少老唱片上两人同在一张。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 9,
+       "title": "从拜林回到金边"
+      }
+     ]
+    },
+    {
+     "name": "Ros Saboeun",
+     "role": "姐姐",
+     "years": "",
+     "note": "她最年长的姐姐，熬过了红色高棉时期。关于她的出身和结局，很多说法出自 Saboeun：她否认了“卖螺蛳的穷女孩”的故事，并根据两位证人的话认为妹妹 1978 年在磅士卑省被杀。据维基百科，Saboeun 在 2026 年去世。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 0,
+       "title": "家里有稻田，不卖螺蛳"
+      },
+      {
+       "index": 10,
+       "title": "几种结局，都没有确证"
+      }
+     ]
+    },
+    {
+     "name": "Ros Saboeut",
+     "role": "姐姐",
+     "years": "",
+     "note": "红色高棉倒台后，幸存的乐手来找她打听妹妹的下落，她借机把这些人重新联络起来，被认为是战后柬埔寨流行音乐重建的关键人物，也和幸存艺人一起反对盗版。2014 年去世。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Sos Math",
+     "role": "第一任丈夫、歌手",
+     "years": "1965",
+     "note": "歌手。据纪录片《Don't Think I've Forgotten》和维基百科，两人 1965 年结婚，婚姻约半年，因他的嫉妒和家暴而结束。《卫报》拼作 Sous Matt。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 3,
+       "title": "半年的婚姻"
+      }
+     ]
+    },
+    {
+     "name": "John Pirozzi",
+     "role": "纪录片导演",
+     "years": "2014",
+     "note": "美国导演，在柬埔寨拍《City of Ghosts》时拿到一盘《Cambodian Rocks》，开始追查上面的歌手，后来拍成纪录片《Don't Think I've Forgotten》，她是片中重点讲述的歌手之一。",
+     "projects": [],
+     "stories": []
+    }
+   ],
+   "stories": [
+    {
+     "title": "家里有稻田，不卖螺蛳",
+     "text": "Ros Sothea 1948 年前后生在法属柬埔寨的马德望省，父亲 Ros Bun，母亲 Nath Samien，七个孩子里她排倒数第二。据姐姐 Ros Saboeun 回忆，她三岁就显出唱歌的天分，小时候跟着收音机里的 Mao Sareth、Chhoun Malay 和婚礼上的传统歌手学唱，母亲则用巴萨剧的曲子哄孩子们睡觉。五十年代末，她和兄弟姐妹用自制和传统乐器组了一个四人的民间小乐队，她唱歌。流传很广的说法是她家极穷、她不识字、在街上卖煮螺蛳。Saboeun 否认了，说这是作家 Seng Dara 为了写成白手起家的故事编的：家里有稻田，也做小买卖，她读到了八年级。",
+     "year": 1948,
+     "source": "Wikipedia",
+     "person": "Ros Saboeun",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "“Serey”这个名字从哪来",
+     "text": "家里手头紧，1963 年她去参加一场地方歌唱比赛，在大约五十名选手里拿了第一，之后在马德望出了名，常被请去活动上唱。后来她退了学，加入 ayai 剧团 Lomhea Yothea，剧团常在马德望的 Stung Khiev 餐厅演出。维基百科说，她在名字里加上“Serey”是为了去霉运。《卫报》2007 年的文章说法不同：她和哥哥 Serey 一起在婚礼上唱传统音乐，后来她单飞，把哥哥的名字加进自己的艺名，表示手足情分。",
+     "year": 1963,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "到金边，第一首歌就红了",
+     "text": "从金边来马德望巡演的艺人听说了她。1964 年，Ma Laopi 听过她唱歌，请她随 Lomhea Yothea 去金边为国家电台演唱，据说 Sinn Sisamouth 和 Im Song Soeum 也参与了发掘。她和母亲住进 Toul Kork 的寄宿处 Sala Pov Om，作曲家 Peou Sipho 带她和国家电台乐团排歌，Sinn Sisamouth 教她识谱。同年她在国家大会节上唱了〈Stung Khiev〉（蓝河），很快全国走红。这个年份各处说法不一：维基百科写 1964 年；《卫报》说她 1965 年、19 岁时被 Sinn Sisamouth 发现并带到金边；CVMA 的介绍写 1966 年搬到金边加入国家电台；维基百科的柬埔寨摇滚条目则说她 1967 年才冒出头。",
+     "year": 1964,
+     "source": "Wikipedia",
+     "person": "Sinn Sisamouth",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "半年的婚姻",
+     "text": "据纪录片《Don't Think I've Forgotten》，她刚到金边就被歌手 Sos Math 追求，两人 1965 年结婚。她越来越红，Sos Math 嫉妒她的成功和来看她演出的男人，最后动了手。据说两人在 Lotus d'Or 夜总会起了冲突之后，她离开了这段大约半年的婚姻并离婚。她担心离婚的名声会毁掉事业，回马德望打算不唱了，是 Sinn Sisamouth 劝她回到金边。之后她和制片人 Van Chan 的儿子 Huoy Siphan 结婚，生了儿子 Sopanara。",
+     "year": 1965,
+     "source": "Wikipedia",
+     "person": "Sos Math",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "用高棉语唱〈Proud Mary〉",
+     "text": "六十年代末起，柬埔寨音乐开始加进法国和美国的影响，她也给 Apsara（俗称 Lac-Sea）等厂牌录了更时新的歌，用上西方流行和摇滚的配器。她和同辈歌手受到驻南越美军电台的影响，她的嗓音配上年轻乐手的电吉他、鼓和 Farfisa 风琴，后来常被说成迷幻或车库摇滚。她也用高棉语歌词翻唱西方歌曲：CCR 的〈Proud Mary〉改成了〈Cry Loving Me〉，Sam the Sham 的〈Wooly Bully〉改成了〈Dance to the Rhythm〉，还唱过 The Carpenters 的歌。不过她自己更喜欢慢歌，比较保守的听众最喜欢的也是〈Oyadav Creek〉这类情歌。",
+     "year": 1968,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "西哈努克给的称号",
+     "text": "1969 年，她被视为国宝，国家元首西哈努克授予她王室称号“Preah Reich Theany Somlang Meas”，意思是“金嗓皇后”，也有人译作“王都的金嗓子”。那几年她几乎跑遍了金边的舞厅，经纪人 Sok 先生给她排的是每晚至少两场，常去的有 Magasin d'État、Lotus d'Or 和 Mekong。她不专属任何一家唱片公司，按次给各家录音，这在当时的柬埔寨歌手里很普遍，收入并不算高。",
+     "year": 1969,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "转头批评从前的赞助人",
+     "text": "1970 年 3 月，西哈努克被国会罢免，朗诺建立亲美的高棉共和国。金边的摇滚乐手大多站到新政府一边，西哈努克转而和红色高棉联手之后更是如此。她发了一首〈The Traitor〉（叛徒），直接批评她从前的赞助人西哈努克，还直接加入了共和国军。因为宵禁，乐手们常常白天在俱乐部演出，台上能听到附近的枪炮声。",
+     "year": 1970,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Cambodian_rock_(1960s%E2%80%931970s)"
+    },
+    {
+     "title": "当了伞兵的歌手",
+     "text": "政变后夜总会因宵禁关门，她加入高棉国家武装力量第一空降师的乐队，没上过战场，在前线给休整的士兵唱歌。1971 年 9 月前后，她和弟弟 Ros Sokunthea、妹妹 Ros Sophean 一起在磅士卑边上的 Kamboul 完成了六周的伞兵训练，1973 年拿到伞兵徽章。这段时间她还录了不少后来最有名的歌，以及支持共和国、反对红色高棉的爱国歌曲。关于留下来的影像，两个维基条目说法不一：柬埔寨摇滚条目说她在演习中跳伞的一段影片是她唯一留存的视频；她本人的条目则说 1964 年在白马（Kep）走秀的一段影像是极少数留存下来的画面之一。",
+     "year": 1971,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "一首歌被拍成了电影",
+     "text": "〈Chnam Oun Dop-Pram Muy〉（我十六岁）到 1974 年初还是她最大的热门，1971 年 Chea You Than 拍了一部以这首歌为名、据它改编的电影。导演们常找她给电影唱歌：1966 年她在 Sun Bunly 的片子里演过小角色，1967 年第一次和 Sinn Sisamouth 为电影原声合唱，1973 年在 Sinn Sisamouth 的《The Unplanned Song》里第一次演主要角色，演的就是一个歌手。这些电影的影像至今没有找回来，但她录过的电影歌曲帮研究者确认了 250 多部在红色高棉时期失传的电影。",
+     "year": 1971,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "Cambodian Rocks",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "从拜林回到金边",
+     "text": "Pochentong 机场因炮击关闭前不久，她和 Pen Ran 飞到拜林参加省里的庆典，这是她最后一次已知的公开演出。拜林靠近泰国，当时相对平静，也没有宵禁。她的儿子、母亲和其他亲戚都在金边，她在城市陷落前赶了回去；也有说法称即将下台的政府曾想把她送出国。这几年她和军官 Srey Ya 一起生活，姐姐 Ros Saboeun 说那是被迫的。1975 年 4 月金边陷落，据亲戚 Song Hong 说，Srey Ya 被带走，推测已被杀；她和孩子、母亲被驱赶到磅士卑省的 Tro Pieng Tlong 村，路上她最小的三个孩子因脱水死去。",
+     "year": 1975,
+     "source": "Wikipedia",
+     "person": "Pen Ran",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "几种结局，都没有确证",
+     "text": "她在红色高棉时期失踪，下落至今没有确证，流传着几种说法。一，姐姐 Ros Saboeun 认为最可信的版本：根据亲戚 Song Hong 和一位叫 Mao 的证人各自的讲述，她被要求留在磅士卑给集体唱歌，1978 年和家人被牛车拉到 Phnom Srouch 县的 Chaom Sangkae 寺附近杀害。二，有幸存者说她在磅士卑的田里做苦工，隐瞒身份一段时间后被认出，丈夫被杀，她被迫嫁给一名红色高棉军官、为领导唱革命歌曲，婚姻中遭殴打，约 1977 年被带走处决。三，也有说法是她撑到 1978 年底或 1979 年初越南军队进入，随后在金边的 Calmette 医院死于营养不良；《卫报》2007 年的文章说，她的一位姐姐对 John Pirozzi 讲的就是医院这个版本。她的家人自己也承认，不知道她确切的结局。",
+     "year": 1978,
+     "source": "Wikipedia",
+     "person": "Ros Saboeun",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Ros_Serey_Sothea"
+    },
+    {
+     "title": "22 首里有 10 首是她",
+     "text": "1994 年，美国游客 Paul Wheeler 在暹粒的市场上买了几盘没有标签的磁带，把喜欢的歌编成一盘混音带。Parallel World 厂牌听到后，1996 年据此出了 13 首的黑胶《Cambodian Rocks》，压了 1000 张，卖完后又出了 22 首的 CD 版。Wheeler 没去查歌名和歌手，唱片上什么信息都没有，看起来像盗版。之后有兴趣的听众在网上合力辨认，发现 22 首里有 10 首是她唱的。",
+     "year": 1996,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "Cambodian Rocks",
+     "url": "https://en.wikipedia.org/wiki/Cambodian_rock_(1960s%E2%80%931970s)"
+    },
+    {
+     "title": "一位乐评人在深夜电视上听到她",
+     "text": "Nik Cohn 在《卫报》（原刊《观察家报》）上写，他是在深夜电视上看 Matt Dillon 的《City of Ghosts》（2002）时第一次听到她，第二天就去订了原声，里面有她三首歌。他把她和 Ronettes 的 Ronnie Spector 相比，说在他听过的同期柬埔寨歌手里，没有人在力度、音域和感情深度上比得上她，又说有些伴奏有点俗气、选的翻唱曲目也不总合适。他称〈I'm Sixteen〉是她最大的热门、也是高棉摇滚的代表曲。文章还讲到洛杉矶乐队 Dengue Fever 的来历：Ethan Holtzman 在柬埔寨搭皮卡时，司机放了一盘她的〈New Year's Eve〉，他回美国后组了乐队，主唱 Chhom Nimol 在首张专辑里唱了她八首歌。",
+     "year": 2007,
+     "source": "The Guardian",
+     "person": "",
+     "release": "",
+     "url": "https://www.theguardian.com/music/2007/may/20/worldmusic.features"
+    },
+    {
+     "title": "天上落下来的那朵花",
+     "text": "Cambodian Vintage Music Archive（CVMA）在 Bandcamp 上为她开了艺人页，把她的老单曲一张张数字化、重制后重新发行。2025 年 12 月，档案馆重新发行了 Apsara 的 R-9055 号单曲，A 面是〈Pka Reek Ler Meyk〉（天上开的花）。档案馆的介绍说，这是她最有力、也最有名的演唱之一，而歌里那朵从天上落回地面的花，说的就是当了伞兵、从飞机上跳下来的她自己。",
+     "year": 2025,
+     "source": "Cambodian Vintage Music Archive（Bandcamp）",
+     "person": "",
+     "release": "Apsara R-9055: Pka Reek Ler Meyk / Mean Roeung Ahvey?",
+     "url": "https://rossereysothea.bandcamp.com/album/apsara-lac-sea-r-9055-pka-reek-ler-meyk-mean-roeung-ahvey"
+    }
+   ],
+   "shows": [],
+   "shows_checked": "",
+   "shows_source": "",
+   "links": [
+    {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 29.0,
+     "reasons": [
+      "他最重要的对唱搭档，一般认为是他把她带进了国家电台",
+      "她最常合作的合唱搭档，《Cambodian Rocks》上也有他",
+      "同样来自柬埔寨",
+      "都是 迷幻摇滚、车库摇滚、高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "气质都偏 忧郁",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "都通向 Pen Ran、Yol Aularong、Huoy Meas、Mao Sareth"
+     ]
+    },
+    {
+     "id": "huoy-meas",
+     "name": "Huoy Meas",
+     "score": 28.0,
+     "reasons": [
+      "同一位老师门下的同学，和 Huoy Meas、Pen Ran 合唱过〈Kraumom Thang Bey〉",
+      "初到金边时同住 Sala Pov Om 寄宿处，也是合作过的歌手",
+      "同在马德望",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "气质都偏 忧郁",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "成立时间只差 1 年",
+      "都通向 Sinn Sisamouth、Pen Ran、Im Song Soeum、Mao Sareth"
+     ]
+    },
+    {
+     "id": "chhoun-malay",
+     "name": "Chhoun Malay",
+     "score": 25.0,
+     "reasons": [
+      "受 Chhoun Malay 影响",
+      "小时候听着她和 Mao Sareth 学唱，后来两人合出过一张单曲",
+      "同样来自柬埔寨",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "同在厂牌 Chanchhaya",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "成立时间只差 2 年",
+      "都通向 Sinn Sisamouth、Huoy Meas、Mao Sareth"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 23.5,
+     "reasons": [
+      "同乡、同校，同时期的头号女歌手，〈Chnam Oun 31〉就是回应她的歌",
+      "同时期的女歌手，两人一起演出、同上过多张单曲",
+      "同在马德望",
+      "都是 迷幻摇滚、车库摇滚",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "成立时间只差 1 年",
+      "都通向 Sinn Sisamouth、Pen Ram"
+     ]
+    },
+    {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 19.5,
+     "reasons": [
+      "Monorom Disque 那张七寸单曲的 A 面是她，B 面是 Yol Aularong",
+      "《Cambodian Rocks》和《Cambodian Nuggets》上都有他，《纽约时报》称他是早期朋克式的人物",
+      "同样来自柬埔寨",
+      "都是 迷幻摇滚、车库摇滚",
+      "同属 柬埔寨六七十年代摇滚",
+      "气质都偏 迷幻",
+      "都用高棉语演唱",
+      "都通向 Sinn Sisamouth"
+     ]
+    },
+    {
+     "id": "the-electric-prunes",
+     "name": "The Electric Prunes",
+     "score": 6,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚",
+      "气质都偏 迷幻",
+      "成立时间只差 1 年"
+     ]
+    },
+    {
+     "id": "yura-yura-teikoku",
+     "name": "ゆらゆら帝国（摇摆帝国）",
+     "score": 4,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚"
+     ]
+    },
+    {
+     "id": "sun-city-girls",
+     "name": "Sun City Girls",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "ogre-you-asshole",
+     "name": "Ogre You Asshole",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "maya-ongaku",
+     "name": "maya ongaku",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    }
+   ],
+   "leads": [
+    {
+     "name": "Im Song Soeum",
+     "why": "早期和她合唱〈Forsaken Love〉，据说也参与了发掘她"
+    },
+    {
+     "name": "Pen Ram",
+     "why": "Pen Ran 的妹妹，Bokor 那张单曲的 A 面是她"
+    },
+    {
+     "name": "Dengue Fever",
+     "why": "洛杉矶乐队，组队的起因就是她的一盘磁带，首张专辑翻唱了她八首歌"
+    },
+    {
+     "name": "Mao Sareth",
+     "why": "受其影响"
+    },
+    {
+     "name": "巴萨剧（Lakhon Bassac）",
+     "why": "受其影响"
+    },
+    {
+     "name": "Creedence Clearwater Revival",
+     "why": "受其影响"
+    }
+   ],
+   "timeline": {
+    "left": 18.18,
+    "width": 14.29,
+    "dots": [
+     {
+      "at": 16.88,
+      "year": 1963,
+      "title": "“Serey”这个名字从哪来"
+     },
+     {
+      "at": 18.18,
+      "year": 1964,
+      "title": "到金边，第一首歌就红了"
+     },
+     {
+      "at": 19.48,
+      "year": 1965,
+      "title": "半年的婚姻"
+     },
+     {
+      "at": 23.38,
+      "year": 1968,
+      "title": "用高棉语唱〈Proud Mary〉"
+     },
+     {
+      "at": 24.68,
+      "year": 1969,
+      "title": "西哈努克给的称号"
+     },
+     {
+      "at": 25.97,
+      "year": 1970,
+      "title": "转头批评从前的赞助人"
+     },
+     {
+      "at": 27.27,
+      "year": 1971,
+      "title": "当了伞兵的歌手"
+     },
+     {
+      "at": 27.27,
+      "year": 1971,
+      "title": "一首歌被拍成了电影"
+     },
+     {
+      "at": 32.47,
+      "year": 1975,
+      "title": "从拜林回到金边"
+     },
+     {
+      "at": 36.36,
+      "year": 1978,
+      "title": "几种结局，都没有确证"
+     },
+     {
+      "at": 59.74,
+      "year": 1996,
+      "title": "22 首里有 10 首是她"
+     },
+     {
+      "at": 74.03,
+      "year": 2007,
+      "title": "一位乐评人在深夜电视上听到她"
+     },
+     {
+      "at": 97.4,
+      "year": 2025,
+      "title": "天上落下来的那朵花"
+     }
+    ]
+   }
+  },
+  {
+   "id": "huoy-meas",
+   "name": "Huoy Meas",
+   "aliases": [
+    "ហួយ មាស",
+    "Houy Meas",
+    "Huy Meas",
+    "Meas Mathrey"
+   ],
+   "country": "柬埔寨",
+   "city": "马德望",
+   "where": "马德望，柬埔寨",
+   "formed": 1965,
+   "ended": 1975,
+   "years": "1965–1975",
+   "status": "like",
+   "status_label": "喜欢",
+   "note": "听过 Cambodian Vintage Music Archive（CVMA）2021 年整理的 35 首合集《Huoy Meas》。\n1946 年生于马德望省。六十年代中期到金边，在国家电台主持节目，是 1975 年以前柬埔寨最受欢迎的电台 DJ，同时也是当红歌手。英文维基百科说她的歌词常写自己的私事，声音忧郁，西哈努克拿她和 Édith Piaf 相比。\n1975 年红色高棉进城后，她和金边居民一起被赶到乡下，此后下落不明。英文维基百科写她约 1977 年去世，CVMA 写“推测 1977 年去世”，怎么死的有几种互相冲突的说法，没有一种得到证实。所以时间线上的结束年份记的是她的职业生涯被打断的 1975 年。起始年份 1965 是她在歌唱比赛拿第一、开始唱歌的年份，出自纪录片资料袋的年表和一篇粉丝博客；她最早的唱片是哪一年出的，我没有查到。",
+   "added": "2026-11-23",
+   "genres": [
+    "高棉流行",
+    "流行",
+    "博莱罗"
+   ],
+   "dims": [
+    {
+     "key": "genres",
+     "label": "类型",
+     "values": [
+      "高棉流行",
+      "流行",
+      "博莱罗"
+     ]
+    },
+    {
+     "key": "scenes",
+     "label": "场景与运动",
+     "values": [
+      "柬埔寨六七十年代摇滚"
+     ]
+    },
+    {
+     "key": "labels",
+     "label": "厂牌",
+     "values": [
+      "Wat Phnom Disques",
+      "The Cambodian Vintage Music Archive"
+     ]
+    },
+    {
+     "key": "members",
+     "label": "成员",
+     "values": [
+      "Huoy Meas"
+     ]
+    },
+    {
+     "key": "sound",
+     "label": "声音",
+     "values": [
+      "女声独唱",
+      "男女对唱"
+     ]
+    },
+    {
+     "key": "moods",
+     "label": "气质",
+     "values": [
+      "忧郁",
+      "抒情"
+     ]
+    },
+    {
+     "key": "themes",
+     "label": "主题与文化关联",
+     "values": [
+      "爱情",
+      "个人遭遇",
+      "地名与风物"
+     ]
+    },
+    {
+     "key": "languages",
+     "label": "语言",
+     "values": [
+      "高棉语"
+     ]
+    },
+    {
+     "key": "x:合唱过",
+     "label": "合唱过",
+     "values": [
+      "Sinn Sisamouth",
+      "Im Song Soeum",
+      "Ros Sereysothea",
+      "Pen Ran",
+      "Mao Sareth",
+      "Sos Math",
+      "Dara Chom Chan"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "/images/music/ba965f96358ff87db58ff0973411e0a6.webp",
+    "width": 889,
+    "height": 1200
+   },
+   "photo_credit": "Wat Phnom Disques 七寸单曲〈Nuit de Sekong〉（45-5119）封套上的肖像，裁出了左侧头像；摄影者与年份不详，扫描图取自 The Cambodian Vintage Music Archive 网站，非自由授权",
+   "heard": 2,
+   "strip": {
+    "first": 1965,
+    "last": 2023,
+    "width": 640,
+    "pad": 14,
+    "dots": [
+     {
+      "x": 541.6,
+      "y": 37,
+      "year": 2015,
+      "title": "Don't Think I've Forgotten（电影原声）",
+      "heard": false
+     },
+     {
+      "x": 583.8,
+      "y": 37,
+      "year": 2019,
+      "title": "Cambodian Nuggets",
+      "heard": true
+     },
+     {
+      "x": 604.9,
+      "y": 37,
+      "year": 2021,
+      "title": "Huoy Meas",
+      "heard": true
+     },
+     {
+      "x": 604.9,
+      "y": 27,
+      "year": 2021,
+      "title": "The Best of Huoy Meas, Vol. 1",
+      "heard": false
+     },
+     {
+      "x": 604.9,
+      "y": 17,
+      "year": 2021,
+      "title": "ហ៊ួយ មាស",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 37,
+      "year": 2023,
+      "title": "រាត្រីសេកុង - Single",
+      "heard": false
+     }
+    ]
+   },
+   "releases": [
+    {
+     "title": "Don't Think I've Forgotten（电影原声）",
+     "year": 2015,
+     "kind": "合集",
+     "note": "纪录片《Don't Think I've Forgotten》的原声，Dust-to-Digital 2015 年 5 月 12 日发行，歌曲为 CD 重新做了母带。她的〈Unique Child〉是第 4 首。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/5ea04e70a1e4142d22d3f693ff38f568.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Unique Child"
+     ],
+     "stories": [
+      {
+       "index": 9,
+       "title": "原声唱片里的〈Unique Child〉"
+      }
+     ]
+    },
+    {
+     "title": "Cambodian Nuggets",
+     "year": 2019,
+     "kind": "合集",
+     "note": "Akenaton Records 的 12 首黑胶合集（AKENAT 002LP），限量 500 张。她的一首在第 5 首，是和 Dara Chom Chan 的合唱。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6bd906c179c4dad7d4d30499088bfb1e.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Nek Na Min Rom (Who Isn't Dancing)"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Huoy Meas",
+     "year": 2021,
+     "kind": "合集",
+     "note": "CVMA 2021 年 12 月 7 日在流媒体上发行的 35 首合集，按高棉文标题的字母顺序排列。曲目只有高棉文标题，括号里的英文译名取自同月的《The Best of Huoy Meas, Vol. 1》。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/2f5c25e092d0ed97950fb07502398647.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "កម្សាន្តស្រះស្រង់",
+      "កូនអើយកុំសួរ",
+      "ចង់តែនៅក្រមុំ",
+      "ចន្ទូរុះលំអង",
+      "ចម្រៀងរាត្រី",
+      "ចម្រៀងលក់ផ្កា",
+      "ចិត្តក្រមុំ",
+      "ត្រពាំងពាយ",
+      "នឹកហើយនឹកទៀត",
+      "បំណុលជីវិត",
+      "បានអ្វីផ្ញើអូន",
+      "បុប្ផាអណ្តែតតាមទឹក",
+      "ប្រុសចិត្តព្រាន",
+      "ផ្ញើបំណងលើច័ន្ទ",
+      "ពិសស្នេហ៍",
+      "ព្រះច័ន្ទរះលើទន្លេមេគង្គ",
+      "ភក្តីភាពព្រះនាងក្លាំពូ",
+      "ភ្លេងបើកវាំងនន",
+      "មករាំលេង",
+      "មួយជីវិតចែកជាពីរ",
+      "មើលដួងច័ន្ទ",
+      "មើលមាត់ទន្លេ",
+      "រង់ចាំក្រោមពន្លឺចន្រ្ទា",
+      "រាត្រីភ្នំពេញ",
+      "សំដីបុរស (A Man’s Word)",
+      "សត្យា (Satya)",
+      "សម្ផស្សបុរីជូឡុង (The Beauty of Borei Chulong)",
+      "ស្ទឹងស្នេហា (River of Love)",
+      "ស្នេហាដែលគេបោះបង់ចោល (Abandoned Love)",
+      "ស្រឡាញ់បងណាស់ (I Love You So Much)",
+      "ស្អាតណាស់ (So Beautiful)",
+      "ស្អែកហើយស្អែកទៀត (Tomorrow and Tomorrow Again)",
+      "អស្ចារ្យណាស់សង្សារខ្ញុំ",
+      "អូនសូមផ្ញើចិត្ត (I Give You My Heart)",
+      "អូនស្នេហ៍តែបង (I Love Only You)"
+     ],
+     "stories": [
+      {
+       "index": 10,
+       "title": "一首歌和一座林中废城"
+      },
+      {
+       "index": 11,
+       "title": "CVMA 一个月里放出五张"
+      }
+     ]
+    },
+    {
+     "title": "The Best of Huoy Meas, Vol. 1",
+     "year": 2021,
+     "kind": "合集",
+     "note": "CVMA 2021 年 12 月 16 日发行的十首精选，是这批重发里唯一给了英文译名的一张，十首都在那张 35 首的合集里。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/9b4c30990d5ec56766041ac7fdbb8e8d.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "អូនសូមផ្ញើចិត្ត (I Give You My Heart)",
+      "ស្អែកហើយស្អែកទៀត (Tomorrow and Tomorrow Again)",
+      "អូនស្នេហ៍តែបង (I Love Only You)",
+      "ស្អាតណាស់ (So Beautiful)",
+      "ស្រឡាញ់បងណាស់ (I Love You So Much)",
+      "ស្នេហាដែលគេបោះបង់ចោល (Abandoned Love)",
+      "ស្ទឺងស្នេហា (River of Love)",
+      "សម្ផស្សបុរីជូឡុង (The Beauty of Borei Chulong)",
+      "សត្យា (Satya)",
+      "សំដីបុរស (A Man’s Word)"
+     ],
+     "stories": []
+    },
+    {
+     "title": "ហ៊ួយ មាស",
+     "year": 2021,
+     "kind": "合集",
+     "note": "CVMA 发行的 16 首合集，和 35 首那张没有重复曲目。Apple Music 上的发行日期写 2021 年 11 月 16 日，版权行却写 ℗ 2023，具体哪年上架不确定。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/7404e1b8fd2504c8ee165fa885bdabf3.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "អូនចង់រាំជាមួយបង (I Want to Dance with You)",
+      "សុបិនស្នេហា (Dreamed Love)",
+      "សុំញញឹមម្តងទៀត (Please Smile One More Time)",
+      "បងក្បត់អូនហើយ (You Have Betrayed Me)",
+      "អូនព្រមស្ម័គ្រ (I Willingly Agree to Love You)",
+      "សន្យាជួបគ្នាថ្ងៃនេះ (You Have Promised to Meet Today)",
+      "សំដីចុងក្រោយ (Last Words)",
+      "ជឿអូនចុះ (Please Trust Me)",
+      "ចិត្តអើយកុំនឹក (I Can't Stop Thinking of You)",
+      "វិប្បដិសារីសម្ភស្សភួង (Somphos Poung's Remorse)",
+      "ទឹកភ្នែកដក់លើភក្រ្តា (Tears on My Face)",
+      "រាំបូស្សាណូវ៉ា (Dance Bossanova)",
+      "រាត្រីសេកុង (Sekong Night)",
+      "ល្ខោនជីវិត (The Drama of Life)",
+      "អូនមិនស្ម័គ្រ (I Do Not Love You)",
+      "បេះចិត្តខ្ញុំចុះ (Take My Heart If You Wish)"
+     ],
+     "stories": []
+    },
+    {
+     "title": "រាត្រីសេកុង - Single",
+     "year": 2023,
+     "kind": "单曲",
+     "note": "CVMA 2023 年 4 月 3 日重发的单曲，封面沿用 Wat Phnom Disques 的原版七寸封套（45-5119，法文名 Nuit de Sekong），词曲 Sinn Sisamouth。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/eba1b90847968c729ef3aa6a8b0a7a3c.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "រាត្រីសេកុង"
+     ],
+     "stories": [
+      {
+       "index": 12,
+       "title": "〈Nuit de Sekong〉的老封套"
+      }
+     ]
+    }
+   ],
+   "people": [
+    {
+     "name": "Huoy Meas",
+     "role": "歌手、电台主持",
+     "years": "1965 到 1975",
+     "note": "高棉文写作 ហួយ មាស，也拼作 Houy Meas、Huy Meas。英文维基百科和 CVMA 都写她 1946 年 1 月 6 日生于马德望省。英文维基百科说她又名 Meas Mathrey，这也是她电台节目的名字；DynamicKhmer 博客写作 Meas Metrey，说是 1969 年电台给她的称号。1975 年后下落不明，一般写作约 1977 年去世，死因说法不一，均未证实。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 5,
+       "title": "电台被接管，她被赶出金边"
+      }
+     ]
+    },
+    {
+     "name": "Sinn Sisamouth",
+     "role": "歌手、作曲",
+     "years": "1960 年代到 1975",
+     "note": "那个年代最有名的男歌手。《Dontrey》把他和 Huoy Meas 一起列为 Samach Cheat 歌唱比赛的评委。她的〈Nuit de Sekong〉（纪录片里叫〈Good Evening Sekang〉）词曲都是他写的。CVMA 发过多张两人的对唱单曲。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 8,
+       "title": "纪录片里的四首歌"
+      },
+      {
+       "index": 12,
+       "title": "〈Nuit de Sekong〉的老封套"
+      }
+     ]
+    },
+    {
+     "name": "Im Song Soeum",
+     "role": "歌手、对唱搭档",
+     "years": "1965 到 1972",
+     "note": "CVMA 网站说他 1943 年生于 Kampong Preah，1972 年 3 月 16 日在马德望去世，人们记得他是因为他和 Huoy Meas、Ros Sereysothea、Chun Vann 的合唱。据 DynamicKhmer 博客，他是 Huoy Meas 在马德望的学长，在她落榜后劝她继续唱，又和她一起去了金边。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Pen Ran",
+     "role": "歌手",
+     "years": "1960 年代",
+     "note": "也拼作 Pan Ron、Pen Rorn，最早转唱摇滚的女歌手之一。据 DynamicKhmer 博客，她和 Huoy Meas 是马德望的同校同学，1965 年底一起搬到金边。纪录片用了她、Ros Serey Sothea 和 Huoy Meas 三人合唱的〈Kraumom Thang Bey〉，CVMA 在 2022 年把它（〈ក្រមុំទាំងបី〉）作为单曲重发。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 2,
+       "title": "从马德望的酒吧到国家电台"
+      }
+     ]
+    },
+    {
+     "name": "Ros Sereysothea",
+     "role": "歌手",
+     "years": "1960 年代",
+     "note": "被西哈努克封为“金嗓子王后”。据 DynamicKhmer 博客，她 1962 年底进了马德望的 Net Yorng 中学，和 Huoy Meas、Pen Ran、Im Song Soeum 同在 Bun Thorng 老师门下。三人合唱过〈Kraumom Thang Bey〉，CVMA 也发过她和 Huoy Meas 的对唱。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Mao Sareth",
+     "role": "歌手",
+     "years": "1960 年代",
+     "note": "早一辈的女歌手。据 DynamicKhmer 博客，Huoy Meas 1965 年比赛唱的就是 Mao Sareth 原唱的〈Reatrey Soma〉。英文维基百科说 Huoy Meas 在电台采访过她；两人也同列 Samach Cheat 的评委。CVMA 2022 年发过两人的单曲。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 1,
+       "title": "唱 Mao Sareth 的歌拿了第一"
+      }
+     ]
+    },
+    {
+     "name": "Ma Laopy",
+     "role": "词曲作者",
+     "years": "1960 年代",
+     "note": "据《Dontrey》，他是 Samach Cheat 歌唱比赛的主持人。据 DynamicKhmer 博客，他给 Huoy Meas 写了很多歌，有她独唱的，也有她和 Im Song Soeum 对唱的。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 4,
+       "title": "全国歌唱比赛的评委"
+      }
+     ]
+    },
+    {
+     "name": "Dara Chom Chan",
+     "role": "歌手",
+     "years": "",
+     "note": "《Cambodian Nuggets》第 5 首〈Nek Na Min Rom〉是和 Huoy Meas 的合唱；《Cambodian Rocks》上和 Ros Sereysothea 合唱的 Dara Jamchan 可能是同一人。除此之外我没有查到资料。",
+     "projects": [],
+     "stories": []
+    }
+   ],
+   "stories": [
+    {
+     "title": "火车站职员家的小女儿",
+     "text": "据 DynamicKhmer 博客上的生平（作者 Pok Panhavuth，说是依据高棉语维基百科等资料），她 1946 年 1 月 6 日生在马德望省桑河县的 Svay Por 乡，是家里三个孩子中最小的，父亲在马德望火车站工作。小时候她常陪祖母去寺庙，帮着诵经、吟唱 smot，还给不识字的老人讲故事。六十年代初她在马德望的 Net Yorng 女子中学念书，同学里有 Pen Ran，学长是 Im Song Soeum，1962 年底 Ros Sereysothea 也来了。几个人课余都去 Bun Thorng 老师家补课，这位老师会弹曼陀林和 chapey，也教他们唱歌。这些细节多半来自老师之子 Keo Chanbo 的回忆，我没能在别处核对。",
+     "year": 1946,
+     "source": "DynamicKhmer（Pok Panhavuth 的博客）",
+     "person": "",
+     "release": "",
+     "url": "https://dynamickhmer.blogspot.com/p/huy-meas.html"
+    },
+    {
+     "title": "唱 Mao Sareth 的歌拿了第一",
+     "text": "同一篇博客说，1965 年初马德望办了一场为期三天的 Sakmach Cheat 集会，她的老师在筹委会里，叫她上台吟诵、讲故事，又劝她报名歌唱比赛。她唱了 Mao Sareth 原唱的〈Reatrey Soma〉（月夜），拿到女声第一名。同年年中她没考过国家文凭考试，从此不再上学，躲在家里谁也不见。是 Im Song Soeum 上门劝她往好处想，又介绍她进马德望的宣传部门唱歌。",
+     "year": 1965,
+     "source": "DynamicKhmer（Pok Panhavuth 的博客）",
+     "person": "Mao Sareth",
+     "release": "",
+     "url": "https://dynamickhmer.blogspot.com/p/huy-meas.html"
+    },
+    {
+     "title": "从马德望的酒吧到国家电台",
+     "text": "博客接着写：她和 Pen Ran、Im Song Soeum 先在马德望的 Steung Khiev 酒吧一起唱，后来 Ros Sereysothea 也加入了。1965 年底三人搬到金边，住在 Tuol Kork 一带，给宣传部门、餐馆和酒吧唱歌。之后她被介绍进国家电台，主持文化、流行歌曲、歌曲讲解等节目，周末还参加广播剧（Lakhorn Niyeay）的演出。词曲作者 Ma Laopy 给她写了很多歌。她也唱过歌颂建设成就的〈Reatrey Phnom Penh〉（金边之夜），听过的那张合集第 24 首 រាត្រីភ្នំពេញ 看来就是这首。",
+     "year": 1965,
+     "source": "DynamicKhmer（Pok Panhavuth 的博客）",
+     "person": "Pen Ran",
+     "release": "",
+     "url": "https://dynamickhmer.blogspot.com/p/huy-meas.html"
+    },
+    {
+     "title": "把婚姻写进歌里",
+     "text": "博客说，她进电台没几个月，电台的一位鼓手就去马德望向她父母提亲，两人结婚，1966 年有了一个女儿。按 Keo Chanbo 的说法，这段婚姻不顺：丈夫常喝醉，婆家指责她把收入偷偷留给娘家。一次争吵后她离开了那个家，没能带走女儿。分开以后，前夫写歌责怪她，她也写歌回应，比如〈Pka Sla Rus Roy〉，她还把这首改编成了电台广播剧。1969 年她在电台得到“Meas Metrey”这个称号，同年与一名警官再婚。这一段只有这一个来源。",
+     "year": 1966,
+     "source": "DynamicKhmer（Pok Panhavuth 的博客）",
+     "person": "",
+     "release": "",
+     "url": "https://dynamickhmer.blogspot.com/p/huy-meas.html"
+    },
+    {
+     "title": "全国歌唱比赛的评委",
+     "text": "金边皇家大学媒体与传播系学生 2011 年编的刊物《Dontrey》写到 Samach Cheat：这是西哈努克当国家元首时设立的民众与政府公开见面的活动，其中的歌唱比赛一连三个晚上，在电视和电台直播，参赛者来自各省。评委都是名歌手：Sinn Sisamouth、Ly Tek、Touch Teng、Houy Meas、Mao Sareth 和 Chhoun Malai，按嗓音、台风和服装打分，主持人是作曲家 Ma Laopy。磅同省的一位村民回忆，每晚七点全家围着收音机，她把参赛者的名字一个个记下，和兄弟打赌谁会赢。文章没有说 Houy Meas 是哪一年当的评委；文中受访的歌手 Hem Sovann 是 1968 年参赛的。",
+     "year": 1968,
+     "source": "Dontrey – the Music of Cambodia（金边皇家大学媒体与传播系，2011）",
+     "person": "Ma Laopy",
+     "release": "",
+     "url": "https://southeastasiancinema.wordpress.com/wp-content/uploads/2011/10/dontreyfinal.pdf"
+    },
+    {
+     "title": "电台被接管，她被赶出金边",
+     "text": "英文维基百科的 Huoy Meas 条目说，直到 1975 年 4 月红色高棉掌权，她一直是柬埔寨最受欢迎的女电台 DJ，在国家电台采访过 Mao Sareth、Sos Math 等音乐人。红色高棉进城后最早做的事之一，就是接管她工作的国家电台。她被认为和几百万金边居民一样，被勒令离城去乡下当农工。条目把她的生卒写作 1946 年 1 月 6 日到约 1977 年，同时说明她的确切下落从未得到证实。条目外链里有一段 1975 年她主持节目的录音，节目名叫 Meas Mathrey。",
+     "year": 1975,
+     "source": "Wikipedia",
+     "person": "Huoy Meas",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Huoy_Meas"
+    },
+    {
+     "title": "另一种说法：在马德望被认了出来",
+     "text": "DynamicKhmer 博客的说法更具体，但同样没有旁证：1975 年 4 月 17 日她被赶出金边，丈夫那天被叫去迎接西哈努克，此后再没回来。她带着两个儿子坐火车去了马德望省的 Moung Ruessei 县，隐瞒身份过日子。1977 年 4 月 17 日红色高棉掌权两周年那天，她的身份暴露，白天被叫去唱歌，夜里被带走杀害。博客认为原因是她在朗诺时期唱过很多爱国歌曲。两个儿子活了下来，后来去了美国。",
+     "year": 1977,
+     "source": "DynamicKhmer（Pok Panhavuth 的博客）",
+     "person": "",
+     "release": "",
+     "url": "https://dynamickhmer.blogspot.com/p/huy-meas.html"
+    },
+    {
+     "title": "Srey Channthy 讲的版本",
+     "text": "2011 年 9 月，记者 Kevin E.G. Perry 写了一篇关于 The Cambodian Space Project 的报道，乐队官网把它转载在简介页上。这支乐队 2009 年由澳大利亚音乐人 Julien Poulson 和歌手 Srey Thy（Srey Channthy）组成，翻唱六十年代的柬埔寨老歌，也写自己的歌。文中说 Sinn Sisamouth、Ros Sereysothea、Pan Ron 和 Houy Meas 都被杀害，Srey Thy 向记者讲了 Houy Meas 遭士兵轮奸、遗体被毁的经过。这是 Srey Thy 的讲述，文章没有交代她从哪里得知。",
+     "year": 2011,
+     "source": "Kevin E.G. Perry（转载于 The Cambodian Space Project 官网，网页存档）",
+     "person": "",
+     "release": "",
+     "url": "https://web.archive.org/web/20180108062801/http://cambodianspaceproject.org/biography/"
+    },
+    {
+     "title": "纪录片里的四首歌",
+     "text": "John Pirozzi 导演的纪录片《Don't Think I've Forgotten: Cambodia's Lost Rock and Roll》2014 年完成，片长 106 分钟。发行方 Argot Pictures 的资料袋把 Huoy Meas 列为片中出现的歌手之一，所附年表在 1965 年写着：Huy Meas 在一次歌唱比赛中得了第一名。片中用到她的歌有 Mer Bun 作曲的〈Waiting Wedding〉、〈Unique Child〉、Sinn Sisamouth 作曲的〈Good Evening Sekang〉，还有她和 Ros Serey Sothea、Pen Ran 三人合唱的〈Kraumom Thang Bey〉。导演在声明里说，为了拼出这段历史，他在四个国家拍了 75 场访谈。",
+     "year": 2014,
+     "source": "Argot Pictures 资料袋",
+     "person": "Sinn Sisamouth",
+     "release": "",
+     "url": "https://argotpictures.com/film/dont-think-ive-forgotten-cambodias-lost-rock-and-roll/press-kit"
+    },
+    {
+     "title": "原声唱片里的〈Unique Child〉",
+     "text": "电影原声 2015 年 5 月 12 日由 Dust-to-Digital 发行，收了片中只出现片段的几首歌的完整版本，厂牌的人帮忙找到原版录音，为 CD 重新做了母带。她的〈Unique Child〉排在第 4 首，长 4 分 54 秒，作者和年份都空着。条目也提醒，同一首歌在不同合集里的英文译名常常不一样。",
+     "year": 2015,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "Don't Think I've Forgotten（电影原声）",
+     "url": "https://en.wikipedia.org/wiki/Don%27t_Think_I%27ve_Forgotten"
+    },
+    {
+     "title": "一首歌和一座林中废城",
+     "text": "2016 年 10 月，《柬埔寨日报》的 Michelle Vachon 写了摄影师 Kim Hak 的新系列《Tioulong, Echoes from a Golden Past》。他在磅士卑省基里隆国家公园的松林里，拍下五十年代给中层公务员盖的一片房子。那里当年叫 Tioulongville，以官员 Nhiek Tioulong 命名，有医院和自来水，七十年代战乱后被废弃。Kim Hak 说，这个地方出现在一首六十年代的情歌里，就是 Houy Meas 唱的〈Samros Borey Tioulong〉，他在松林里听这首歌，觉得放松又浪漫。听过的那张合集第 27 首 សម្ផស្សបុរីជូឡុង（CVMA 译作 The Beauty of Borei Chulong）看来就是这首。",
+     "year": 2016,
+     "source": "The Cambodia Daily（网页存档）",
+     "person": "",
+     "release": "Huoy Meas",
+     "url": "https://web.archive.org/web/20170906071617/https://www.cambodiadaily.com/culture/abandoned-forest-town-reflects-beauty-golden-past-119235/"
+    },
+    {
+     "title": "CVMA 一个月里放出五张",
+     "text": "2021 年 12 月，Cambodian Vintage Music Archive 在流媒体上集中发行了她的录音：3 日是一张两首歌的重制单曲，7 日是 35 首的《Huoy Meas》，16 日是十首的《The Best of Huoy Meas, Vol. 1》，24 日和 28 日又各出了一张十首的专辑。后面三张加起来三十首，全都收在那张 35 首里，只是个别标题的高棉文拼法不同；35 首那张多出的五首里有〈រាត្រីភ្នំពេញ〉。这批唱片里只有《Best of》标了英文译名。",
+     "year": 2021,
+     "source": "Apple Music（iTunes 资料）",
+     "person": "",
+     "release": "Huoy Meas",
+     "url": "https://music.apple.com/us/album/huoy-meas/1691110555"
+    },
+    {
+     "title": "〈Nuit de Sekong〉的老封套",
+     "text": "2023 年 4 月，CVMA 把〈រាត្រីសេកុង〉（Sekong 之夜）单独重发，封面直接用了原版七寸唱片的封套：Wat Phnom Disques 出版，编号 45-5119，法文标题 Nuit de Sekong，标明是 boléro-twist，由 Houy-Meas 演唱，词曲 Sinn Sisamouth。封套上没有年份。",
+     "year": 2023,
+     "source": "Apple Music（CVMA 发行）",
+     "person": "Sinn Sisamouth",
+     "release": "រាត្រីសេកុង - Single",
+     "url": "https://music.apple.com/us/album/1680601068"
+    }
+   ],
+   "shows": [],
+   "shows_checked": "",
+   "shows_source": "",
+   "links": [
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 28.0,
+     "reasons": [
+      "初到金边时同住 Sala Pov Om 寄宿处，也是合作过的歌手",
+      "同一位老师门下的同学，和 Huoy Meas、Pen Ran 合唱过〈Kraumom Thang Bey〉",
+      "同在马德望",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "气质都偏 忧郁",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "成立时间只差 1 年",
+      "都通向 Pen Ran、Im Song Soeum、Sinn Sisamouth、Mao Sareth"
+     ]
+    },
+    {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 22.0,
+     "reasons": [
+      "同时代的歌手和电台摇滚节目主持人，他的名气也没有盖过她",
+      "〈Nuit de Sekong〉的词曲作者，也和她对唱过很多首",
+      "同样来自柬埔寨",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "声音上都有 男女对唱",
+      "气质都偏 忧郁",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "都通向 Pen Ran、Mao Sareth"
+     ]
+    },
+    {
+     "id": "chhoun-malay",
+     "name": "Chhoun Malay",
+     "score": 19.0,
+     "reasons": [
+      "一起做过 Samach Cheat 歌曲比赛的评委，也同在《Don't Think I've Forgotten》原声里",
+      "同样来自柬埔寨",
+      "都是 高棉流行",
+      "同属 柬埔寨六七十年代摇滚",
+      "同在厂牌 The Cambodian Vintage Music Archive",
+      "都关联到 爱情",
+      "都用高棉语演唱",
+      "成立时间只差 3 年",
+      "都通向 Sinn Sisamouth、Mao Sareth"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 17.5,
+     "reasons": [
+      "马德望的同学，1965 年底一起到金边",
+      "同在马德望",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "合唱过相同：Sinn Sisamouth、Ros Sereysothea",
+      "成立时间只差 2 年",
+      "都通向 Ros Sereysothea、Sinn Sisamouth"
+     ]
+    },
+    {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 6.5,
+     "reasons": [
+      "同样来自柬埔寨",
+      "同属 柬埔寨六七十年代摇滚",
+      "都用高棉语演唱",
+      "都通向 Sinn Sisamouth"
+     ]
+    }
+   ],
+   "leads": [
+    {
+     "name": "Im Song Soeum",
+     "why": "她最常见的对唱搭档之一，CVMA 发了很多两人的单曲"
+    },
+    {
+     "name": "Mao Sareth",
+     "why": "她 1965 年比赛唱的是 Mao Sareth 的〈Reatrey Soma〉，后来又在电台采访过她"
+    },
+    {
+     "name": "Sos Math",
+     "why": "英文维基百科说她在电台采访过他，CVMA 发过两人的对唱单曲"
+    },
+    {
+     "name": "The Cambodian Space Project",
+     "why": "翻唱六十年代老歌的乐队，主唱 Srey Channthy 向记者讲过 Huoy Meas 的遭遇"
+    }
+   ],
+   "timeline": {
+    "left": 19.48,
+    "width": 12.99,
+    "dots": [
+     {
+      "at": 19.48,
+      "year": 1965,
+      "title": "唱 Mao Sareth 的歌拿了第一"
+     },
+     {
+      "at": 19.48,
+      "year": 1965,
+      "title": "从马德望的酒吧到国家电台"
+     },
+     {
+      "at": 20.78,
+      "year": 1966,
+      "title": "把婚姻写进歌里"
+     },
+     {
+      "at": 23.38,
+      "year": 1968,
+      "title": "全国歌唱比赛的评委"
+     },
+     {
+      "at": 32.47,
+      "year": 1975,
+      "title": "电台被接管，她被赶出金边"
+     },
+     {
+      "at": 35.06,
+      "year": 1977,
+      "title": "另一种说法：在马德望被认了出来"
+     },
+     {
+      "at": 79.22,
+      "year": 2011,
+      "title": "Srey Channthy 讲的版本"
+     },
+     {
+      "at": 83.12,
+      "year": 2014,
+      "title": "纪录片里的四首歌"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "原声唱片里的〈Unique Child〉"
+     },
+     {
+      "at": 85.71,
+      "year": 2016,
+      "title": "一首歌和一座林中废城"
+     },
+     {
+      "at": 92.21,
+      "year": 2021,
+      "title": "CVMA 一个月里放出五张"
+     },
+     {
+      "at": 94.81,
+      "year": 2023,
+      "title": "〈Nuit de Sekong〉的老封套"
+     }
+    ]
+   }
+  },
   {
    "id": "the-electric-prunes",
    "name": "The Electric Prunes",
@@ -169,7 +4525,7 @@
     "height": 548
    },
    "photo_credit": "Reprise Records 的宣传照，刊于 1966 年 11 月 19 日的 Billboard，为〈I Had Too Much to Dream〉做的广告；公有领域，Wikimedia Commons：File:The Electric Prunes.png",
-   "heard": 1,
+   "heard": 2,
    "strip": {
     "first": 1965,
     "last": 2014,
@@ -188,7 +4544,7 @@
       "y": 27,
       "year": 1967,
       "title": "Underground",
-      "heard": false
+      "heard": true
      },
      {
       "x": 51.5,
@@ -296,7 +4652,7 @@
      "year": 1967,
      "kind": "专辑",
      "note": "第二张，制作人管得少了，大部分是乐队自己的歌。没有热门单曲，只排到 Billboard 第 172 位。2011 年 MGMT 的 Andrew VanWyngarden 把它选进 NME 的“你没听过的一百张最佳专辑”。",
-     "heard": false,
+     "heard": true,
      "fav": false,
      "cover": {
       "src": "/images/music/b3b4f7486b64e3c6a9da285c41fa0667.webp",
@@ -720,6 +5076,45 @@
    "shows_source": "",
    "links": [
     {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 6,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚",
+      "声音上都有 fuzz 吉他",
+      "气质都偏 迷幻"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 6,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚",
+      "声音上都有 fuzz 吉他",
+      "成立时间只差 2 年"
+     ]
+    },
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 6,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚",
+      "气质都偏 迷幻",
+      "成立时间只差 1 年"
+     ]
+    },
+    {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 5,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚",
+      "声音上都有 fuzz 吉他"
+     ]
+    },
+    {
      "id": "yura-yura-teikoku",
      "name": "ゆらゆら帝国（摇摆帝国）",
      "score": 5,
@@ -808,86 +5203,86 @@
     }
    ],
    "timeline": {
-    "left": 7.46,
-    "width": 91.05,
+    "left": 19.48,
+    "width": 79.22,
     "dots": [
      {
-      "at": 7.46,
+      "at": 19.48,
       "year": 1965,
       "title": "从塔夫特高中的冲浪车库乐队开始"
      },
      {
-      "at": 8.96,
+      "at": 20.78,
       "year": 1966,
       "title": "“没人会忘掉这个名字”"
      },
      {
-      "at": 8.96,
+      "at": 20.78,
       "year": 1966,
       "title": "一段没按录音键的倒放吉他"
      },
      {
-      "at": 10.45,
+      "at": 22.08,
       "year": 1967,
       "title": "排到第 11 位的单曲"
      },
      {
-      "at": 10.45,
+      "at": 22.08,
       "year": 1967,
       "title": "首张专辑里乐队只写了两首"
      },
      {
-      "at": 10.45,
+      "at": 22.08,
       "year": 1967,
       "title": "〈Get Me to the World on Time〉"
      },
      {
-      "at": 10.45,
+      "at": 22.08,
       "year": 1967,
       "title": "《Underground》：终于写自己的歌"
      },
      {
-      "at": 10.45,
+      "at": 22.08,
       "year": 1967,
       "title": "在伦敦地下场所巡演"
      },
      {
-      "at": 11.94,
+      "at": 23.38,
       "year": 1968,
       "title": "一整套拉丁语弥撒"
      },
      {
-      "at": 11.94,
+      "at": 23.38,
       "year": 1968,
       "title": "唯一一场现场：“都来 E 调即兴”"
      },
      {
-      "at": 11.94,
+      "at": 23.38,
       "year": 1968,
       "title": "名字属于制作人"
      },
      {
-      "at": 13.43,
+      "at": 24.68,
       "year": 1969,
       "title": "“新改良版”的最后一张"
      },
      {
-      "at": 17.91,
+      "at": 28.57,
       "year": 1972,
       "title": "因为《Nuggets》被重新听见"
      },
      {
-      "at": 58.21,
+      "at": 63.64,
       "year": 1999,
       "title": "31 年后重新录音"
      },
      {
-      "at": 76.12,
+      "at": 79.22,
       "year": 2011,
       "title": "Tulin 去世"
      },
      {
-      "at": 97.01,
+      "at": 97.4,
       "year": 2025,
       "title": "Lowe 去世"
      }
@@ -1723,101 +6118,101 @@
     }
    ],
    "timeline": {
-    "left": 19.4,
-    "width": 74.63,
+    "left": 29.87,
+    "width": 64.94,
     "dots": [
      {
-      "at": 17.91,
+      "at": 28.57,
       "year": 1972,
       "title": "两个想当诗人的逃学少年"
      },
      {
-      "at": 19.4,
+      "at": 29.87,
       "year": 1973,
       "title": "名字是 Hell 起的"
      },
      {
-      "at": 20.9,
+      "at": 31.17,
       "year": 1974,
       "title": "CBGB 的第一个舞台"
      },
      {
-      "at": 20.9,
+      "at": 31.17,
       "year": 1974,
       "title": "Eno 录的小样“又冷又脆”"
      },
      {
-      "at": 22.39,
+      "at": 32.47,
       "year": 1975,
       "title": "Hell 被要求“别乱动”"
      },
      {
-      "at": 22.39,
+      "at": 32.47,
       "year": 1975,
       "title": "第一张单曲差点气走 Lloyd"
      },
      {
-      "at": 23.88,
+      "at": 33.77,
       "year": 1976,
       "title": "“这不是地球上的音乐”"
      },
      {
-      "at": 23.88,
+      "at": 33.77,
       "year": 1976,
       "title": "鼓手以为那是排练"
      },
      {
-      "at": 25.37,
+      "at": 35.06,
       "year": 1977,
       "title": "封面用的是一张复印件"
      },
      {
-      "at": 25.37,
+      "at": 35.06,
       "year": 1977,
       "title": "英国比美国买账"
      },
      {
-      "at": 26.87,
+      "at": 36.36,
       "year": 1978,
       "title": "第二张专辑发行不到三个月就散了"
      },
      {
-      "at": 44.78,
+      "at": 51.95,
       "year": 1990,
       "title": "十二年后重新坐到一起"
      },
      {
-      "at": 47.76,
+      "at": 54.55,
       "year": 1992,
       "title": "Verlaine 想换个名字发这张专辑"
      },
      {
-      "at": 47.76,
+      "at": 54.55,
       "year": 1992,
       "title": "乐评：听起来谁都不像"
      },
      {
-      "at": 49.25,
+      "at": 55.84,
       "year": 1993,
       "title": "第一次重组到此为止"
      },
      {
-      "at": 61.19,
+      "at": 66.23,
       "year": 2001,
       "title": "Yo La Tengo 把他们请了回来"
      },
      {
-      "at": 70.15,
+      "at": 74.03,
       "year": 2007,
       "title": "Lloyd 离开，第四张专辑始终没做完"
      },
      {
-      "at": 94.03,
+      "at": 94.81,
       "year": 2023,
       "title": "Verlaine 去世，乐队结束"
      },
      {
-      "at": 98.51,
+      "at": 98.7,
       "year": 2026,
       "title": "Smith 和 Lloyd 在同一年去世"
      }
@@ -2370,6 +6765,24 @@
      ]
     },
     {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 3,
+     "reasons": [
+      "都是 迷幻摇滚",
+      "气质都偏 戏谑"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 3,
+     "reasons": [
+      "都是 迷幻摇滚",
+      "气质都偏 戏谑"
+     ]
+    },
+    {
      "id": "yura-yura-teikoku",
      "name": "ゆらゆら帝国（摇摆帝国）",
      "score": 3,
@@ -2385,6 +6798,22 @@
      "reasons": [
       "都用英语演唱",
       "都通向 Ennio Morricone"
+     ]
+    },
+    {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
      ]
     },
     {
@@ -2431,41 +6860,41 @@
     }
    ],
    "timeline": {
-    "left": 28.36,
-    "width": 41.79,
+    "left": 37.66,
+    "width": 36.37,
     "dots": [
      {
-      "at": 28.36,
+      "at": 37.66,
       "year": 1979,
       "title": "名字来自一个退休社区"
      },
      {
-      "at": 32.84,
+      "at": 41.56,
       "year": 1982,
       "title": "和地下丝绒的鼓手组过乐队"
      },
      {
-      "at": 49.25,
+      "at": 55.84,
       "year": 1993,
       "title": "搬到西雅图，办自己的厂牌"
      },
      {
-      "at": 70.15,
+      "at": 74.03,
       "year": 2007,
       "title": "有人离开，乐队就结束"
      },
      {
-      "at": 71.64,
+      "at": 75.32,
       "year": 2008,
       "title": "悼念巡演，和一部哈莫尼·科林的电影"
      },
      {
-      "at": 74.63,
+      "at": 77.92,
       "year": 2010,
       "title": "《Funeral Mariachi》：最规整的一张成了告别"
      },
      {
-      "at": 74.63,
+      "at": 77.92,
       "year": 2010,
       "title": "〈Come Maddalena〉的来处"
      }
@@ -3314,6 +7743,38 @@
      ]
     },
     {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 4,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚"
+     ]
+    },
+    {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 4,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 4,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚"
+     ]
+    },
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 4,
+     "reasons": [
+      "都是 迷幻摇滚、车库摇滚"
+     ]
+    },
+    {
      "id": "boy-harsher",
      "name": "Boy Harsher",
      "score": 4,
@@ -3355,61 +7816,61 @@
     }
    ],
    "timeline": {
-    "left": 43.28,
-    "width": 31.35,
+    "left": 50.65,
+    "width": 27.27,
     "dots": [
      {
-      "at": 43.28,
+      "at": 50.65,
       "year": 1989,
       "title": "以“日语原创摇滚”为名"
      },
      {
-      "at": 56.72,
+      "at": 62.34,
       "year": 1998,
       "title": "《3×3×3》与 Cornelius 的年度第一"
      },
      {
-      "at": 59.7,
+      "at": 64.94,
       "year": 2000,
       "title": "一首迷幻摇滚成了综艺片头曲"
      },
      {
-      "at": 64.18,
+      "at": 68.83,
       "year": 2003,
       "title": "同一天发行的双生专辑"
      },
      {
-      "at": 67.16,
+      "at": 71.43,
       "year": 2005,
       "title": "翻唱 Suicide"
      },
      {
-      "at": 70.15,
+      "at": 74.03,
       "year": 2007,
       "title": "《美しい》是《空洞です》的前奏"
      },
      {
-      "at": 73.13,
+      "at": 76.62,
       "year": 2009,
       "title": "DFA 厂牌里最不像 DFA 的一张"
      },
      {
-      "at": 74.63,
+      "at": 77.92,
       "year": 2010,
       "title": "因为“完成了”而解散"
      },
      {
-      "at": 76.12,
+      "at": 79.22,
       "year": 2011,
       "title": "解散之后的坂本慎太郎"
      },
      {
-      "at": 85.07,
+      "at": 87.01,
       "year": 2017,
       "title": "坂本慎太郎为 Cornelius 写词"
      },
      {
-      "at": 95.52,
+      "at": 96.1,
       "year": 2024,
       "title": "亀川千代去世"
      }
@@ -4229,56 +8690,56 @@
     }
    ],
    "timeline": {
-    "left": 49.25,
-    "width": 49.26,
+    "left": 55.84,
+    "width": 42.86,
     "dots": [
      {
-      "at": 46.27,
+      "at": 53.25,
       "year": 1991,
       "title": "名字来自《人猿星球》"
      },
      {
-      "at": 47.76,
+      "at": 54.55,
       "year": 1992,
       "title": "在 Polystar 旗下办厂牌 Trattoria"
      },
      {
-      "at": 56.72,
+      "at": 62.34,
       "year": 1998,
       "title": "把年度第一给了 ゆらゆら帝国"
      },
      {
-      "at": 61.19,
+      "at": 66.23,
       "year": 2001,
       "title": "从中目黑到任何地方"
      },
      {
-      "at": 64.18,
+      "at": 68.83,
       "year": 2003,
       "title": "每一首歌都有影像"
      },
      {
-      "at": 79.1,
+      "at": 81.82,
       "year": 2013,
       "title": "给动画和电视做音乐"
      },
      {
-      "at": 85.07,
+      "at": 87.01,
       "year": 2017,
       "title": "时隔 11 年的《Mellow Waves》"
      },
      {
-      "at": 91.04,
+      "at": 92.21,
       "year": 2021,
       "title": "东京奥运会开幕式风波"
      },
      {
-      "at": 92.54,
+      "at": 93.51,
       "year": 2022,
       "title": "〈変わる消える〉"
      },
      {
-      "at": 94.03,
+      "at": 94.81,
       "year": 2023,
       "title": "《夢中夢》"
      }
@@ -5256,96 +9717,96 @@
     }
    ],
    "timeline": {
-    "left": 52.24,
-    "width": 46.27,
+    "left": 58.44,
+    "width": 40.26,
     "dots": [
      {
-      "at": 52.24,
+      "at": 58.44,
       "year": 1995,
       "title": "Air 起初是一个人"
      },
      {
-      "at": 55.22,
+      "at": 61.04,
       "year": 1997,
       "title": "先靠单曲和混音出名"
      },
      {
-      "at": 55.22,
+      "at": 61.04,
       "year": 1997,
       "title": "八轨录出来的专辑"
      },
      {
-      "at": 55.22,
+      "at": 61.04,
       "year": 1997,
       "title": "在 Abbey Road 录弦乐"
      },
      {
-      "at": 55.22,
+      "at": 61.04,
       "year": 1997,
       "title": "住在巴黎的美国互惠生"
      },
      {
-      "at": 56.72,
+      "at": 62.34,
       "year": 1998,
       "title": "〈Sexy Boy〉差点没收进专辑"
      },
      {
-      "at": 56.72,
+      "at": 62.34,
       "year": 1998,
       "title": "Kelly 是《霹雳娇娃》里的 Kelly"
      },
      {
-      "at": 56.72,
+      "at": 62.34,
       "year": 1998,
       "title": "视觉全部交给 Mike Mills"
      },
      {
-      "at": 56.72,
+      "at": 62.34,
       "year": 1998,
       "title": "带着一支美国乐队上路"
      },
      {
-      "at": 58.21,
+      "at": 63.64,
       "year": 1999,
       "title": "科波拉本来想用整张《Moon Safari》"
      },
      {
-      "at": 61.19,
+      "at": 66.23,
       "year": 2001,
       "title": "不想只做一种气氛的乐队"
      },
      {
-      "at": 65.67,
+      "at": 70.13,
       "year": 2004,
       "title": "Godrich 劝他们放下声码器"
      },
      {
-      "at": 67.16,
+      "at": 71.43,
       "year": 2005,
       "title": "拿到艺术与文学骑士勋章"
      },
      {
-      "at": 70.15,
+      "at": 74.03,
       "year": 2007,
       "title": "跟冲绳来的师傅学筝和三味线"
      },
      {
-      "at": 92.54,
+      "at": 93.51,
       "year": 2022,
       "title": "AIR 到底是不是缩写"
      },
      {
-      "at": 94.03,
+      "at": 94.81,
       "year": 2023,
       "title": "第一次把《Moon Safari》从头演到尾"
      },
      {
-      "at": 95.52,
+      "at": 96.1,
       "year": 2024,
       "title": "巴黎奥运闭幕式"
      },
      {
-      "at": 98.51,
+      "at": 98.7,
       "year": 2026,
       "title": "第一张现场专辑"
      }
@@ -6257,6 +10718,38 @@
      ]
     },
     {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
      "id": "television",
      "name": "Television",
      "score": 2,
@@ -6308,76 +10801,76 @@
     }
    ],
    "timeline": {
-    "left": 61.19,
-    "width": 37.32,
+    "left": 66.23,
+    "width": 32.47,
     "dots": [
      {
-      "at": 61.19,
+      "at": 66.23,
       "year": 2001,
       "title": "名字是写在手臂上的"
      },
      {
-      "at": 71.64,
+      "at": 75.32,
       "year": 2008,
       "title": "石原洋和中村宗一郎加入"
      },
      {
-      "at": 73.13,
+      "at": 76.62,
       "year": 2009,
       "title": "主流出道"
      },
      {
-      "at": 74.63,
+      "at": 77.92,
       "year": 2010,
       "title": "和 Wolf Parade 跑北美"
      },
      {
-      "at": 76.12,
+      "at": 79.22,
       "year": 2011,
       "title": "《homely》：换了一种做法"
      },
      {
-      "at": 76.12,
+      "at": 79.22,
       "year": 2011,
       "title": "〈ロープ〉和它的影像"
      },
      {
-      "at": 76.12,
+      "at": 79.22,
       "year": 2011,
       "title": "发行前后换了贝斯手"
      },
      {
-      "at": 80.6,
+      "at": 83.12,
       "year": 2014,
       "title": "三部曲：舒适却悲惨的地方"
      },
      {
-      "at": 80.6,
+      "at": 83.12,
       "year": 2014,
       "title": "给《Space Dandy》写歌"
      },
      {
-      "at": 83.58,
+      "at": 85.71,
       "year": 2016,
       "title": "实际上的第一次自己制作"
      },
      {
-      "at": 83.58,
+      "at": 85.71,
       "year": 2016,
       "title": "小样被中村打了回来"
      },
      {
-      "at": 94.03,
+      "at": 94.81,
       "year": 2023,
       "title": "《家の外》：合成器回来了"
      },
      {
-      "at": 95.52,
+      "at": 96.1,
       "year": 2024,
       "title": "《自然とコンピューター》：完整的不完整"
      },
      {
-      "at": 97.01,
+      "at": 97.4,
       "year": 2025,
       "title": "在原村和 Cornelius 同台"
      }
@@ -7189,41 +11682,41 @@
     }
    ],
    "timeline": {
-    "left": 79.1,
-    "width": 19.41,
+    "left": 81.82,
+    "width": 16.88,
     "dots": [
      {
-      "at": 79.1,
+      "at": 81.82,
       "year": 2013,
       "title": "从阁楼里的朗读会开始"
      },
      {
-      "at": 80.6,
+      "at": 83.12,
       "year": 2014,
       "title": "改名，以及〈Pain〉"
      },
      {
-      "at": 86.57,
+      "at": 88.31,
       "year": 2018,
       "title": "自己办厂牌 Nude Club"
      },
      {
-      "at": 88.06,
+      "at": 89.61,
       "year": 2019,
       "title": "《Careful》背后的那段日子"
      },
      {
-      "at": 89.55,
+      "at": 90.91,
       "year": 2020,
       "title": "Muller 的配乐专辑"
      },
      {
-      "at": 92.54,
+      "at": 93.51,
       "year": 2022,
       "title": "新歌听起来像配乐，于是拍了一部电影"
      },
      {
-      "at": 98.51,
+      "at": 98.7,
       "year": 2026,
       "title": "《Get Mean》：一张分手之后的公路专辑"
      }
@@ -7612,36 +12105,36 @@
     }
    ],
    "timeline": {
-    "left": 79.1,
-    "width": 8.96,
+    "left": 81.82,
+    "width": 7.79,
     "dots": [
      {
-      "at": 85.07,
+      "at": 87.01,
       "year": 2017,
       "title": "只压了一百张的蓝色透明黑胶"
      },
      {
-      "at": 85.07,
+      "at": 87.01,
       "year": 2017,
       "title": "把〈In C〉改成了 krautrock"
      },
      {
-      "at": 85.07,
+      "at": 87.01,
       "year": 2017,
       "title": "乐评把它听成一张反对筑墙的唱片"
      },
      {
-      "at": 88.06,
+      "at": 89.61,
       "year": 2019,
       "title": "《Portal》：在恩塞纳达一个人做完"
      },
      {
-      "at": 89.55,
+      "at": 90.91,
       "year": 2020,
       "title": "之后改用本名"
      },
      {
-      "at": 94.03,
+      "at": 94.81,
       "year": 2023,
       "title": "从 krautrock 走到五十三平均律"
      }
@@ -8352,6 +12845,38 @@
      ]
     },
     {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "pan-ron",
+     "name": "Pan Ron",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 2,
+     "reasons": [
+      "都是 迷幻摇滚"
+     ]
+    },
+    {
      "id": "the-electric-prunes",
      "name": "The Electric Prunes",
      "score": 2,
@@ -8403,76 +12928,76 @@
     }
    ],
    "timeline": {
-    "left": 91.04,
-    "width": 7.47,
+    "left": 92.21,
+    "width": 6.49,
     "dots": [
      {
-      "at": 91.04,
+      "at": 92.21,
       "year": 2021,
       "title": "古着店后面的录音室"
      },
      {
-      "at": 91.04,
+      "at": 92.21,
       "year": 2021,
       "title": "名字和玛雅文明无关"
      },
      {
-      "at": 94.03,
+      "at": 94.81,
       "year": 2023,
       "title": "第一张专辑"
      },
      {
-      "at": 94.03,
+      "at": 94.81,
       "year": 2023,
       "title": "和 Mong Tong 一起第一次去欧洲"
      },
      {
-      "at": 95.52,
+      "at": 96.1,
       "year": 2024,
       "title": "没有鼓手，就和机器一起即兴"
      },
      {
-      "at": 95.52,
+      "at": 96.1,
       "year": 2024,
       "title": "“电子幽灵”指的是什么"
      },
      {
-      "at": 97.01,
+      "at": 97.4,
       "year": 2025,
       "title": "在 KEXP 录了一场"
      },
      {
-      "at": 97.01,
+      "at": 97.4,
       "year": 2025,
       "title": "第一次自己跑欧洲"
      },
      {
-      "at": 97.01,
+      "at": 97.4,
       "year": 2025,
       "title": "《Maybe Psychic》巡演在草月会馆收尾"
      },
      {
-      "at": 98.51,
+      "at": 98.7,
       "year": 2026,
       "title": "第一次在 LIQUIDROOM 开专场"
      },
      {
-      "at": 98.51,
+      "at": 98.7,
       "year": 2026,
       "title": "在神社旁边盖了一间录音室"
      },
      {
-      "at": 98.51,
+      "at": 98.7,
       "year": 2026,
       "title": "〈Astral Echoes〉：等灵感自己来"
      },
      {
-      "at": 98.51,
+      "at": 98.7,
       "year": 2026,
       "title": "录音、混音、封面都是園田"
      },
      {
-      "at": 98.51,
+      "at": 98.7,
       "year": 2026,
       "title": "乐评拿它和谁比"
      }
@@ -8535,12 +13060,16 @@
     "label": "怎么认识的"
    },
    {
-    "key": "x:电影",
-    "label": "电影"
-   },
-   {
     "key": "x:翻唱过",
     "label": "翻唱过"
+   },
+   {
+    "key": "x:合唱过",
+    "label": "合唱过"
+   },
+   {
+    "key": "x:电影",
+    "label": "电影"
    },
    {
     "key": "x:电影参照",
@@ -8556,6 +13085,1285 @@
    }
   ],
   "bands": [
+   {
+    "id": "sinn-sisamouth",
+    "name": "Sinn Sisamouth",
+    "where": "金边，柬埔寨",
+    "years": "1953–1975",
+    "formed": 1953,
+    "ended": 1975,
+    "status": "like",
+    "note": "听过《Cambodian Rocks》和《Cambodian Nuggets》。\n柬埔寨五十到七十年代最重要的歌手和词曲作者，常被叫作“高棉音乐之王”或“柬埔寨的猫王”。出生在东北部的上丁省，在金边读医科时开始在国家电台唱歌。从传统高棉音乐和抒情歌起步，后来唱拉丁爵士、恰恰，再到用摇滚乐队伴奏的迷幻摇滚，还把不少西方歌曲换上高棉语歌词。和 Ros Serey Sothea、Pen Ran 的对唱最有名。确认出自他手的歌就超过一千首。\n日期都不确定：生日一般记作 1933 年 8 月 23 日，也有 1932、1935 年的说法；起始年 1953 取的是他大约进国家电台的时间。1975 年红色高棉进城后他失踪，普遍认为死于红色高棉统治时期，有证词说是 1976 年被处决，但从未证实，遗骸也没有找到，所以结束年记作 1975。",
+    "values": {
+     "country": [
+      "柬埔寨"
+     ],
+     "city": [
+      "金边"
+     ],
+     "genres": [
+      "高棉流行",
+      "迷幻摇滚",
+      "车库摇滚",
+      "抒情歌",
+      "拉丁爵士",
+      "恰恰"
+     ],
+     "scenes": [
+      "柬埔寨六七十年代摇滚"
+     ],
+     "labels": [
+      "Chan Chhaya"
+     ],
+     "members": [
+      "Sinn Sisamouth"
+     ],
+     "influences": [
+      "Baksey Cham Krong"
+     ],
+     "sound": [
+      "低吟唱腔",
+      "男女对唱",
+      "摇滚乐队伴奏",
+      "fuzz 吉他"
+     ],
+     "moods": [
+      "深情",
+      "忧郁",
+      "欢快"
+     ],
+     "themes": [
+      "爱情",
+      "柬埔寨风景",
+      "爱国歌曲"
+     ],
+     "languages": [
+      "高棉语"
+     ],
+     "x:翻唱过": [
+      "Santana",
+      "The Beatles",
+      "Procol Harum",
+      "The Searchers"
+     ]
+    },
+    "counts": {
+     "releases": 6,
+     "people": 8,
+     "stories": 14
+    },
+    "stories": [
+     {
+      "year": 1933,
+      "title": "学医的人也能唱歌"
+     },
+     {
+      "year": 1953,
+      "title": "从护士到电台歌手"
+     },
+     {
+      "year": 1957,
+      "title": "王后请他进王室乐团"
+     },
+     {
+      "year": 1959,
+      "title": "被一支少年乐队带向摇滚"
+     },
+     {
+      "year": 1964,
+      "title": "教 Ros Serey Sothea 识谱"
+     },
+     {
+      "year": 1966,
+      "title": "Pen Ran 靠和他对唱成了明星"
+     },
+     {
+      "year": 1967,
+      "title": "电影插曲，和他自己拍的电影"
+     },
+     {
+      "year": 1970,
+      "title": "把 Santana 改成〈Srolanh Srey Touch〉"
+     },
+     {
+      "year": 1973,
+      "title": "一本收了五百首歌的歌集"
+     },
+     {
+      "year": 1974,
+      "title": "纪录片的名字来自他的一首歌"
+     },
+     {
+      "year": 1975,
+      "title": "撤离金边之后"
+     },
+     {
+      "year": 2006,
+      "title": "一份证词，至今没有被证实"
+     },
+     {
+      "year": 2014,
+      "title": "七十三首歌的版权回到家人手里"
+     },
+     {
+      "year": 2015,
+      "title": "“既是猫王，也是辛纳屈”"
+     }
+    ],
+    "links": [
+     {
+      "id": "ros-serey-sothea",
+      "score": 29.0,
+      "reasons": [
+       "她最常合作的合唱搭档，《Cambodian Rocks》上也有他",
+       "他最重要的对唱搭档，一般认为是他把她带进了国家电台",
+       "同样来自柬埔寨",
+       "都是 高棉流行、迷幻摇滚、车库摇滚",
+       "同属 柬埔寨六七十年代摇滚",
+       "气质都偏 忧郁",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "都通向 Pen Ran、Yol Aularong、Huoy Meas、Mao Sareth"
+      ]
+     },
+     {
+      "id": "yol-aularong",
+      "score": 23.5,
+      "reasons": [
+       "《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉的另一位歌手",
+       "和他一起唱《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉，1975 年和他一起被命令回城",
+       "同在金边",
+       "都是 迷幻摇滚、车库摇滚",
+       "同属 柬埔寨六七十年代摇滚",
+       "声音上都有 fuzz 吉他",
+       "都用高棉语演唱",
+       "都通向 Ros Serey Sothea、Meas Samon"
+      ]
+     },
+     {
+      "id": "huoy-meas",
+      "score": 22.0,
+      "reasons": [
+       "〈Nuit de Sekong〉的词曲作者，也和她对唱过很多首",
+       "同时代的歌手和电台摇滚节目主持人，他的名气也没有盖过她",
+       "同样来自柬埔寨",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "声音上都有 男女对唱",
+       "气质都偏 忧郁",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "都通向 Pen Ran、Mao Sareth"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 21.5,
+      "reasons": [
+       "1966 年起的主要合唱搭档，CVMA 出过两人的合唱集",
+       "1966 年起和他对唱，借此成了全国明星",
+       "同样来自柬埔寨",
+       "都是 迷幻摇滚、车库摇滚、恰恰",
+       "同属 柬埔寨六七十年代摇滚",
+       "声音上都有 fuzz 吉他",
+       "都用高棉语演唱",
+       "都通向 Meas Samon"
+      ]
+     },
+     {
+      "id": "chhoun-malay",
+      "score": 18.0,
+      "reasons": [
+       "Wikipedia 说两人有直接合作，CVMA 重发过两人的合唱",
+       "同样来自柬埔寨",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "都通向 Ros Serey Sothea、Huoy Meas、Mao Sareth"
+      ]
+     },
+     {
+      "id": "the-electric-prunes",
+      "score": 5,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚",
+       "声音上都有 fuzz 吉他"
+      ]
+     },
+     {
+      "id": "yura-yura-teikoku",
+      "score": 4,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚"
+      ]
+     },
+     {
+      "id": "sun-city-girls",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "ogre-you-asshole",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "maya-ongaku",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "yol-aularong",
+    "name": "Yol Aularong",
+    "where": "金边，柬埔寨",
+    "years": "1960–1975",
+    "formed": 1960,
+    "ended": 1975,
+    "status": "like",
+    "note": "听过《Cambodian Rocks》和《Cambodian Nuggets》两张合集。\nYol Aularong 是六七十年代金边摇滚圈的歌手兼吉他手，声音偏车库摇滚，歌词爱讽刺、爱调侃，常被叫作那个圈子的“坏小子”。\n他的生年没有可靠记录。1960 这个起点取自维基百科写的活跃期（1960 到 1975 年），并不确定。1975 年红色高棉撤空金边后他下落不明，一般推定死于随后几年，但没有确切的时间和地点，1975 只是他最后一次被人见到的年份。\n原版唱片几乎没有留下可靠目录，现在能听到的基本都来自后来的合集。Discogs 上有一张 Monorom Disque 出的七寸单曲（编号 MR-7707，年份不详），A 面是 Ros Serey Sothea，B 面是他的〈ណាវ៉ាន់នីគឺខ្ញុំ〉，大意是“我就是 Navany”。高棉文名字按维基百科和 Discogs 写作 យស អូឡារាំង。",
+    "values": {
+     "country": [
+      "柬埔寨"
+     ],
+     "city": [
+      "金边"
+     ],
+     "genres": [
+      "车库摇滚",
+      "迷幻摇滚",
+      "灵魂乐",
+      "放克"
+     ],
+     "scenes": [
+      "柬埔寨六七十年代摇滚"
+     ],
+     "labels": [
+      "Monorom Disque"
+     ],
+     "members": [
+      "Yol Aularong"
+     ],
+     "sound": [
+      "fuzz 吉他",
+      "失真吉他",
+      "go-go 风琴",
+      "混响"
+     ],
+     "moods": [
+      "戏谑",
+      "叛逆",
+      "迷幻"
+     ],
+     "themes": [
+      "社会讽刺",
+      "日常生活",
+      "金边街头"
+     ],
+     "languages": [
+      "高棉语"
+     ],
+     "x:翻唱过": [
+      "Them"
+     ]
+    },
+    "counts": {
+     "releases": 5,
+     "people": 7,
+     "stories": 14
+    },
+    "stories": [
+     {
+      "year": 1960,
+      "title": "出身音乐家庭的外交官之子"
+     },
+     {
+      "year": 1965,
+      "title": "三轮车夫围在喇叭下听歌"
+     },
+     {
+      "year": 1970,
+      "title": "1970 年前后转向车库摇滚"
+     },
+     {
+      "year": 1974,
+      "title": "〈Jeas Cyclo〉：写给三轮车的歌"
+     },
+     {
+      "year": 1975,
+      "title": "1975 年撤出金边后下落不明"
+     },
+     {
+      "year": 1996,
+      "title": "无名合集里的四首歌"
+     },
+     {
+      "year": 2007,
+      "title": "《卫报》：一个十足的疯子"
+     },
+     {
+      "year": 2009,
+      "title": "go-go 风琴加 fuzz 吉他的〈Gloria〉"
+     },
+     {
+      "year": 2015,
+      "title": "纪录片和《纽约时报》眼里的原始朋克"
+     },
+     {
+      "year": 2015,
+      "title": "跟王子说：反正都要死，喝一杯"
+     },
+     {
+      "year": 2015,
+      "title": "纽约台下的合唱"
+     },
+     {
+      "year": 2015,
+      "title": "原声碟上的另一个搭档"
+     },
+     {
+      "year": 2019,
+      "title": "只压了 500 张的《Cambodian Nuggets》"
+     },
+     {
+      "year": 2020,
+      "title": "舞台剧里的“the Cyclos”"
+     }
+    ],
+    "links": [
+     {
+      "id": "sinn-sisamouth",
+      "score": 23.5,
+      "reasons": [
+       "和他一起唱《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉，1975 年和他一起被命令回城",
+       "《Cambodian Rocks》第 21 首〈Komlos Teng Bey〉的另一位歌手",
+       "同在金边",
+       "都是 车库摇滚、迷幻摇滚",
+       "同属 柬埔寨六七十年代摇滚",
+       "声音上都有 fuzz 吉他",
+       "都用高棉语演唱",
+       "都通向 Meas Samon、Ros Serey Sothea"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 19.5,
+      "reasons": [
+       "HuffPost 把她和 Yol Aularong、Meas Samon 并列为把更多性解放带进摇滚圈的人，她的妹妹 Pen Ram 为他伴唱",
+       "同样来自柬埔寨",
+       "都是 车库摇滚、迷幻摇滚",
+       "同属 柬埔寨六七十年代摇滚",
+       "声音上都有 fuzz 吉他",
+       "气质都偏 戏谑",
+       "都用高棉语演唱",
+       "成立时间只差 3 年",
+       "都通向 Meas Samon、Sinn Sisamouth"
+      ]
+     },
+     {
+      "id": "ros-serey-sothea",
+      "score": 19.5,
+      "reasons": [
+       "《Cambodian Rocks》和《Cambodian Nuggets》上都有他，《纽约时报》称他是早期朋克式的人物",
+       "Monorom Disque 那张七寸单曲的 A 面是她，B 面是 Yol Aularong",
+       "同样来自柬埔寨",
+       "都是 车库摇滚、迷幻摇滚",
+       "同属 柬埔寨六七十年代摇滚",
+       "气质都偏 迷幻",
+       "都用高棉语演唱",
+       "都通向 Sinn Sisamouth"
+      ]
+     },
+     {
+      "id": "chhoun-malay",
+      "score": 9.5,
+      "reasons": [
+       "同样来自柬埔寨",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "成立时间只差 2 年",
+       "都通向 Sinn Sisamouth、Ros Serey Sothea"
+      ]
+     },
+     {
+      "id": "huoy-meas",
+      "score": 6.5,
+      "reasons": [
+       "同样来自柬埔寨",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "都通向 Sinn Sisamouth"
+      ]
+     },
+     {
+      "id": "the-electric-prunes",
+      "score": 6,
+      "reasons": [
+       "都是 车库摇滚、迷幻摇滚",
+       "声音上都有 fuzz 吉他",
+       "气质都偏 迷幻"
+      ]
+     },
+     {
+      "id": "yura-yura-teikoku",
+      "score": 4,
+      "reasons": [
+       "都是 车库摇滚、迷幻摇滚"
+      ]
+     },
+     {
+      "id": "sun-city-girls",
+      "score": 3,
+      "reasons": [
+       "都是 迷幻摇滚",
+       "气质都偏 戏谑"
+      ]
+     },
+     {
+      "id": "ogre-you-asshole",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "maya-ongaku",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chhoun-malay",
+    "name": "Chhoun Malay",
+    "where": "柬埔寨",
+    "years": "1962–2012",
+    "formed": 1962,
+    "ended": 2012,
+    "status": "like",
+    "note": "听过 CVMA 2021 年出的《ឈួន ម៉ាឡៃ》和合集《Cambodian Nuggets》。\nChhoun Malay 是柬埔寨女歌手，英文 Wikipedia 把她和 Sinn Sisamouth、Mao Sareth 等人并列为五十年代末金边流行乐圈最早的一批明星。她也和 Sinn Sisamouth、Mao Sareth 等人一起做过国家歌曲比赛 Samach Cheat 的评委。柬埔寨老歌档案馆 CVMA 说她以翻唱西方歌曲出名；她有些单曲的词是自己写的，曲子标为“外国旋律”。\n生卒年 1941 到 2012 只有 CVMA 和 MusicBrainz 两处，去世的日期和地点只有 CVMA 一处。和这个圈子里许多下落不明的歌手不同，按 CVMA 的说法，她作为难民到了美国，2012 年在俄亥俄去世。起始年 1962 是我查到最早有年份的录音，实际出道应该更早。她原版单曲大多没有标年份。",
+    "values": {
+     "country": [
+      "柬埔寨"
+     ],
+     "genres": [
+      "高棉流行",
+      "a go-go"
+     ],
+     "scenes": [
+      "柬埔寨六七十年代摇滚"
+     ],
+     "labels": [
+      "Independance",
+      "Chanchhaya",
+      "Wat-Phnom",
+      "Hang-Meas",
+      "Apollo",
+      "The Cambodian Vintage Music Archive"
+     ],
+     "members": [
+      "Chhoun Malay"
+     ],
+     "sound": [
+      "西方旋律填高棉语词",
+      "a go-go 节拍"
+     ],
+     "moods": [
+      "明快"
+     ],
+     "themes": [
+      "爱情"
+     ],
+     "languages": [
+      "高棉语"
+     ],
+     "x:翻唱过": [
+      "柴可夫斯基"
+     ]
+    },
+    "counts": {
+     "releases": 8,
+     "people": 6,
+     "stories": 9
+    },
+    "stories": [
+     {
+      "year": 1962,
+      "title": "和 Mao Sareth、Sieng Dy 同上一张 LP"
+     },
+     {
+      "year": 1974,
+      "title": "1974 年的一篇报道：Ros Serey Sothea 小时候学她唱"
+     },
+     {
+      "year": 2002,
+      "title": "歌被用进《City of Ghosts》"
+     },
+     {
+      "year": 2010,
+      "title": "〈Jomreang Oun Chreang〉进了西方的合集"
+     },
+     {
+      "year": 2012,
+      "title": "作为难民去了美国，2012 年在俄亥俄去世"
+     },
+     {
+      "year": 2015,
+      "title": "把《天鹅湖》放进 a go-go 节拍"
+     },
+     {
+      "year": 2021,
+      "title": "自己填词的外国旋律"
+     },
+     {
+      "year": 2021,
+      "title": "带法文歌名的单曲"
+     },
+     {
+      "year": 2026,
+      "title": "精选第一辑，第一次有了英文歌名"
+     }
+    ],
+    "links": [
+     {
+      "id": "ros-serey-sothea",
+      "score": 25.0,
+      "reasons": [
+       "影响了 Ros Serey Sothea",
+       "小时候听着她和 Mao Sareth 学唱，后来两人合出过一张单曲",
+       "同样来自柬埔寨",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "同在厂牌 Chanchhaya",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "成立时间只差 2 年",
+       "都通向 Mao Sareth、Sinn Sisamouth、Huoy Meas"
+      ]
+     },
+     {
+      "id": "huoy-meas",
+      "score": 19.0,
+      "reasons": [
+       "一起做过 Samach Cheat 歌曲比赛的评委，也同在《Don't Think I've Forgotten》原声里",
+       "同样来自柬埔寨",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "同在厂牌 The Cambodian Vintage Music Archive",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "成立时间只差 3 年",
+       "都通向 Mao Sareth、Sinn Sisamouth"
+      ]
+     },
+     {
+      "id": "sinn-sisamouth",
+      "score": 18.0,
+      "reasons": [
+       "Wikipedia 说两人有直接合作，CVMA 重发过两人的合唱",
+       "同样来自柬埔寨",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "都通向 Mao Sareth、Ros Serey Sothea、Huoy Meas"
+      ]
+     },
+     {
+      "id": "yol-aularong",
+      "score": 9.5,
+      "reasons": [
+       "同样来自柬埔寨",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "成立时间只差 2 年",
+       "都通向 Sinn Sisamouth、Ros Serey Sothea"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 9.5,
+      "reasons": [
+       "同样来自柬埔寨",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "成立时间只差 1 年",
+       "都通向 Sinn Sisamouth、Eung Nary"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pan-ron",
+    "name": "Pan Ron",
+    "where": "马德望，柬埔寨",
+    "years": "1963–1975",
+    "formed": 1963,
+    "ended": 1975,
+    "status": "like",
+    "note": "听过《Cambodian Rocks》和《Cambodian Nuggets》。\n柬埔寨六七十年代的女歌手，高棉语名 ប៉ែន រ៉ន，英文资料里写作 Pan Ron、Pen Ran 或 Pen Ron。约 1944 年生于马德望，1963 年出道，1966 年开始和 Sinn Sisamouth 合唱后成为全国知名的歌手，六十年代末到七十年代初，歌迷站和 CVMA 都把她算作柬埔寨第二号女歌手。\n她以快节奏的舞曲和大胆的歌词出名，扭扭舞、恰恰、曼波、a go-go 都唱，不少歌是自己写的。\n1975 年红色高棉进入金边，这个圈子随之终结。她之后的下落没有定论：有说法称她活到 1978 年底越南军队打进来的时候，也有传闻说她被骗去唱歌后遭处决，都没有得到证实。时间线上的结束年份记的是 1975 年职业生涯结束，不是确定的死亡年份；出生年份各处也只写“约 1944 年”。",
+    "values": {
+     "country": [
+      "柬埔寨"
+     ],
+     "city": [
+      "马德望"
+     ],
+     "genres": [
+      "车库摇滚",
+      "迷幻摇滚",
+      "扭扭舞",
+      "恰恰",
+      "曼波"
+     ],
+     "scenes": [
+      "柬埔寨六七十年代摇滚"
+     ],
+     "labels": [
+      "Cambodian Vintage Music Archive"
+     ],
+     "members": [
+      "Pan Ron"
+     ],
+     "sound": [
+      "fuzz 吉他",
+      "高亢女声",
+      "舞曲节奏"
+     ],
+     "moods": [
+      "戏谑",
+      "欲望",
+      "明亮"
+     ],
+     "themes": [
+      "女性与婚姻",
+      "跳舞",
+      "红色高棉"
+     ],
+     "languages": [
+      "高棉语"
+     ],
+     "x:合唱过": [
+      "Sinn Sisamouth",
+      "Ros Sereysothea",
+      "Meas Samon",
+      "In Yeng",
+      "Eung Nary"
+     ],
+     "x:翻唱过": [
+      "Nancy Sinatra"
+     ]
+    },
+    "counts": {
+     "releases": 6,
+     "people": 7,
+     "stories": 13
+    },
+    "stories": [
+     {
+      "year": 1944,
+      "title": "马德望出生，和 Ros Sereysothea 同校"
+     },
+     {
+      "year": 1963,
+      "title": "〈Pka Kabas〉"
+     },
+     {
+      "year": 1963,
+      "title": "金边夜总会里的“我们的黑人歌手”"
+     },
+     {
+      "year": 1966,
+      "title": "和 Sinn Sisamouth 合唱之后走红"
+     },
+     {
+      "year": 1971,
+      "title": "妹妹 Pen Ram 的唱片常被记到她名下"
+     },
+     {
+      "year": 1978,
+      "title": "下落：几种说法，都没有证实"
+     },
+     {
+      "year": 1996,
+      "title": "《Cambodian Rocks》里的三首半"
+     },
+     {
+      "year": 2007,
+      "title": "《卫报》：能唱碎玻璃的高音"
+     },
+     {
+      "year": 2013,
+      "title": "SMH：那个年代最大胆的柬埔寨歌手"
+     },
+     {
+      "year": 2015,
+      "title": "不像 Chubby Checker，倒像 Lydia Lunch"
+     },
+     {
+      "year": 2017,
+      "title": "〈我三十一岁〉：拿婚嫁开玩笑"
+     },
+     {
+      "year": 2019,
+      "title": "《Cambodian Nuggets》上的〈Why Follow Me〉"
+     },
+     {
+      "year": 2021,
+      "title": "CVMA 把她的老唱片搬上流媒体"
+     }
+    ],
+    "links": [
+     {
+      "id": "ros-serey-sothea",
+      "score": 23.5,
+      "reasons": [
+       "同时期的女歌手，两人一起演出、同上过多张单曲",
+       "同乡、同校，同时期的头号女歌手，〈Chnam Oun 31〉就是回应她的歌",
+       "同在马德望",
+       "都是 车库摇滚、迷幻摇滚",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "成立时间只差 1 年",
+       "都通向 Sinn Sisamouth、Pen Ram"
+      ]
+     },
+     {
+      "id": "sinn-sisamouth",
+      "score": 21.5,
+      "reasons": [
+       "1966 年起和他对唱，借此成了全国明星",
+       "1966 年起的主要合唱搭档，CVMA 出过两人的合唱集",
+       "同样来自柬埔寨",
+       "都是 车库摇滚、迷幻摇滚、恰恰",
+       "同属 柬埔寨六七十年代摇滚",
+       "声音上都有 fuzz 吉他",
+       "都用高棉语演唱",
+       "都通向 Meas Samon"
+      ]
+     },
+     {
+      "id": "yol-aularong",
+      "score": 19.5,
+      "reasons": [
+       "HuffPost 把她和 Yol Aularong、Meas Samon 并列为把更多性解放带进摇滚圈的人，她的妹妹 Pen Ram 为他伴唱",
+       "同样来自柬埔寨",
+       "都是 车库摇滚、迷幻摇滚",
+       "同属 柬埔寨六七十年代摇滚",
+       "声音上都有 fuzz 吉他",
+       "气质都偏 戏谑",
+       "都用高棉语演唱",
+       "成立时间只差 3 年",
+       "都通向 Sinn Sisamouth、Meas Samon"
+      ]
+     },
+     {
+      "id": "huoy-meas",
+      "score": 17.5,
+      "reasons": [
+       "马德望的同学，1965 年底一起到金边",
+       "同在马德望",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "合唱过相同：Sinn Sisamouth、Ros Sereysothea",
+       "成立时间只差 2 年",
+       "都通向 Ros Sereysothea、Sinn Sisamouth"
+      ]
+     },
+     {
+      "id": "chhoun-malay",
+      "score": 9.5,
+      "reasons": [
+       "同样来自柬埔寨",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "成立时间只差 1 年",
+       "都通向 Sinn Sisamouth、Eung Nary"
+      ]
+     },
+     {
+      "id": "the-electric-prunes",
+      "score": 6,
+      "reasons": [
+       "都是 车库摇滚、迷幻摇滚",
+       "声音上都有 fuzz 吉他",
+       "成立时间只差 2 年"
+      ]
+     },
+     {
+      "id": "yura-yura-teikoku",
+      "score": 4,
+      "reasons": [
+       "都是 车库摇滚、迷幻摇滚"
+      ]
+     },
+     {
+      "id": "sun-city-girls",
+      "score": 3,
+      "reasons": [
+       "都是 迷幻摇滚",
+       "气质都偏 戏谑"
+      ]
+     },
+     {
+      "id": "ogre-you-asshole",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "maya-ongaku",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ros-serey-sothea",
+    "name": "Ros Serey Sothea",
+    "where": "马德望，柬埔寨",
+    "years": "1964–1975",
+    "formed": 1964,
+    "ended": 1975,
+    "status": "like",
+    "note": "听过《Cambodian Rocks》和《Cambodian Nuggets》两张合集。\n六七十年代柬埔寨最出名的女歌手，嗓音高而清亮。早期唱传统情歌和南旺舞曲，后来跟年轻乐手一起用电吉他、鼓和 Farfisa 风琴录歌，常被归入迷幻或车库摇滚；也用高棉语翻唱过西方歌曲。和 Sinn Sisamouth 合唱了大量歌曲。《Cambodian Rocks》的 22 首里有 10 首是她唱的。\n年份说明：出生年份一般写 1948 年。出道年份各处说法不一（1964、1965、1966、1967 都有人写），这里取维基百科的 1964 年。她的演唱生涯在 1975 年 4 月红色高棉进入金边时结束，之后失踪，死亡时间和方式都没有确证，时间线上的结束年份写的是 1975。",
+    "values": {
+     "country": [
+      "柬埔寨"
+     ],
+     "city": [
+      "马德望"
+     ],
+     "genres": [
+      "迷幻摇滚",
+      "车库摇滚",
+      "高棉流行",
+      "南旺舞曲"
+     ],
+     "scenes": [
+      "柬埔寨六七十年代摇滚"
+     ],
+     "labels": [
+      "Chanchhaya",
+      "Kampuchea",
+      "Apsara（Lac-Sea）",
+      "Bokor",
+      "Haknukman"
+     ],
+     "members": [
+      "Ros Serey Sothea"
+     ],
+     "influences": [
+      "Mao Sareth",
+      "Chhoun Malay",
+      "巴萨剧（Lakhon Bassac）",
+      "Creedence Clearwater Revival"
+     ],
+     "sound": [
+      "高而清亮的女声",
+      "鬼声唱法",
+      "电吉他",
+      "Farfisa 风琴"
+     ],
+     "moods": [
+      "忧郁",
+      "俏皮",
+      "迷幻"
+     ],
+     "themes": [
+      "爱情",
+      "心碎",
+      "内战"
+     ],
+     "languages": [
+      "高棉语"
+     ],
+     "x:翻唱过": [
+      "Creedence Clearwater Revival",
+      "Sam the Sham & the Pharaohs",
+      "The Carpenters"
+     ]
+    },
+    "counts": {
+     "releases": 6,
+     "people": 7,
+     "stories": 14
+    },
+    "stories": [
+     {
+      "year": 1948,
+      "title": "家里有稻田，不卖螺蛳"
+     },
+     {
+      "year": 1963,
+      "title": "“Serey”这个名字从哪来"
+     },
+     {
+      "year": 1964,
+      "title": "到金边，第一首歌就红了"
+     },
+     {
+      "year": 1965,
+      "title": "半年的婚姻"
+     },
+     {
+      "year": 1968,
+      "title": "用高棉语唱〈Proud Mary〉"
+     },
+     {
+      "year": 1969,
+      "title": "西哈努克给的称号"
+     },
+     {
+      "year": 1970,
+      "title": "转头批评从前的赞助人"
+     },
+     {
+      "year": 1971,
+      "title": "当了伞兵的歌手"
+     },
+     {
+      "year": 1971,
+      "title": "一首歌被拍成了电影"
+     },
+     {
+      "year": 1975,
+      "title": "从拜林回到金边"
+     },
+     {
+      "year": 1978,
+      "title": "几种结局，都没有确证"
+     },
+     {
+      "year": 1996,
+      "title": "22 首里有 10 首是她"
+     },
+     {
+      "year": 2007,
+      "title": "一位乐评人在深夜电视上听到她"
+     },
+     {
+      "year": 2025,
+      "title": "天上落下来的那朵花"
+     }
+    ],
+    "links": [
+     {
+      "id": "sinn-sisamouth",
+      "score": 29.0,
+      "reasons": [
+       "他最重要的对唱搭档，一般认为是他把她带进了国家电台",
+       "她最常合作的合唱搭档，《Cambodian Rocks》上也有他",
+       "同样来自柬埔寨",
+       "都是 迷幻摇滚、车库摇滚、高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "气质都偏 忧郁",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "都通向 Pen Ran、Yol Aularong、Huoy Meas、Mao Sareth"
+      ]
+     },
+     {
+      "id": "huoy-meas",
+      "score": 28.0,
+      "reasons": [
+       "同一位老师门下的同学，和 Huoy Meas、Pen Ran 合唱过〈Kraumom Thang Bey〉",
+       "初到金边时同住 Sala Pov Om 寄宿处，也是合作过的歌手",
+       "同在马德望",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "气质都偏 忧郁",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "成立时间只差 1 年",
+       "都通向 Sinn Sisamouth、Pen Ran、Im Song Soeum、Mao Sareth"
+      ]
+     },
+     {
+      "id": "chhoun-malay",
+      "score": 25.0,
+      "reasons": [
+       "受 Chhoun Malay 影响",
+       "小时候听着她和 Mao Sareth 学唱，后来两人合出过一张单曲",
+       "同样来自柬埔寨",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "同在厂牌 Chanchhaya",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "成立时间只差 2 年",
+       "都通向 Sinn Sisamouth、Huoy Meas、Mao Sareth"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 23.5,
+      "reasons": [
+       "同乡、同校，同时期的头号女歌手，〈Chnam Oun 31〉就是回应她的歌",
+       "同时期的女歌手，两人一起演出、同上过多张单曲",
+       "同在马德望",
+       "都是 迷幻摇滚、车库摇滚",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "成立时间只差 1 年",
+       "都通向 Sinn Sisamouth、Pen Ram"
+      ]
+     },
+     {
+      "id": "yol-aularong",
+      "score": 19.5,
+      "reasons": [
+       "Monorom Disque 那张七寸单曲的 A 面是她，B 面是 Yol Aularong",
+       "《Cambodian Rocks》和《Cambodian Nuggets》上都有他，《纽约时报》称他是早期朋克式的人物",
+       "同样来自柬埔寨",
+       "都是 迷幻摇滚、车库摇滚",
+       "同属 柬埔寨六七十年代摇滚",
+       "气质都偏 迷幻",
+       "都用高棉语演唱",
+       "都通向 Sinn Sisamouth"
+      ]
+     },
+     {
+      "id": "the-electric-prunes",
+      "score": 6,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚",
+       "气质都偏 迷幻",
+       "成立时间只差 1 年"
+      ]
+     },
+     {
+      "id": "yura-yura-teikoku",
+      "score": 4,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚"
+      ]
+     },
+     {
+      "id": "sun-city-girls",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "ogre-you-asshole",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "maya-ongaku",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "huoy-meas",
+    "name": "Huoy Meas",
+    "where": "马德望，柬埔寨",
+    "years": "1965–1975",
+    "formed": 1965,
+    "ended": 1975,
+    "status": "like",
+    "note": "听过 Cambodian Vintage Music Archive（CVMA）2021 年整理的 35 首合集《Huoy Meas》。\n1946 年生于马德望省。六十年代中期到金边，在国家电台主持节目，是 1975 年以前柬埔寨最受欢迎的电台 DJ，同时也是当红歌手。英文维基百科说她的歌词常写自己的私事，声音忧郁，西哈努克拿她和 Édith Piaf 相比。\n1975 年红色高棉进城后，她和金边居民一起被赶到乡下，此后下落不明。英文维基百科写她约 1977 年去世，CVMA 写“推测 1977 年去世”，怎么死的有几种互相冲突的说法，没有一种得到证实。所以时间线上的结束年份记的是她的职业生涯被打断的 1975 年。起始年份 1965 是她在歌唱比赛拿第一、开始唱歌的年份，出自纪录片资料袋的年表和一篇粉丝博客；她最早的唱片是哪一年出的，我没有查到。",
+    "values": {
+     "country": [
+      "柬埔寨"
+     ],
+     "city": [
+      "马德望"
+     ],
+     "genres": [
+      "高棉流行",
+      "流行",
+      "博莱罗"
+     ],
+     "scenes": [
+      "柬埔寨六七十年代摇滚"
+     ],
+     "labels": [
+      "Wat Phnom Disques",
+      "The Cambodian Vintage Music Archive"
+     ],
+     "members": [
+      "Huoy Meas"
+     ],
+     "sound": [
+      "女声独唱",
+      "男女对唱"
+     ],
+     "moods": [
+      "忧郁",
+      "抒情"
+     ],
+     "themes": [
+      "爱情",
+      "个人遭遇",
+      "地名与风物"
+     ],
+     "languages": [
+      "高棉语"
+     ],
+     "x:合唱过": [
+      "Sinn Sisamouth",
+      "Im Song Soeum",
+      "Ros Sereysothea",
+      "Pen Ran",
+      "Mao Sareth",
+      "Sos Math",
+      "Dara Chom Chan"
+     ]
+    },
+    "counts": {
+     "releases": 6,
+     "people": 8,
+     "stories": 13
+    },
+    "stories": [
+     {
+      "year": 1946,
+      "title": "火车站职员家的小女儿"
+     },
+     {
+      "year": 1965,
+      "title": "唱 Mao Sareth 的歌拿了第一"
+     },
+     {
+      "year": 1965,
+      "title": "从马德望的酒吧到国家电台"
+     },
+     {
+      "year": 1966,
+      "title": "把婚姻写进歌里"
+     },
+     {
+      "year": 1968,
+      "title": "全国歌唱比赛的评委"
+     },
+     {
+      "year": 1975,
+      "title": "电台被接管，她被赶出金边"
+     },
+     {
+      "year": 1977,
+      "title": "另一种说法：在马德望被认了出来"
+     },
+     {
+      "year": 2011,
+      "title": "Srey Channthy 讲的版本"
+     },
+     {
+      "year": 2014,
+      "title": "纪录片里的四首歌"
+     },
+     {
+      "year": 2015,
+      "title": "原声唱片里的〈Unique Child〉"
+     },
+     {
+      "year": 2016,
+      "title": "一首歌和一座林中废城"
+     },
+     {
+      "year": 2021,
+      "title": "CVMA 一个月里放出五张"
+     },
+     {
+      "year": 2023,
+      "title": "〈Nuit de Sekong〉的老封套"
+     }
+    ],
+    "links": [
+     {
+      "id": "ros-serey-sothea",
+      "score": 28.0,
+      "reasons": [
+       "初到金边时同住 Sala Pov Om 寄宿处，也是合作过的歌手",
+       "同一位老师门下的同学，和 Huoy Meas、Pen Ran 合唱过〈Kraumom Thang Bey〉",
+       "同在马德望",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "气质都偏 忧郁",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "成立时间只差 1 年",
+       "都通向 Pen Ran、Im Song Soeum、Sinn Sisamouth、Mao Sareth"
+      ]
+     },
+     {
+      "id": "sinn-sisamouth",
+      "score": 22.0,
+      "reasons": [
+       "同时代的歌手和电台摇滚节目主持人，他的名气也没有盖过她",
+       "〈Nuit de Sekong〉的词曲作者，也和她对唱过很多首",
+       "同样来自柬埔寨",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "声音上都有 男女对唱",
+       "气质都偏 忧郁",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "都通向 Pen Ran、Mao Sareth"
+      ]
+     },
+     {
+      "id": "chhoun-malay",
+      "score": 19.0,
+      "reasons": [
+       "一起做过 Samach Cheat 歌曲比赛的评委，也同在《Don't Think I've Forgotten》原声里",
+       "同样来自柬埔寨",
+       "都是 高棉流行",
+       "同属 柬埔寨六七十年代摇滚",
+       "同在厂牌 The Cambodian Vintage Music Archive",
+       "都关联到 爱情",
+       "都用高棉语演唱",
+       "成立时间只差 3 年",
+       "都通向 Sinn Sisamouth、Mao Sareth"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 17.5,
+      "reasons": [
+       "马德望的同学，1965 年底一起到金边",
+       "同在马德望",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "合唱过相同：Sinn Sisamouth、Ros Sereysothea",
+       "成立时间只差 2 年",
+       "都通向 Ros Sereysothea、Sinn Sisamouth"
+      ]
+     },
+     {
+      "id": "yol-aularong",
+      "score": 6.5,
+      "reasons": [
+       "同样来自柬埔寨",
+       "同属 柬埔寨六七十年代摇滚",
+       "都用高棉语演唱",
+       "都通向 Sinn Sisamouth"
+      ]
+     }
+    ]
+   },
    {
     "id": "the-electric-prunes",
     "name": "The Electric Prunes",
@@ -8690,6 +14498,41 @@
      }
     ],
     "links": [
+     {
+      "id": "yol-aularong",
+      "score": 6,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚",
+       "声音上都有 fuzz 吉他",
+       "气质都偏 迷幻"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 6,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚",
+       "声音上都有 fuzz 吉他",
+       "成立时间只差 2 年"
+      ]
+     },
+     {
+      "id": "ros-serey-sothea",
+      "score": 6,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚",
+       "气质都偏 迷幻",
+       "成立时间只差 1 年"
+      ]
+     },
+     {
+      "id": "sinn-sisamouth",
+      "score": 5,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚",
+       "声音上都有 fuzz 吉他"
+      ]
+     },
      {
       "id": "yura-yura-teikoku",
       "score": 5,
@@ -9060,6 +14903,22 @@
       ]
      },
      {
+      "id": "yol-aularong",
+      "score": 3,
+      "reasons": [
+       "都是 迷幻摇滚",
+       "气质都偏 戏谑"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 3,
+      "reasons": [
+       "都是 迷幻摇滚",
+       "气质都偏 戏谑"
+      ]
+     },
+     {
       "id": "yura-yura-teikoku",
       "score": 3,
       "reasons": [
@@ -9073,6 +14932,20 @@
       "reasons": [
        "都用英语演唱",
        "都通向 Ennio Morricone"
+      ]
+     },
+     {
+      "id": "sinn-sisamouth",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "ros-serey-sothea",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
       ]
      },
      {
@@ -9245,6 +15118,34 @@
       "reasons": [
        "都是 迷幻摇滚、车库摇滚",
        "气质都偏 诡异"
+      ]
+     },
+     {
+      "id": "sinn-sisamouth",
+      "score": 4,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚"
+      ]
+     },
+     {
+      "id": "yol-aularong",
+      "score": 4,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 4,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚"
+      ]
+     },
+     {
+      "id": "ros-serey-sothea",
+      "score": 4,
+      "reasons": [
+       "都是 迷幻摇滚、车库摇滚"
       ]
      },
      {
@@ -9807,6 +15708,34 @@
       ]
      },
      {
+      "id": "sinn-sisamouth",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "yol-aularong",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "ros-serey-sothea",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
       "id": "television",
       "score": 2,
       "reasons": [
@@ -10237,6 +16166,34 @@
        "声音上都有 重复律动",
        "气质都偏 松弛",
        "都用日语演唱"
+      ]
+     },
+     {
+      "id": "sinn-sisamouth",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "yol-aularong",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "pan-ron",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "ros-serey-sothea",
+      "score": 2,
+      "reasons": [
+       "都是 迷幻摇滚"
       ]
      },
      {
