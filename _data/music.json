@@ -4,7 +4,7 @@
   "bands": 16,
   "liked": 16,
   "releases": 145,
-  "heard": 32,
+  "heard": 33,
   "countries": [
    "墨西哥",
    "日本",
@@ -170,12 +170,12 @@
     }
    ],
    "photo": {
-    "src": "/images/music/05682093de2d1121ec6b61af5240bfbe.webp",
-    "width": 216,
-    "height": 337
+    "src": "/images/music/969835dd4819fdebed99c0609530b5cc.webp",
+    "width": 800,
+    "height": 800
    },
-   "photo_credit": "1965 年美国新闻署（USIA）影片《Royal Ballet of Cambodia》的画面截图（裁切版），公有领域，Wikimedia Commons：File:Sinn Sisamouth (cropped).jpg",
-   "heard": 2,
+   "photo_credit": "黑白肖像，取自 The Cambodian Vintage Music Archive 在 Bandcamp 上为他开的艺人页，摄影者与年份不详；非自由授权",
+   "heard": 3,
    "strip": {
     "first": 1953,
     "last": 2026,
@@ -201,7 +201,7 @@
       "y": 37,
       "year": 2015,
       "title": "Don't Think I've Forgotten: Cambodia's Lost Rock and Roll",
-      "heard": false
+      "heard": true
      },
      {
       "x": 567.3,
@@ -276,7 +276,7 @@
      "year": 2015,
      "kind": "原声",
      "note": "同名纪录片的原声，Dust-to-Digital 发行，20 首都是没有经过翻混的原始录音，很多是从极少见的黑胶上修复的。他的歌有 5 首，其中〈Thevary My Love〉是和 Ros Serey Sothea 的对唱（1972），片名曲〈Don't Think I've Forgotten〉标为 1974 年。",
-     "heard": false,
+     "heard": true,
      "fav": false,
      "cover": {
       "src": "/images/music/5ea04e70a1e4142d22d3f693ff38f568.webp",
@@ -907,11 +907,11 @@
     }
    ],
    "photo": {
-    "src": "/images/music/ae8917e98f84de5cd703deccff0ff4ac.webp",
-    "width": 305,
-    "height": 326
+    "src": "/images/music/b4114755db487405ea461ca19e9cdf33.webp",
+    "width": 1200,
+    "height": 1200
    },
-   "photo_credit": "Yol Aularong 七十年代初演出的画面，取自纪录片《Don't Think I've Forgotten》用到的档案影像，原摄影者不详；非自由授权（英文维基百科按合理使用收录）：File:YolAularong_DTIF.jpg",
+   "photo_credit": "七十年代初演出时拿着话筒和吉他的黑白照，取自 Cambodge Mag 的文章《Yol Aularong, the Forgotten Rebel of 1970s Khmer Rock》配图，原摄影者不详；非自由授权",
    "heard": 2,
    "strip": {
     "first": 1960,
