@@ -1,10 +1,10 @@
 {
- "synced": "2026-11-23",
+ "synced": "2026-11-25",
  "stats": {
-  "bands": 16,
-  "liked": 16,
-  "releases": 145,
-  "heard": 33,
+  "bands": 18,
+  "liked": 18,
+  "releases": 183,
+  "heard": 39,
   "countries": [
    "墨西哥",
    "日本",
@@ -13,9 +13,9 @@
    "美国"
   ],
   "newest": {
-   "name": "Pan Ron",
-   "id": "pan-ron",
-   "added": "2026-11-23"
+   "name": "三宅純",
+   "id": "jun-miyake",
+   "added": "2026-11-25"
   }
  },
  "timeline": {
@@ -691,6 +691,15 @@
      "score": 4,
      "reasons": [
       "都是 迷幻摇滚、车库摇滚"
+     ]
+    },
+    {
+     "id": "beach-house",
+     "name": "Beach House",
+     "score": 3.5,
+     "reasons": [
+      "气质都偏 深情、忧郁",
+      "都关联到 爱情"
      ]
     },
     {
@@ -2316,7 +2325,7 @@
     "height": 1200
    },
    "photo_credit": "Pan Ron 的肖像，约 1968 年（Commons 描述写 1960 到 1970 年代），摄影者不详；按柬埔寨版权法列为公有领域，Wikimedia Commons：File:Pen Ran.jpg",
-   "heard": 2,
+   "heard": 3,
    "strip": {
     "first": 1963,
     "last": 2024,
@@ -2349,7 +2358,7 @@
       "y": 37,
       "year": 2022,
       "title": "មីនី a GO GO (Remastered Version)",
-      "heard": false
+      "heard": true
      },
      {
       "x": 616.0,
@@ -2457,7 +2466,7 @@
      "year": 2022,
      "kind": "合集",
      "note": "CVMA 2022 年 1 月 11 日发行的重新母带版选集，12 首，标题曲是〈មីនីអាហ្គោហ្គោ〉（Mini A Go-Go）。",
-     "heard": false,
+     "heard": true,
      "fav": false,
      "cover": {
       "src": "/images/music/d4521ab4c4342405209f9d94d25a6e55.webp",
@@ -3567,6 +3576,15 @@
      ]
     },
     {
+     "id": "beach-house",
+     "name": "Beach House",
+     "score": 4.0,
+     "reasons": [
+      "气质都偏 忧郁",
+      "都关联到 爱情、心碎"
+     ]
+    },
+    {
      "id": "sun-city-girls",
      "name": "Sun City Girls",
      "score": 2,
@@ -3797,7 +3815,7 @@
     "height": 1200
    },
    "photo_credit": "Wat Phnom Disques 七寸单曲〈Nuit de Sekong〉（45-5119）封套上的肖像，裁出了左侧头像；摄影者与年份不详，扫描图取自 The Cambodian Vintage Music Archive 网站，非自由授权",
-   "heard": 2,
+   "heard": 3,
    "strip": {
     "first": 1965,
     "last": 2023,
@@ -3809,7 +3827,7 @@
       "y": 37,
       "year": 2015,
       "title": "Don't Think I've Forgotten（电影原声）",
-      "heard": false
+      "heard": true
      },
      {
       "x": 583.8,
@@ -3854,7 +3872,7 @@
      "year": 2015,
      "kind": "合集",
      "note": "纪录片《Don't Think I've Forgotten》的原声，Dust-to-Digital 2015 年 5 月 12 日发行，歌曲为 CD 重新做了母带。她的〈Unique Child〉是第 4 首。",
-     "heard": false,
+     "heard": true,
      "fav": false,
      "cover": {
       "src": "/images/music/5ea04e70a1e4142d22d3f693ff38f568.webp",
@@ -4320,6 +4338,15 @@
       "同属 柬埔寨六七十年代摇滚",
       "都用高棉语演唱",
       "都通向 Sinn Sisamouth"
+     ]
+    },
+    {
+     "id": "beach-house",
+     "name": "Beach House",
+     "score": 2.5,
+     "reasons": [
+      "气质都偏 忧郁",
+      "都关联到 爱情"
      ]
     }
    ],
@@ -6041,6 +6068,16 @@
      ]
     },
     {
+     "id": "jun-miyake",
+     "name": "三宅純",
+     "score": 3.0,
+     "reasons": [
+      "都受 John Coltrane 影响",
+      "都用英语演唱",
+      "翻唱过相同：The Rolling Stones"
+     ]
+    },
+    {
      "id": "boy-harsher",
      "name": "Boy Harsher",
      "score": 2.5,
@@ -6897,6 +6934,1244 @@
       "at": 77.92,
       "year": 2010,
       "title": "〈Come Maddalena〉的来处"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jun-miyake",
+   "name": "三宅純",
+   "aliases": [
+    "Jun Miyake",
+    "三宅纯",
+    "みやけ じゅん"
+   ],
+   "country": "日本",
+   "city": "京都",
+   "where": "京都，日本",
+   "formed": 1983,
+   "ended": null,
+   "years": "1983 至今",
+   "status": "like",
+   "status_label": "喜欢",
+   "note": "听过《永遠乃掌》和《Glam Exotica!》。\n1958 年生于京都、在镰仓长大的作曲家，吹小号和富鲁格号。高中时去敲日野皓正的门，被推荐去了伯克利；1981 年回东京后一边出自己的唱片，一边写了三千多支广告配乐，把爵士、香颂、巴西音乐、保加利亚合唱这些互不相干的东西配在一起，自己管这叫“异种交配”。\n2005 年秋天搬到巴黎，曲子被 Pina Bausch 的舞团用进舞作，Wim Wenders 的纪录片《Pina》让更多人听到他，之后有《Lost Memory Theatre》三部曲。2024 年起住在纽约。",
+   "added": "2026-11-25",
+   "genres": [
+    "爵士",
+    "实验流行",
+    "Exotica",
+    "波萨诺瓦",
+    "配乐"
+   ],
+   "dims": [
+    {
+     "key": "genres",
+     "label": "类型",
+     "values": [
+      "爵士",
+      "实验流行",
+      "Exotica",
+      "波萨诺瓦",
+      "配乐"
+     ]
+    },
+    {
+     "key": "scenes",
+     "label": "场景与运动",
+     "values": [
+      "东京八十年代"
+     ]
+    },
+    {
+     "key": "labels",
+     "label": "厂牌",
+     "values": [
+      "TDK Records",
+      "Switch",
+      "Sony",
+      "BEAMS RECORDS",
+      "P-VINE",
+      "enja/yellowbird"
+     ]
+    },
+    {
+     "key": "members",
+     "label": "成员",
+     "values": [
+      "三宅純"
+     ]
+    },
+    {
+     "key": "producers",
+     "label": "制作人",
+     "values": [
+      "三宅純",
+      "Hal Willner"
+     ]
+    },
+    {
+     "key": "influences",
+     "label": "受谁影响",
+     "values": [
+      "Miles Davis",
+      "Charlie Parker",
+      "John Coltrane",
+      "日野皓正",
+      "Kurt Weill"
+     ]
+    },
+    {
+     "key": "sound",
+     "label": "声音",
+     "values": [
+      "富鲁格号",
+      "世界音乐采撷",
+      "弦乐编曲",
+      "多语种人声",
+      "保加利亚合唱",
+      "采样拼贴"
+     ]
+    },
+    {
+     "key": "moods",
+     "label": "气质",
+     "values": [
+      "怀旧",
+      "梦幻",
+      "精密"
+     ]
+    },
+    {
+     "key": "themes",
+     "label": "主题与文化关联",
+     "values": [
+      "失落的记忆",
+      "时间",
+      "异国情调"
+     ]
+    },
+    {
+     "key": "languages",
+     "label": "语言",
+     "values": [
+      "英语",
+      "法语",
+      "葡萄牙语",
+      "日语",
+      "保加利亚语"
+     ]
+    },
+    {
+     "key": "x:动画",
+     "label": "动画",
+     "values": [
+      "MEMORIES",
+      "牙 -KIBA-",
+      "ぜんまいざむらい"
+     ]
+    },
+    {
+     "key": "x:电影配乐",
+     "label": "电影配乐",
+     "values": [
+      "Pina",
+      "Les Traducteurs",
+      "Norman: The Moderate Rise and Tragic Fall of a New York Fixer",
+      "人間失格 太宰治と3人の女たち",
+      "Oxygen Station",
+      "Somebody Comes into the Light"
+     ]
+    },
+    {
+     "key": "x:翻唱过",
+     "label": "翻唱过",
+     "values": [
+      "The Rolling Stones"
+     ]
+    },
+    {
+     "key": "x:舞台",
+     "label": "舞台",
+     "values": [
+      "Rough Cut",
+      "Vollmond",
+      "Bamboo Blues",
+      "Sweet Mambo",
+      "The White Town",
+      "No.9－不滅の旋律－",
+      "シッダールタ"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "/images/music/d1237b4750c561e27b17f4d92f1fa8a3.webp",
+    "width": 1200,
+    "height": 900
+   },
+   "photo_credit": "Sturm 摄，2017-05-07，圣保罗伊比拉普埃拉公园，与坂本龍一同台的音乐会上，黑白，戴耳机坐在键盘前；CC BY-SA 4.0，Wikimedia Commons：File:Jun Miyake and Ryuichi Sakamoto at Ibirapuera Park (2017) 05.jpg",
+   "heard": 2,
+   "strip": {
+    "first": 1983,
+    "last": 2026,
+    "width": 640,
+    "pad": 14,
+    "dots": [
+     {
+      "x": 14.0,
+      "y": 37,
+      "year": 1983,
+      "title": "June Night Love",
+      "heard": false
+     },
+     {
+      "x": 28.2,
+      "y": 37,
+      "year": 1984,
+      "title": "Especially Sexy",
+      "heard": false
+     },
+     {
+      "x": 85.2,
+      "y": 37,
+      "year": 1988,
+      "title": "永遠乃掌",
+      "heard": true
+     },
+     {
+      "x": 156.3,
+      "y": 37,
+      "year": 1993,
+      "title": "星ノ玉ノ緒 ENTROPATHY",
+      "heard": false
+     },
+     {
+      "x": 199.0,
+      "y": 37,
+      "year": 1996,
+      "title": "CM TRACKS VOL.1",
+      "heard": false
+     },
+     {
+      "x": 199.0,
+      "y": 27,
+      "year": 1996,
+      "title": "CM TRACKS VOL.2",
+      "heard": false
+     },
+     {
+      "x": 199.0,
+      "y": 17,
+      "year": 1996,
+      "title": "常夏乃憂ヒ JUN MIYAKE LIVE at CAY '95",
+      "heard": false
+     },
+     {
+      "x": 199.0,
+      "y": 7,
+      "year": 1996,
+      "title": "MEMORIES Original Motion Picture Soundtrack",
+      "heard": false
+     },
+     {
+      "x": 213.3,
+      "y": 37,
+      "year": 1997,
+      "title": "Latinism Reversible",
+      "heard": false
+     },
+     {
+      "x": 227.5,
+      "y": 37,
+      "year": 1998,
+      "title": "angels rondo",
+      "heard": false
+     },
+     {
+      "x": 241.7,
+      "y": 37,
+      "year": 1999,
+      "title": "Glam Exotica!",
+      "heard": true
+     },
+     {
+      "x": 256.0,
+      "y": 37,
+      "year": 2000,
+      "title": "Mondo Erotica!",
+      "heard": false
+     },
+     {
+      "x": 256.0,
+      "y": 27,
+      "year": 2000,
+      "title": "Innocent Bossa in the mirror",
+      "heard": false
+     },
+     {
+      "x": 355.6,
+      "y": 37,
+      "year": 2007,
+      "title": "Stolen from strangers",
+      "heard": false
+     },
+     {
+      "x": 384.0,
+      "y": 37,
+      "year": 2009,
+      "title": "Vollmond: Music from the Dance Theatre of Pina Bausch",
+      "heard": false
+     },
+     {
+      "x": 412.5,
+      "y": 37,
+      "year": 2011,
+      "title": "Pina: Original Soundtrack",
+      "heard": false
+     },
+     {
+      "x": 441.0,
+      "y": 37,
+      "year": 2013,
+      "title": "Lost Memory Theatre act-1",
+      "heard": false
+     },
+     {
+      "x": 455.2,
+      "y": 37,
+      "year": 2014,
+      "title": "Lost Memory Theatre act-2",
+      "heard": false
+     },
+     {
+      "x": 497.9,
+      "y": 37,
+      "year": 2017,
+      "title": "Pneuma",
+      "heard": false
+     },
+     {
+      "x": 497.9,
+      "y": 27,
+      "year": 2017,
+      "title": "Lost Memory Theatre act-3",
+      "heard": false
+     },
+     {
+      "x": 540.6,
+      "y": 37,
+      "year": 2020,
+      "title": "Les Traducteurs",
+      "heard": false
+     },
+     {
+      "x": 554.8,
+      "y": 37,
+      "year": 2021,
+      "title": "Whispered Garden",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 37,
+      "year": 2026,
+      "title": "舞台『シッダールタ』オリジナル・サウンドトラック",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 27,
+      "year": 2026,
+      "title": "Oxygen Station: Original Soundtrack",
+      "heard": false
+     }
+    ]
+   },
+   "releases": [
+    {
+     "title": "June Night Love",
+     "year": 1983,
+     "kind": "专辑",
+     "note": "出道专辑，TDK Records，1983 年 10 月 21 日发行。〈Could It Be Real?〉和〈I Knew I Was〉两首被用在 Andy Warhol 出演的 TDK 广告里。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/13e4648d16a63419cfa7b9035b445b81.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": [
+      {
+       "index": 1,
+       "title": "Warhol 的广告和“爵士结束了”"
+      }
+     ]
+    },
+    {
+     "title": "Especially Sexy",
+     "year": 1984,
+     "kind": "专辑",
+     "note": "TDK Records 的第二张，Discogs 归在 fusion 和 jazz-funk 里。Bobby Broom 为〈Wish〉写词。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6ce568fddaafd7818e3d41ae26c855b6.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": [
+      {
+       "index": 2,
+       "title": "TDK 的两张是“一次危机”"
+      }
+     ]
+    },
+    {
+     "title": "永遠乃掌",
+     "year": 1988,
+     "kind": "专辑",
+     "note": "读作 Tokoshie no Tenohira。1988 年 2 月 21 日由 Switch 发行 CD，封面上的署名是“三宅純／ラブユートーキョウ”，画出自寺門孝之。2000 年 Consipio 再版时加了两首，2021 年第一次出黑胶。三宅说这张里真乐器和机器大约各占一半，现在听有不少地方想换成真乐器，但概念上是第一张做出了自己想要的东西的专辑。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/53e9042756efbc8d397da35cb98413bf.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Lay-La-La-Roy",
+      "永遠乃掌",
+      "Knife",
+      "Sugar Snow",
+      "Para Media",
+      "蛍雪",
+      "Sweet Home Town",
+      "常夏乃憂ヒ",
+      "Summer Time",
+      "Sina-San",
+      "ホシクズ",
+      "乙女ノ胸ニ",
+      "Para Media II",
+      "森ノ夢"
+     ],
+     "stories": [
+      {
+       "index": 4,
+       "title": "《永遠乃掌》：一张八十年代东京的多国籍唱片"
+      }
+     ]
+    },
+    {
+     "title": "星ノ玉ノ緒 ENTROPATHY",
+     "year": 1993,
+     "kind": "专辑",
+     "note": "Sony，1993 年 12 月 1 日发行。与 Hal Willner 共同制作，Willner 还写了内页文字。Arto Lindsay 和 Peter Scherer 从这张开始参加他的录音。Pina Bausch 的舞团后来来要的〈アジサイ〉就在这张里。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/2040a73a152aaef237844fc1d1d51daa.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": [
+      {
+       "index": 5,
+       "title": "Hal Willner：“当场被击倒”"
+      }
+     ]
+    },
+    {
+     "title": "CM TRACKS VOL.1",
+     "year": 1996,
+     "kind": "合集",
+     "note": "广告配乐选集，1996 年 9 月发行。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/b5092651bf2ce6fcb95f62c799737ec8.webp",
+      "width": 396,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "CM TRACKS VOL.2",
+     "year": 1996,
+     "kind": "合集",
+     "note": "广告配乐选集的第二张，1996 年 10 月发行。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/f72ffc95ed73b1b1b74ace5537c36823.webp",
+      "width": 396,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "常夏乃憂ヒ JUN MIYAKE LIVE at CAY '95",
+     "year": 1996,
+     "kind": "现场",
+     "note": "1995 年在东京青山 CAY 的现场录音，Saidera Records 发行。标题来自《永遠乃掌》里的同名曲。",
+     "heard": false,
+     "fav": false,
+     "cover": null,
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "MEMORIES Original Motion Picture Soundtrack",
+     "year": 1996,
+     "kind": "原声",
+     "note": "大友克洋总监督的动画电影《MEMORIES》（1995）的原声，Victor 发行。三宅负责第二话〈最臭兵器〉（岡村天斎导演），在第一张碟的第 12 到 29 轨，用爵士和放克衬出这一话的混乱和滑稽。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/745363d134794601e7147437cbdb5cd5.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Latinism Reversible",
+     "year": 1997,
+     "kind": "迷你专辑",
+     "note": "德间日本发行。官网把它列在个人专辑里，日文维基百科归为迷你专辑。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/484965d4b27ee44f4ddb80194889be4d.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "angels rondo",
+     "year": 1998,
+     "kind": "专辑",
+     "note": "副标题是 MUSIC for TAKAYUKI TERAKADO EXHIBITION，为画家寺門孝之的展览写的音乐。",
+     "heard": false,
+     "fav": false,
+     "cover": null,
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Glam Exotica!",
+     "year": 1999,
+     "kind": "专辑",
+     "note": "BEAMS RECORDS 的第一张作品，编号 BEX7001。BEAMS 的说明里写，想做的是都市人在亚洲度假地听着舒服、到哪片土地都能带着异国情调融进去的声音；客座有おおたか静流、山口とも等人，母带由オノ セイゲン处理。2000 年 Consipio 再版，2003 年由德国 Tropical Music 在欧洲发行。年份各处不一：官网、BEAMS 和 iTunes 是 1999 年（iTunes 记 11 月 1 日），Discogs 把 BEAMS 版记成 2001 年。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/689ca64a6209dca1417f34fce9fdfa3b.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Rain Forest",
+      "Lotus Isle",
+      "River of Gold",
+      "Mosquito Path",
+      "Gnossienne #1",
+      "Pico Birds",
+      "Lost Honeymoon",
+      "Brazil",
+      "Stones bearing Flowers",
+      "Lokasa",
+      "Raft of Love",
+      "Postcard!"
+     ],
+     "stories": [
+      {
+       "index": 6,
+       "title": "BEAMS RECORDS 的第一张唱片"
+      }
+     ]
+    },
+    {
+     "title": "Mondo Erotica!",
+     "year": 2000,
+     "kind": "专辑",
+     "note": "BEAMS RECORDS。コシミハル演唱的〈La Clé〉后来被 Pina Bausch 的舞团选用；Wim Wenders 2023 年做短片《Somebody Comes into the Light》时，最先挑的也是这张里的〈Cream〉和〈La Clé〉。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/bfba2b213f236008a0856305ea8e5d0a.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Innocent Bossa in the mirror",
+     "year": 2000,
+     "kind": "专辑",
+     "note": "2000 年 12 月发行。他说波萨诺瓦名曲太多，几乎碰不得，于是想写出像是一百年前就有的曲子，主要几首少见地只用钢琴写成。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/8aebabb2c6466c7760148e0ff94de8ed.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Stolen from strangers",
+     "year": 2007,
+     "kind": "专辑",
+     "note": "搬到巴黎后的第一张个人专辑，Jean-Paul Goude 做封面。日本版 2007 年 10 月由 Videoarts 发行，欧洲 yellowbird 版是 2008 年。第一首〈Alviverde〉由 Arto Lindsay 演唱，〈The Here and After〉由 Lisa Papineau 作词。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/7110e14e3ed45a1f2ee99e3e1046966f.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": [
+      {
+       "index": 9,
+       "title": "《Stolen from strangers》：还不敢叫它“记忆剧场”"
+      }
+     ]
+    },
+    {
+     "title": "Vollmond: Music from the Dance Theatre of Pina Bausch",
+     "year": 2009,
+     "kind": "合集",
+     "note": "Pina Bausch 同名舞作用到的音乐，由三宅监修的合辑，BRUTUS 称它是舞团唯一的官方音源。官网写 2009 年，Discogs 和 MusicBrainz 记为 2008 年。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/7217a7fd05798f3884e366f82dccc043.webp",
+      "width": 380,
+      "height": 350
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Pina: Original Soundtrack",
+     "year": 2011,
+     "kind": "原声",
+     "note": "Wim Wenders 的纪录片《Pina》的原声，Wenders Music 发行，多位音乐人的合辑。三宅提供了其中三首主要曲目，包括〈Lilies of the Valley〉和〈The Here and After〉。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6b8bd8a1d8baac481a03cea2cfeb8ab1.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": [
+      {
+       "index": 10,
+       "title": "走得最远的一份小样"
+      }
+     ]
+    },
+    {
+     "title": "Lost Memory Theatre act-1",
+     "year": 2013,
+     "kind": "专辑",
+     "note": "三部曲的第一张，Wim Wenders 写了内页文字。歌词有英语、日语、法语、葡萄牙语和保加利亚语；〈White Rose〉由保加利亚的 Cosmic Voices 合唱团演唱，〈Still Life〉由 Lisa Papineau 演唱。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/575b5e63d7e8487f1206b82de9957845.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Lost Memory Theatre act-2",
+     "year": 2014,
+     "kind": "专辑",
+     "note": "收了大约二十年前写的〈Eden-3〉〈Eden-4〉，以及翻唱的〈Que Sera Sera〉。同一年白井晃在横滨的 KAAT 把《Lost Memory Theatre》做成了舞台作品。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/18dae3362d1d58284f10d2f261144bb5.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": [
+      {
+       "index": 11,
+       "title": "不是消失，是压倒性地不在场"
+      }
+     ]
+    },
+    {
+     "title": "Pneuma",
+     "year": 2017,
+     "kind": "现场",
+     "note": "青葉市子、三宅純、渡辺等、山本達久四人的共同作品，2017 年 10 月由 Rittor Music 的 Sound & Recording 发行，MusicBrainz 归为现场录音。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/850234fa8448e01e3ad3ba37ead7837f.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Lost Memory Theatre act-3",
+     "year": 2017,
+     "kind": "专辑",
+     "note": "三部曲的完结篇。日本 P-VINE 版 2017 年 11 月 15 日发行，欧洲 yellowbird 版是 2018 年 4 月，所以英文维基百科写的是 2018 年。Lisa Papineau 写了四首词，另有 Bruno Capinan、Dimitra Galani、Dhafer Youssef 等人参加，还翻唱了 The Rolling Stones 的〈As Tears Go By〉。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/ce73dd6865f76484655c97e4fd5c226e.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Les Traducteurs",
+     "year": 2020,
+     "kind": "原声",
+     "note": "Régis Roinsard 导演的法国电影《Les Traducteurs》的原声，2020 年 1 月 24 日发行。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/d5c6661868425e84d73472e208052c3c.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Whispered Garden",
+     "year": 2021,
+     "kind": "专辑",
+     "note": "三部曲之后的个人专辑，封面是寺門孝之的画。日本版 2021 年 12 月发行，欧洲 yellowbird 版是 2022 年 2 月 18 日。参加的有 Dave Liebman、Arthur H、Vinicius Cantuária、Lisa Papineau、Bruno Capinan、Dhafer Youssef、勝沼恭子。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/17be175120a7fc3f53a348aa6f57fd5d.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": [
+      {
+       "index": 13,
+       "title": "从剧场走到庭园"
+      }
+     ]
+    },
+    {
+     "title": "舞台『シッダールタ』オリジナル・サウンドトラック",
+     "year": 2026,
+     "kind": "原声",
+     "note": "白井晃导演、長田育恵编剧、草彅剛主演的舞台剧，改编自黑塞的小说，2025 年冬天在东京的世田谷パブリックシアター上演。原声 2026 年 1 月 21 日由 P-VINE 发行，18 首，用了在印度实地录下的声音，包括恒河边祈祷的女声和节庆、街头的演奏，叠上巴黎的弦乐和梵语演唱。英文维基百科把它记在 2025 年。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/e521196f5805b07c154a7d6c5115ec41.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Oxygen Station: Original Soundtrack",
+     "year": 2026,
+     "kind": "原声",
+     "note": "乌克兰导演 Ivan Tymchenko 的电影《Oxygen Station》（2023）的原声，2026 年 10 月 9 日由 P-VINE 数字发行。影片在日本没有上映。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/976aff7bfff9e5c4604b3c2261b883c5.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": [
+      {
+       "index": 15,
+       "title": "《Oxygen Station》的原声终于发行"
+      }
+     ]
+    }
+   ],
+   "people": [
+    {
+     "name": "三宅純",
+     "role": "作曲、编曲、小号、富鲁格号、制作",
+     "years": "1983 至今",
+     "note": "1958 年 1 月 7 日生于京都，在镰仓长大。高中时已经在新宿 Pit Inn 等地演出，1976 年经日野皓正推荐进伯克利，在波士顿和纽约带自己的乐队。在美期间拿过马萨诸塞州 Artists Foundation 作曲比赛爵士部门第一名，官网的获奖栏写 1980 年，维基百科正文写 1981 年。1981 年回国，1996 年经 Oliver Stone 推荐与经纪公司 CAA 签约，2005 年秋天起以巴黎为据点，2024 年 5 月移到纽约。官网列的乐器是小号、富鲁格号、Flumpet、口风琴、钢琴、Fender Rhodes 和编程。2026 年 9 月官网说他正在为 NHK 电视剧《Dangerous》写配乐。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Hal Willner",
+     "role": "制作人",
+     "years": "1993 起",
+     "note": "制作人，以 Kurt Weill、Thelonious Monk、Nino Rota 等人的致敬专辑知名。经 Peter Scherer 介绍认识三宅，共同制作了《星ノ玉ノ緒 ENTROPATHY》。2007 年伦敦和 2008 年纽约的迪士尼老歌音乐会“Stay Awake”由 Willner 制作，三宅担任编曲和指挥，分到的歌手有 Grace Jones、Gavin Friday、Beth Gibbons 和 David Byrne。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 5,
+       "title": "Hal Willner：“当场被击倒”"
+      }
+     ]
+    },
+    {
+     "name": "Arto Lindsay",
+     "role": "演唱、吉他、作词",
+     "years": "1993 起",
+     "note": "三宅在纽约混音时，隔壁录音室是 Ambitious Lovers 的 Peter Scherer，经 Scherer 认识了 Lindsay；年份三宅一次说是 1989 年前后，一次说是 1987、88 年。1993 年的《星ノ玉ノ緒》起参加录音，唱了《Stolen from strangers》的〈Alviverde〉，为《Lost Memory Theatre act-3》的〈Cloudless〉写词。三宅说 Lindsay 身上天使和恶魔住在一起，两个都很聪明；歌词来得极慢，头一回交来只有两个词，过几个月再碰面只多了一行。",
+     "projects": [
+      {
+       "name": "Ambitious Lovers",
+       "id": null
+      }
+     ],
+     "stories": [
+      {
+       "index": 10,
+       "title": "走得最远的一份小样"
+      }
+     ]
+    },
+    {
+     "name": "Pina Bausch",
+     "role": "编舞家",
+     "years": "2003 到 2009",
+     "note": "德国编舞家，率领 Tanztheater Wuppertal，2009 年去世。2003 年舞团第一次来要三宅的曲子，之后《Rough Cut》（2005）、《Vollmond》（2006）、《Bamboo Blues》（2007）、《Sweet Mambo》（2008）里都有。2013 年舞团成立四十周年的纪念活动由三宅担任音乐总监。",
+     "projects": [
+      {
+       "name": "Tanztheater Wuppertal",
+       "id": null
+      }
+     ],
+     "stories": [
+      {
+       "index": 7,
+       "title": "从 Wuppertal 打来的电话"
+      },
+      {
+       "index": 11,
+       "title": "不是消失，是压倒性地不在场"
+      }
+     ]
+    },
+    {
+     "name": "Lisa Papineau",
+     "role": "演唱、作词",
+     "years": "2007 起",
+     "note": "从《Stolen from strangers》开始几乎每张都在：〈The Here and After〉的词，《Lost Memory Theatre act-1》的〈Still Life〉，act-3 里的〈Deciduous〉〈Outlier〉等四首词，《Whispered Garden》里的〈Hollow Bones〉〈The Jamestown Bridge〉〈Progeny〉。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "Vinicius Cantuária",
+     "role": "演唱、吉他、打击乐",
+     "years": "2005 起",
+     "note": "三宅的官网把 Cantuária 列在自己制作过的艺人里，日文维基百科记的是 2005 年的《Silva》。参加了《Stolen from strangers》；《Whispered Garden》的〈Parece Até Carnaval〉原定只弹吉他，临时改成主唱，第二天就把人声发了过来。三宅形容那是带着冷峻和哀愁的声音。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 13,
+       "title": "从剧场走到庭园"
+      }
+     ]
+    },
+    {
+     "name": "勝沼恭子",
+     "role": "演唱",
+     "years": "2005 起",
+     "note": "BRUTUS 称勝沼是三宅的伴侣，也是艺术家。2005 年三宅搬到巴黎后的第一次录音就是勝沼演唱的歌；2023 年 Wim Wenders 的短片用到这首歌时，三宅把人声全部重录了一遍。2019 年的《COLOMENA》是三宅制作的勝沼专辑，《シッダールタ》原声里的梵语演唱也有勝沼。",
+     "projects": [],
+     "stories": []
+    },
+    {
+     "name": "宮本大路",
+     "role": "萨克斯",
+     "years": "",
+     "note": "三宅十七岁时经人介绍认识，两人同一时期去了伯克利，此后几乎一直在一起演奏。《永遠乃掌》里吹中音萨克斯，还打了鼓。三宅说宮本在自己这里不是照着谱子吹的人，而是往空隙里切进去的角色。2016 年的采访里已经在谈宮本的去世；2017 年的《Last Picture》是三宅为宮本制作的专辑。",
+     "projects": [
+      {
+       "name": "熱帯JAZZ楽団",
+       "id": null
+      }
+     ],
+     "stories": [
+      {
+       "index": 3,
+       "title": "西麻布的 BOHEMIA 和“三宅组”"
+      }
+     ]
+    },
+    {
+     "name": "寺門孝之",
+     "role": "画家、封面",
+     "years": "1988 起",
+     "note": "往来于神户和东京的画家，神户艺术工科大学教授。《永遠乃掌》的封面、《星ノ玉ノ緒》的内页画、《Whispered Garden》的封面都出自寺門，《angels rondo》是三宅为寺門的展览写的音乐。三宅在东京办的试听对谈会常由寺門主持或参加。",
+     "projects": [],
+     "stories": []
+    }
+   ],
+   "stories": [
+    {
+     "title": "日野皓正在电话里替他做了决定",
+     "text": "小学六年级时，他在朋友家里听到 Charlie Parker 和 Miles Davis，朋友的母亲是个爵士迷。他说自己像被雷劈了一样，认定只想做这个，之后一直自己摸索着练小号。到了要考大学的时候父母反对，他去找最敬重的小号手日野皓正，打定主意：要是被说没有才能就放弃。日野把他带到沼津的家里，考了听音，指出吹法上的毛病，又讲了靠音乐活下去有多难。他以为这是在劝他别干了，正好不放心的母亲打来电话，日野接起来就宣布：“您家儿子已经决定去美国了。”家里闹翻了天。1976 年高中毕业后，他进了伯克利音乐学院。",
+     "year": 1976,
+     "source": "ele-king",
+     "person": "",
+     "release": "",
+     "url": "https://www.ele-king.net/interviews/003381/"
+    },
+    {
+     "title": "Warhol 的广告和“爵士结束了”",
+     "text": "1981 年回国前，他在纽约看了 Miles Davis 的复出音乐会，大失所望，觉得爵士已经结束了。在那之前他从小学六年级起只听爵士，别的一概挡在外面，这一下耳朵全打开了。1983 年他在 TDK Records 出了第一张专辑《June Night Love》，里面的曲子被用在 Andy Warhol 出演的 TDK 广告里，广告配乐的委托跟着就来了。泡沫经济那几年什么要求都有，比如“明天之前写一首像是传唱了一百年的康佐内”。他的办法不是分析和弦去模仿，而是去想那片土地上的人听到什么身体会高兴。这样写下来的广告曲超过三千支，他也得了“CM 之王”的外号。那支广告的年份有两种说法：日文维基百科写 1984 年，Mikiki 的采访和 BEAMS RECORDS 的青野賢一都说是 1983 年。",
+     "year": 1983,
+     "source": "ARBAN",
+     "person": "",
+     "release": "June Night Love",
+     "url": "https://www.arban-mag.com/article/3840"
+    },
+    {
+     "title": "TDK 的两张是“一次危机”",
+     "text": "头两张专辑都出在 TDK Records。他后来说那是“一种危机”：自己原本做的是很硬的爵士，当时正是 fusion 最热的时候，唱片公司也有想法，全听的话就真成了 fusion，于是打算至少停在 black contemporary 那一步。两张录完他得出的教训是，太听唱片公司的话，事后作为自己的作品要反省的地方就多，从那以后才开始做他说的“极北的音乐”。被问到从哪张开始算是现在的自己，他答的是《永遠乃掌》和《星ノ玉ノ緒》这两张。2022 年的另一次采访里，他说 TDK 这两张像是长期封起来的日记，那时才准备重发。",
+     "year": 1984,
+     "source": "ele-king",
+     "person": "",
+     "release": "Especially Sexy",
+     "url": "https://www.ele-king.net/interviews/003996/index-4.php"
+    },
+    {
+     "title": "西麻布的 BOHEMIA 和“三宅组”",
+     "text": "八十年代中期，时装设计师菊池武夫在西麻布开了一家叫 BOHEMIA 的俱乐部，由三宅负责制作；官网的履历把这段写作 1987 到 1989 年任音乐总监。贝斯手渡辺等是他在那里看了演出之后挖来的，歌手村川聡大概也是在那里认识的，三宅说村川的唱法有卡巴莱的味道。加上十七岁就认识的萨克斯手宮本大路、在纽约认识的鼓手山木秀夫，这些人后来一直出现在他的唱片和现场里，采访者把这班人叫作“三宅组”。《永遠乃掌》的参加名单里就有这四位，封面左上角也印着 BOHEMIA 的字样。",
+     "year": 1987,
+     "source": "Mikiki",
+     "person": "宮本大路",
+     "release": "",
+     "url": "https://mikiki.tokyo.jp/articles/-/12592"
+    },
+    {
+     "title": "《永遠乃掌》：一张八十年代东京的多国籍唱片",
+     "text": "标题读作 Tokoshie no Tenohira。十四首曲子各有各的国籍：开场的〈Lay-La-La-Roy〉是欧洲哥特风，后来被ケラリーノ・サンドロヴィッチ的剧团 NYLON100℃ 用在演出里；同名曲里，鸟叫、东方味的口哨和非洲式的合唱缠在一起；〈Knife〉采样了〈Sex Machine〉，做成电子摇摆；〈Sugar Snow〉让人想到 David Lynch 的电影；〈Para Media〉是慵懒的巴利阿里气氛。发行方的说法是，这些曲子像一个故事那样顺着一条线排下来，是象征八十年代东京的一张。参加的有村川聡、かの香織、前田祐希、宮本大路、渡辺等、窪田晴男、山木秀夫、coba、Bobby Broom、Victor Bailey 等人。2021 年 6 月 23 日由 JET SET 第一次出了黑胶。",
+     "year": 1988,
+     "source": "ARBAN",
+     "person": "",
+     "release": "永遠乃掌",
+     "url": "https://www.arban-mag.com/article/71120"
+    },
+    {
+     "title": "Hal Willner：“当场被击倒”",
+     "text": "《星ノ玉ノ緒 ENTROPATHY》由三宅和 Hal Willner 共同制作。Willner 在内页文字里写道：几年前收到三宅的磁带，当场被击倒；不到一小时里，地球上来来往往的几乎所有类型的音乐，被一个人以非常协调的方式演了出来；这个人比自己见过的任何人都通晓各种音乐语言，里面还掺着疯狂。Willner 把这张专辑叫作结晶成一部组曲的“魔法有声电影”。三宅在别的采访里说，自己是被 Willner 那一系列致敬专辑吸引的，两人经 Peter Scherer 介绍认识；Willner 不是乐手，做的事是选人，而选的人总是有意思。",
+     "year": 1993,
+     "source": "三宅純官网",
+     "person": "Hal Willner",
+     "release": "星ノ玉ノ緒 ENTROPATHY",
+     "url": "https://www.junmiyake.com/biographyjapanese"
+    },
+    {
+     "title": "BEAMS RECORDS 的第一张唱片",
+     "text": "BEAMS 旗下的厂牌 BEAMS RECORDS 在 1999 年起步，第一张作品就是《Glam Exotica!》。厂牌总监青野賢一回忆，当时去过录音现场，还为了请三宅看封面设计登门拜访。专辑打出的说法是“Virtual Colonial Sound”，把各种元素异种交配在一起，青野说现在听仍然新鲜，是一张把和时代之间的距离拿捏得很妙的作品。青野最早知道三宅，是通过 Andy Warhol 那支 TDK 广告，当时觉得和清水靖晃、笹路正徳的乐队マライア是一路的，后来重听才发现完全不一样。",
+     "year": 1999,
+     "source": "Blue Note Tokyo",
+     "person": "",
+     "release": "Glam Exotica!",
+     "url": "https://www.bluenote.co.jp/jp/news/features/7760/"
+    },
+    {
+     "title": "从 Wuppertal 打来的电话",
+     "text": "2003 年，还没搬去巴黎的三宅接到 Andreas Eisenschneider 的电话。Eisenschneider 是 Pina Bausch 的舞团 Tanztheater Wuppertal 的音乐总监，想为 Bausch 的作品取得〈アジサイ〉和〈La Clé〉两首曲子的使用许可，起因是舞团里一位舞者手上有三宅的音乐。Bausch 排舞时几乎从不先定音乐，舞者在无声里把动作做出来，Eisenschneider 准备的几千首曲目要到演出快定型时才筛到几十首，开演后也常常换。三宅能在作品成形的那一刻很快跟上，之后《Rough Cut》《Vollmond》《Bamboo Blues》《Sweet Mambo》都用了他的曲子。勝沼恭子说，自己早先偶然看到 Bausch 的影像就迷上了，对三宅说过“请和这个人一起工作”，几年后电话就来了。",
+     "year": 2003,
+     "source": "BRUTUS",
+     "person": "Pina Bausch",
+     "release": "",
+     "url": "https://brutus.jp/post-73812/"
+    },
+    {
+     "title": "“那就巴黎吧”",
+     "text": "2005 年秋天，他在巴黎设了据点。他说自己并不是喜欢巴黎，也没有以巴黎为目标，连法语都不会，只是想到国外去，到最后一刻才定下“那就巴黎吧”。好处有两条：可以把外面的信息挡掉，关起门来做事；它又是个枢纽，各种艺术家从这里经过，适合交流和合作。还有一条：只要抬着头走路，这座城市漂亮得让人出神。",
+     "year": 2005,
+     "source": "Numero TOKYO",
+     "person": "",
+     "release": "",
+     "url": "https://numero.jp/interview185/"
+    },
+    {
+     "title": "《Stolen from strangers》：还不敢叫它“记忆剧场”",
+     "text": "搬到巴黎后的第一张个人专辑，请来了 Arto Lindsay、Arthur H、Lisa Papineau、Vinicius Cantuária 和 Dhafer Youssef。三宅后来把它看作《Lost Memory Theatre》的序章：那个构想他已经酝酿了几十年，当时还没有把握把这个标题变成声音，录完这张才觉得，“记忆流进来的剧场”也许真能用声音做出来。日本版 2007 年发行，欧洲版 2008 年发行，所以有的地方写 2007 年，有的写 2008 年。专辑在法国和德国的音乐杂志上拿了年度专辑和唱片评论奖；2009 年他被巴黎老佛爷百货男装馆选为“2009 年的男人”，那年五月巴黎街头贴满了他的海报。",
+     "year": 2007,
+     "source": "ARBAN",
+     "person": "",
+     "release": "Stolen from strangers",
+     "url": "https://www.arban-mag.com/article/25039"
+    },
+    {
+     "title": "走得最远的一份小样",
+     "text": "Wim Wenders 的纪录片《Pina》里那首〈Lilies of the Valley〉，本来既不是为电影写的，也不是为舞蹈写的。大约 2004 年，有人请三宅给一位女歌手写歌，做小样时他脑子里冒出了 Arto Lindsay 唱这首歌的样子，就把小样撤了回来，想留给自己的专辑。后来 Pina Bausch 来日本，舞团的音乐总监听了很喜欢，把小样带走了；再后来他才被告知，这首曲子已经用在 Bausch 的舞台上，用的就是小样本身。Wenders 的电影里用的也是这份小样重新混音的版本，三宅说这是他所有小样里走得最远的一份。Lindsay 演唱的版本叫〈Alviverde〉，放在《Stolen from strangers》的第一首。电影拿了 2011 年欧洲电影奖最佳纪录片，并获得奥斯卡最佳纪录长片提名。",
+     "year": 2011,
+     "source": "Numero TOKYO",
+     "person": "Arto Lindsay",
+     "release": "Pina: Original Soundtrack",
+     "url": "https://numero.jp/interview185/"
+    },
+    {
+     "title": "不是消失，是压倒性地不在场",
+     "text": "《Lost Memory Theatre》想做的是能触发失落记忆的音乐。他说这个题目其实就是自己一直在做的事，嘴上说容易，变成音乐极难，要等到年纪大了，记忆有了积累，也有了失掉的，才做得出来。act-1 里有 Pina Bausch 合作过的演员 Mechthild Großmann 参加的〈Ich Bin Schon〉，录音时两人聊到什么是失落的记忆，Großmann 说：“失去了，就是你自己抹掉的吧？”三宅觉得不尽然，和地点连在一起的记忆会跟着地点消失，海啸也是一样；不过他也明白这句话的意思，Großmann 和 Bausch 之间的记忆大概得先抹掉一次，不然疼得受不了。至于 Bausch，他说自己感觉到的不是去世后的消失，而是“压倒性地不在场”：作品还活着，只是那个位子空着。",
+     "year": 2014,
+     "source": "ele-king",
+     "person": "Pina Bausch",
+     "release": "Lost Memory Theatre act-2",
+     "url": "https://www.ele-king.net/interviews/003996/"
+    },
+    {
+     "title": "里约闭幕式上的〈君が代〉",
+     "text": "2014 年椎名林檎在巴黎看了三宅的音乐会，几天后在羽田机场等行李的地方叫住他，递了名片。2016 年 4 月前后，负责里约奥运会闭幕式交接仪式音乐的椎名来问，能不能用巴黎那场音乐会里的保加利亚合唱（Bulgarian Voices）的方式来编〈君が代〉。他提了一个条件：这会是没有先例的编法，请先向各方面确认这个方向没有问题。协调并不顺利，大约一个月后才得到放行。他先去翻这首歌的历史和以往的编曲，发现几乎没有变体，一度提议干脆用雅乐，椎名要的是人声在体育场里的冲击力，于是回到原来的路子。编曲是四声部，以东欧式的和声为底，掺进雅乐、近代古典和爵士；体育场混响大，和声叠多了会浑，他就留出让声音不相撞的空隙。仪式那天他在巴黎看直播，当地是清晨，第一反应是“哇，真的放出来了”。他还为这段仪式写了收尾的〈ANTHEM OUTRO〉。",
+     "year": 2016,
+     "source": "ARBAN",
+     "person": "",
+     "release": "",
+     "url": "https://www.arban-mag.com/article/3840"
+    },
+    {
+     "title": "从剧场走到庭园",
+     "text": "《Lost Memory Theatre》三部曲的设定是待在剧场里，这一张他想走到外面去，也不再刻意背对直截了当的爵士。疫情让手上的电影和电视剧停了下来，他趁这段时间把专辑做完，能远程录音的乐手也多了。〈1979〉是他 1979 年前后写的曲子，一直在等合适的机会，这次请到了 Dave Liebman：学生时代他和宮本大路常学着 Liebman 和 Steve Grossman 的演奏哼唱，宮本几年前去世，他觉得与其找这一路的新人，不如直接请本人。〈Le Rêve de L'eau〉原本是写给 David Sylvian 的，没能录成，转给 Arthur H 之后很快收到回信：“这是我的歌。”〈Parece Até Carnaval〉原定由 Bruno Capinan 演唱，Capinan 中途感染新冠，原本只弹吉他的 Vinicius Cantuária 说“那我来唱”，第二天就把录好的人声发了过来；后来专辑正篇用 Cantuária 的版本，结尾放 Capinan 的版本。他说这座庭园每去一次，时间的顺序都会变。",
+     "year": 2021,
+     "source": "ARBAN",
+     "person": "Vinicius Cantuária",
+     "release": "Whispered Garden",
+     "url": "https://www.arban-mag.com/article/73688"
+    },
+    {
+     "title": "离开巴黎，去纽约",
+     "text": "2020 年 2 月他因为舞台的工作回日本，疫情加剧，就这样留了三年，期间法国签证过期。2022 年底他撤掉了巴黎的住处，前后在那里待了十七年，觉得在欧洲该做到的已经做到一些，不想就此安住。2024 年 5 月他去了纽约，东京也保留着。他说自己从小就是归不进任何地方的异类，想待在周围全是异类、各路创作者较着劲的地方；这大概是趁身体还动得了的最后一次冒险，没有人请他去，也没有任何着落。纽约是他十八岁时第一个去的外国城市。",
+     "year": 2024,
+     "source": "ARBAN",
+     "person": "",
+     "release": "",
+     "url": "https://www.arban-mag.com/article/79428"
+    },
+    {
+     "title": "《Oxygen Station》的原声终于发行",
+     "text": "《Oxygen Station》是乌克兰导演 Ivan Tymchenko 2023 年的传记片，由乌克兰、捷克、斯洛伐克和瑞典合拍，讲克里米亚鞑靼人领袖 Mustafa Dzhemilev 的一生，拿过乌克兰的国家电影奖。影片在日本没有上映，三宅写的原声在 2026 年 10 月 9 日数字发行。按预告，四天后的 10 月 13 日在东京代官山的“晴れたら空に豆まいて”有一场谈他广告音乐的试听对谈会，后半场试听这张原声。2024 年的采访里他讲过经过：制片人看了《Pina》之后在 2020 年初找来，他真正下决心接，是俄罗斯开始入侵的时候，因为电影里暗示的事成了现实；制作先后被疫情和战争打断，他在日本远程参加录音和混音。",
+     "year": 2026,
+     "source": "ARBAN",
+     "person": "",
+     "release": "Oxygen Station: Original Soundtrack",
+     "url": "https://www.arban-mag.com/article/113931"
+    }
+   ],
+   "shows": [],
+   "shows_checked": "2026-11-25",
+   "shows_source": "三宅純官网 News、ARBAN、P-VINE；没有查到已公布的音乐会，2026 年只有 10 月 13 日东京的一场试听对谈会（不是演奏会）。Songkick 和 Bandsintown 没能核对",
+   "links": [
+    {
+     "id": "cornelius",
+     "name": "Cornelius",
+     "score": 6.0,
+     "reasons": [
+      "同样来自日本",
+      "都是 实验流行",
+      "声音上都有 采样拼贴",
+      "气质都偏 精密",
+      "都用英语、日语演唱"
+     ]
+    },
+    {
+     "id": "air",
+     "name": "Air",
+     "score": 4.0,
+     "reasons": [
+      "声音上都有 弦乐编曲",
+      "气质都偏 怀旧、梦幻",
+      "都用英语、法语演唱"
+     ]
+    },
+    {
+     "id": "ogre-you-asshole",
+     "name": "Ogre You Asshole",
+     "score": 3.5,
+     "reasons": [
+      "同样来自日本",
+      "同在厂牌 P-VINE",
+      "都用日语演唱"
+     ]
+    },
+    {
+     "id": "television",
+     "name": "Television",
+     "score": 3.0,
+     "reasons": [
+      "都受 John Coltrane 影响",
+      "都用英语演唱",
+      "翻唱过相同：The Rolling Stones"
+     ]
+    },
+    {
+     "id": "maya-ongaku",
+     "name": "maya ongaku",
+     "score": 2.5,
+     "reasons": [
+      "同样来自日本",
+      "气质都偏 梦幻",
+      "都用日语演唱"
+     ]
+    }
+   ],
+   "leads": [
+    {
+     "name": "日野皓正",
+     "why": "高中时教他小号、把他推荐去伯克利的小号手"
+    },
+    {
+     "name": "Ambitious Lovers",
+     "why": "Arto Lindsay 和 Peter Scherer 的组合，两人从《星ノ玉ノ緒》起参加三宅的录音"
+    },
+    {
+     "name": "Arthur H",
+     "why": "歌手，在《Stolen from strangers》和《Whispered Garden》里演唱"
+    },
+    {
+     "name": "椎名林檎",
+     "why": "请他为里约奥运会闭幕式编〈君が代〉；官网说 2026 年的专辑《Kinjite》里有两首合作曲"
+    },
+    {
+     "name": "青葉市子",
+     "why": "2017 年和三宅純、渡辺等、山本達久一起做了《Pneuma》"
+    },
+    {
+     "name": "清水靖晃",
+     "why": "高中时一起演奏过；マライア 一脉的乐手后来成了三宅的班底"
+    },
+    {
+     "name": "Cosmic Voices from Bulgaria",
+     "why": "保加利亚的合唱团，唱了《Lost Memory Theatre act-1》的〈White Rose〉"
+    },
+    {
+     "name": "Dhafer Youssef",
+     "why": "弹乌德琴也演唱，《Stolen from strangers》起多次参加"
+    },
+    {
+     "name": "Miles Davis",
+     "why": "受其影响"
+    },
+    {
+     "name": "Charlie Parker",
+     "why": "受其影响"
+    },
+    {
+     "name": "John Coltrane",
+     "why": "受其影响"
+    },
+    {
+     "name": "Kurt Weill",
+     "why": "受其影响"
+    }
+   ],
+   "timeline": {
+    "left": 42.86,
+    "width": 55.84,
+    "dots": [
+     {
+      "at": 33.77,
+      "year": 1976,
+      "title": "日野皓正在电话里替他做了决定"
+     },
+     {
+      "at": 42.86,
+      "year": 1983,
+      "title": "Warhol 的广告和“爵士结束了”"
+     },
+     {
+      "at": 44.16,
+      "year": 1984,
+      "title": "TDK 的两张是“一次危机”"
+     },
+     {
+      "at": 48.05,
+      "year": 1987,
+      "title": "西麻布的 BOHEMIA 和“三宅组”"
+     },
+     {
+      "at": 49.35,
+      "year": 1988,
+      "title": "《永遠乃掌》：一张八十年代东京的多国籍唱片"
+     },
+     {
+      "at": 55.84,
+      "year": 1993,
+      "title": "Hal Willner：“当场被击倒”"
+     },
+     {
+      "at": 63.64,
+      "year": 1999,
+      "title": "BEAMS RECORDS 的第一张唱片"
+     },
+     {
+      "at": 68.83,
+      "year": 2003,
+      "title": "从 Wuppertal 打来的电话"
+     },
+     {
+      "at": 71.43,
+      "year": 2005,
+      "title": "“那就巴黎吧”"
+     },
+     {
+      "at": 74.03,
+      "year": 2007,
+      "title": "《Stolen from strangers》：还不敢叫它“记忆剧场”"
+     },
+     {
+      "at": 79.22,
+      "year": 2011,
+      "title": "走得最远的一份小样"
+     },
+     {
+      "at": 83.12,
+      "year": 2014,
+      "title": "不是消失，是压倒性地不在场"
+     },
+     {
+      "at": 85.71,
+      "year": 2016,
+      "title": "里约闭幕式上的〈君が代〉"
+     },
+     {
+      "at": 92.21,
+      "year": 2021,
+      "title": "从剧场走到庭园"
+     },
+     {
+      "at": 96.1,
+      "year": 2024,
+      "title": "离开巴黎，去纽约"
+     },
+     {
+      "at": 98.7,
+      "year": 2026,
+      "title": "《Oxygen Station》的原声终于发行"
      }
     ]
    }
@@ -8644,6 +9919,18 @@
      ]
     },
     {
+     "id": "jun-miyake",
+     "name": "三宅純",
+     "score": 6.0,
+     "reasons": [
+      "同样来自日本",
+      "都是 实验流行",
+      "声音上都有 采样拼贴",
+      "气质都偏 精密",
+      "都用日语、英语演唱"
+     ]
+    },
+    {
      "id": "air",
      "name": "Air",
      "score": 3.5,
@@ -9618,6 +10905,27 @@
       "Beats Per Minute 的乐评说《Nothing Space Music》里有 Air 的影子",
       "声音上都有 模拟合成器",
       "气质都偏 松弛、梦幻"
+     ]
+    },
+    {
+     "id": "beach-house",
+     "name": "Beach House",
+     "score": 5.5,
+     "reasons": [
+      "都是 梦幻流行",
+      "气质都偏 梦幻",
+      "都用英语演唱",
+      "都通向 Michel Legrand"
+     ]
+    },
+    {
+     "id": "jun-miyake",
+     "name": "三宅純",
+     "score": 4.0,
+     "reasons": [
+      "声音上都有 弦乐编曲",
+      "气质都偏 怀旧、梦幻",
+      "都用英语、法语演唱"
      ]
     },
     {
@@ -10700,6 +12008,16 @@
      ]
     },
     {
+     "id": "jun-miyake",
+     "name": "三宅純",
+     "score": 3.5,
+     "reasons": [
+      "同样来自日本",
+      "同在厂牌 P-VINE",
+      "都用日语演唱"
+     ]
+    },
+    {
      "id": "the-electric-prunes",
      "name": "The Electric Prunes",
      "score": 3,
@@ -10873,6 +12191,1153 @@
       "at": 97.4,
       "year": 2025,
       "title": "在原村和 Cornelius 同台"
+     }
+    ]
+   }
+  },
+  {
+   "id": "beach-house",
+   "name": "Beach House",
+   "aliases": [],
+   "country": "美国",
+   "city": "巴尔的摩",
+   "where": "巴尔的摩，美国",
+   "formed": 2004,
+   "ended": null,
+   "years": "2004 至今",
+   "status": "like",
+   "status_label": "喜欢",
+   "note": "听过《Bloom》和《Depression Cherry》。\n2004 年在巴尔的摩成立，核心是主唱兼键盘手 Victoria Legrand 和吉他手 Alex Scally 两个人，巡演鼓手 James Barone 在 2022 年正式入队。声音以风琴、合成器、滑棒吉他和鼓机为骨架，Legrand 低沉的女低音浮在混响之上。乐评常说他们让梦幻流行在新一代听众里重新流行起来，他们自己却不太喜欢这个标签。\n前两张专辑在 Carpark 发行，2010 年转投 Sub Pop 后的《Teen Dream》是突破之作。《Bloom》是他们在美国排名最高的专辑；《Depression Cherry》减少了现场鼓，回到更简单的编排，其中的〈Space Song〉多年后在 TikTok 上走红。最近一张录音室专辑是 2022 年的《Once Twice Melody》。",
+   "added": "2026-11-25",
+   "genres": [
+    "梦幻流行",
+    "独立流行",
+    "自赏"
+   ],
+   "dims": [
+    {
+     "key": "genres",
+     "label": "类型",
+     "values": [
+      "梦幻流行",
+      "独立流行",
+      "自赏"
+     ]
+    },
+    {
+     "key": "scenes",
+     "label": "场景与运动",
+     "values": [
+      "巴尔的摩独立场景"
+     ]
+    },
+    {
+     "key": "labels",
+     "label": "厂牌",
+     "values": [
+      "Carpark",
+      "Sub Pop",
+      "Bella Union",
+      "Mistletone"
+     ]
+    },
+    {
+     "key": "members",
+     "label": "成员",
+     "values": [
+      "Victoria Legrand",
+      "Alex Scally",
+      "James Barone"
+     ]
+    },
+    {
+     "key": "producers",
+     "label": "制作人",
+     "values": [
+      "Chris Coady",
+      "Peter Kember"
+     ]
+    },
+    {
+     "key": "influences",
+     "label": "受谁影响",
+     "values": [
+      "The Zombies",
+      "Brian Wilson",
+      "Neil Young",
+      "Big Star",
+      "Chris Bell",
+      "The Cure",
+      "Cocteau Twins",
+      "Gene Clark"
+     ]
+    },
+    {
+     "key": "sound",
+     "label": "声音",
+     "values": [
+      "合成器",
+      "鼓机",
+      "风琴",
+      "滑棒吉他",
+      "混响"
+     ]
+    },
+    {
+     "key": "moods",
+     "label": "气质",
+     "values": [
+      "梦幻",
+      "忧郁",
+      "深情"
+     ]
+    },
+    {
+     "key": "themes",
+     "label": "主题与文化关联",
+     "values": [
+      "爱情",
+      "心碎",
+      "渴望",
+      "女性处境"
+     ]
+    },
+    {
+     "key": "languages",
+     "label": "语言",
+     "values": [
+      "英语"
+     ]
+    },
+    {
+     "key": "x:翻唱过",
+     "label": "翻唱过",
+     "values": [
+      "Daniel Johnston",
+      "Queen",
+      "Gene Clark",
+      "Robert Lester Folsom"
+     ]
+    },
+    {
+     "key": "x:被采样",
+     "label": "被采样",
+     "values": [
+      "The Weeknd",
+      "Kendrick Lamar",
+      "G-Side"
+     ]
+    },
+    {
+     "key": "x:配乐",
+     "label": "配乐",
+     "values": [
+      "This Must Be the Only Fantasy",
+      "Omega Mart",
+      "Along for the Ride"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "/images/music/17929e5859d16df404ab06d08a0dd282.webp",
+    "width": 1200,
+    "height": 597
+   },
+   "photo_credit": "John Begalke 摄，2015 年 9 月 21 日密尔沃基 Pabst Theatre 现场，四位乐手在蓝绿色布景前，裁掉了上下的暗部；CC BY 2.0，Wikimedia Commons：File:Beach House Pabst Theatre Milwaukee, WI (21441826968).jpg",
+   "heard": 2,
+   "strip": {
+    "first": 2004,
+    "last": 2026,
+    "width": 640,
+    "pad": 14,
+    "dots": [
+     {
+      "x": 69.6,
+      "y": 37,
+      "year": 2006,
+      "title": "Beach House",
+      "heard": false
+     },
+     {
+      "x": 125.3,
+      "y": 37,
+      "year": 2008,
+      "title": "Devotion",
+      "heard": false
+     },
+     {
+      "x": 125.3,
+      "y": 27,
+      "year": 2008,
+      "title": "Used to Be",
+      "heard": false
+     },
+     {
+      "x": 180.9,
+      "y": 37,
+      "year": 2010,
+      "title": "Teen Dream",
+      "heard": false
+     },
+     {
+      "x": 180.9,
+      "y": 27,
+      "year": 2010,
+      "title": "Daytrotter Session",
+      "heard": false
+     },
+     {
+      "x": 180.9,
+      "y": 17,
+      "year": 2010,
+      "title": "iTunes Session EP",
+      "heard": false
+     },
+     {
+      "x": 236.5,
+      "y": 37,
+      "year": 2012,
+      "title": "Bloom",
+      "heard": true
+     },
+     {
+      "x": 320.0,
+      "y": 37,
+      "year": 2015,
+      "title": "Depression Cherry",
+      "heard": true
+     },
+     {
+      "x": 320.0,
+      "y": 27,
+      "year": 2015,
+      "title": "Thank Your Lucky Stars",
+      "heard": false
+     },
+     {
+      "x": 375.6,
+      "y": 37,
+      "year": 2017,
+      "title": "B-Sides and Rarities",
+      "heard": false
+     },
+     {
+      "x": 403.5,
+      "y": 37,
+      "year": 2018,
+      "title": "7",
+      "heard": false
+     },
+     {
+      "x": 514.7,
+      "y": 37,
+      "year": 2022,
+      "title": "Once Twice Melody",
+      "heard": false
+     },
+     {
+      "x": 542.5,
+      "y": 37,
+      "year": 2023,
+      "title": "Become",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 37,
+      "year": 2026,
+      "title": "April Suzanne",
+      "heard": false
+     }
+    ]
+   },
+   "releases": [
+    {
+     "title": "Beach House",
+     "year": 2006,
+     "kind": "专辑",
+     "note": "首张专辑。2005 年在 Scally 家的地下室用四轨录音机两天录完，预算约 1000 美元，由 Carpark 发行。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/1b6b44bb63c38ea334b43b4da8c75c3c.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Saltwater",
+      "Tokyo Witch",
+      "Apple Orchard",
+      "Master of None",
+      "Auburn and Ivory",
+      "Childhood",
+      "Lovelier Girl",
+      "House on the Hill",
+      "Heart and Lungs"
+     ],
+     "stories": [
+      {
+       "index": 2,
+       "title": "两天、四轨、一千美元"
+      }
+     ]
+    },
+    {
+     "title": "Devotion",
+     "year": 2008,
+     "kind": "专辑",
+     "note": "在巴尔的摩的 Lord Baltimore 录音室录制，一台旧 Yamaha 键盘成了主力乐器，还翻唱了 Daniel Johnston 的歌。第一次进入 Billboard 200。MusicBrainz 上最早的版本标的是 2007 年 12 月。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/30abd6720fa01fa9f7912c727f8d8eef.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Wedding Bell",
+      "You Came to Me",
+      "Gila",
+      "Turtle Island",
+      "Holy Dances",
+      "All the Years",
+      "Heart of Chambers",
+      "Some Things Last a Long Time",
+      "Astronaut",
+      "D.A.R.L.I.N.G.",
+      "Home Again"
+     ],
+     "stories": [
+      {
+       "index": 3,
+       "title": "蜡烛、蛋糕和一台旧 Yamaha"
+      }
+     ]
+    },
+    {
+     "title": "Used to Be",
+     "year": 2008,
+     "kind": "单曲",
+     "note": "第一张单曲，七寸黑胶，B 面是〈Apple Orchard〉的四轨小样。这首歌后来重录，收进了《Teen Dream》。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/6b07d0e2ce2c19fa78ad9cde854d79cb.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Teen Dream",
+     "year": 2010,
+     "kind": "专辑",
+     "note": "转投 Sub Pop 后的第一张，第一次和制作人 Chris Coady 合作，常被看作突破之作，也被收进了《1001 Albums You Must Hear Before You Die》一书。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/8edd91566399221354551cfa7f2e1a8a.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Zebra",
+      "Silver Soul",
+      "Norway",
+      "Walk in the Park",
+      "Used to Be",
+      "Lover of Mine",
+      "Better Times",
+      "10 Mile Stereo",
+      "Real Love",
+      "Take Care"
+     ],
+     "stories": [
+      {
+       "index": 5,
+       "title": "签约 Sub Pop，第一次请制作人"
+      }
+     ]
+    },
+    {
+     "title": "Daytrotter Session",
+     "year": 2010,
+     "kind": "现场",
+     "note": "四首《Teen Dream》歌曲的现场录音。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/4620aa90070326e44d07e289a207216c.webp",
+      "width": 320,
+      "height": 320
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "iTunes Session EP",
+     "year": 2010,
+     "kind": "EP",
+     "note": "六首歌，收了当时还没发表过的〈White Moon〉。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/f5ba3cde2bdfdbbc5df4646f40ec2e27.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": []
+    },
+    {
+     "title": "Bloom",
+     "year": 2012,
+     "kind": "专辑",
+     "note": "在得州 Tornillo 的 Sonic Ranch 用 24 轨模拟磁带录成，Daniel Franz 打现场鼓。首周卖出 4.1 万张，登上 Billboard 200 第 7 位，是他们排名最高的专辑。最后一首〈Irene〉之后隔着一大段静音，藏着一首〈Wherever You Go〉。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/808035e29f8ce5926a1d33ff0e7fe62d.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Myth",
+      "Wild",
+      "Lazuli",
+      "Other People",
+      "The Hours",
+      "Troublemaker",
+      "New Year",
+      "Wishes",
+      "On the Sea",
+      "Irene"
+     ],
+     "stories": [
+      {
+       "index": 7,
+       "title": "在得州边境录《Bloom》"
+      },
+      {
+       "index": 8,
+       "title": "封面是机场天花板上的灯"
+      },
+      {
+       "index": 9,
+       "title": "向《Live at Pompeii》致敬的短片"
+      }
+     ]
+    },
+    {
+     "title": "Depression Cherry",
+     "year": 2015,
+     "kind": "专辑",
+     "note": "大大减少了现场鼓，回到以鼓机和风琴为主的简单编排。〈Space Song〉在 2021 年靠 TikTok 走红，又被用进 Netflix 的《星期三》；专辑在 2026 年 3 月拿到美国白金认证，是他们第一张白金专辑。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/154ec518cf6ab673e42081d6ed7602c9.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Levitation",
+      "Sparks",
+      "Space Song",
+      "Beyond Love",
+      "10:37",
+      "PPP",
+      "Wildflower",
+      "Bluebird",
+      "Days of Candy"
+     ],
+     "stories": [
+      {
+       "index": 10,
+       "title": "以为再也写不出歌之后"
+      }
+     ]
+    },
+    {
+     "title": "Thank Your Lucky Stars",
+     "year": 2015,
+     "kind": "专辑",
+     "note": "《Depression Cherry》发行不到两个月就出了，两张在同一段时间录成，但乐队强调这是一张独立的作品。封面是 Legrand 母亲五十年代末的照片。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/2d749c66755a4010c7eb1c7fa32fe716.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Majorette",
+      "She's So Lovely",
+      "All Your Yeahs",
+      "One Thing",
+      "Common Girl",
+      "The Traveller",
+      "Elegy to the Void",
+      "Rough Song",
+      "Somewhere Tonight"
+     ],
+     "stories": [
+      {
+       "index": 11,
+       "title": "不到两个月后的第二张"
+      }
+     ]
+    },
+    {
+     "title": "B-Sides and Rarities",
+     "year": 2017,
+     "kind": "合集",
+     "note": "2005 到 2015 年间的单曲 B 面、合辑曲和未发表作品，共 14 首，其中〈Chariot〉和〈Baseball Diamond〉是新发表的。乐队说这是把创作的壁橱清理一遍。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/0cf2ad0355fbbfb1acc9286c9872d076.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Chariot",
+      "Baby",
+      "Equal Mind",
+      "Used to Be (2008 single version)",
+      "White Moon (iTunes session remix)",
+      "Baseball Diamond",
+      "Norway (iTunes session remix)",
+      "Play the Game",
+      "The Arrangement",
+      "Saturn Song",
+      "Rain in Numbers",
+      "I Do Not Care for the Winter Sun",
+      "10 Mile Stereo (Cough Syrup remix)",
+      "Wherever You Go"
+     ],
+     "stories": []
+    },
+    {
+     "title": "7",
+     "year": 2018,
+     "kind": "专辑",
+     "note": "不再和 Chris Coady 合作，改请 Sonic Boom 帮忙制作，电子质感更重，也更躁动。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/5bcd62af901e369827fcc165090a34b3.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Dark Spring",
+      "Pay No Mind",
+      "Lemon Glow",
+      "L'Inconnue",
+      "Drunk in LA",
+      "Dive",
+      "Black Car",
+      "Lose Your Smile",
+      "Woo",
+      "Girl of the Year",
+      "Last Ride"
+     ],
+     "stories": [
+      {
+       "index": 12,
+       "title": "换掉制作人，请来 Sonic Boom"
+      }
+     ]
+    },
+    {
+     "title": "Once Twice Melody",
+     "year": 2022,
+     "kind": "专辑",
+     "note": "第一张双专辑，18 首歌分四个章节陆续发布。第一张完全由乐队自己制作的专辑，也第一次用上了真弦乐。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/de477b950964e54a2db4995d79f340ee.webp",
+      "width": 400,
+      "height": 393
+     },
+     "tracks": [
+      "Once Twice Melody",
+      "Superstar",
+      "Pink Funeral",
+      "Through Me",
+      "Runaway",
+      "ESP",
+      "New Romance",
+      "Over and Over",
+      "Sunset",
+      "Only You Know",
+      "Another Go Around",
+      "Masquerade",
+      "Illusion of Forever",
+      "Finale",
+      "The Bells",
+      "Hurts to Love",
+      "Many Nights",
+      "Modern Love Stories"
+     ],
+     "stories": [
+      {
+       "index": 13,
+       "title": "分四章发布的双专辑"
+      }
+     ]
+    },
+    {
+     "title": "Become",
+     "year": 2023,
+     "kind": "EP",
+     "note": "《Once Twice Melody》录音期间留下的五首歌，先在唱片店日限量发行。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/5aeb51a707107f71a1f7387aa2af318e.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "American Daughter",
+      "Devil's Pool",
+      "Holiday House",
+      "Black Magic",
+      "Become"
+     ],
+     "stories": []
+    },
+    {
+     "title": "April Suzanne",
+     "year": 2026,
+     "kind": "单曲",
+     "note": "翻唱民谣歌手 Robert Lester Folsom 1976 年的歌，收进他的专辑《Music and Dreams》的 50 周年再版。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/68c601deb53de84a7426e3db7d1dae2d.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [],
+     "stories": [
+      {
+       "index": 15,
+       "title": "给 The Strokes 当嘉宾，翻唱〈April Suzanne〉"
+      }
+     ]
+    }
+   ],
+   "people": [
+    {
+     "name": "Victoria Legrand",
+     "role": "主唱、键盘",
+     "years": "2004 至今",
+     "note": "1981 年 5 月 28 日生于巴黎，六岁随家人移居美国，先后住过巴尔的摩、马里兰乡下和费城。父亲是画家 Olivier Legrand，叔叔是作曲家 Michel Legrand，姑姑是 Swingle Singers 的 Christiane Legrand。在瓦萨学院读戏剧，毕业后回巴黎读 Lecoq 国际戏剧学校，没读完就回了美国。女低音，乐队的歌词都出自她手。",
+     "projects": [
+      {
+       "name": "Daggerhearts",
+       "id": null
+      }
+     ],
+     "stories": [
+      {
+       "index": 0,
+       "title": "门廊上递过去的一张 CD"
+      },
+      {
+       "index": 4,
+       "title": "和 Grizzly Bear 的交情"
+      },
+      {
+       "index": 10,
+       "title": "以为再也写不出歌之后"
+      }
+     ]
+    },
+    {
+     "name": "Alex Scally",
+     "role": "吉他、键盘、和声、鼓机编程",
+     "years": "2004 至今",
+     "note": "土生土长的巴尔的摩人。在奥柏林学院读地质，还跑大学越野，2004 年毕业后回家跟父亲做木工。弹一把 Fender Stratocaster，配 Boss RV-5 数字混响。做《Once Twice Melody》时自学了录音，Legrand 的人声都是他录的。",
+     "projects": [
+      {
+       "name": "Daggerhearts",
+       "id": null
+      }
+     ],
+     "stories": [
+      {
+       "index": 1,
+       "title": "名字来自〈House on the Hill〉"
+      }
+     ]
+    },
+    {
+     "name": "James Barone",
+     "role": "鼓、打击乐、贝斯",
+     "years": "2016 至今",
+     "note": "2016 年起担任巡演鼓手，《7》里的现场鼓是他打的。2022 年《Once Twice Melody》的内页第一次把他列为正式成员。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 13,
+       "title": "分四章发布的双专辑"
+      }
+     ]
+    },
+    {
+     "name": "Daniel Franz",
+     "role": "巡演鼓手",
+     "years": "2008 起",
+     "note": "2008 年起的巡演鼓手。《Bloom》全部的现场鼓和打击乐由他演奏，编曲也有他的参与，当时一度被传是乐队的第三位成员。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 7,
+       "title": "在得州边境录《Bloom》"
+      }
+     ]
+    },
+    {
+     "name": "Graham Hill",
+     "role": "鼓",
+     "years": "2015",
+     "note": "《Thank Your Lucky Stars》里除第 7、8 首之外的现场鼓和打击乐由他演奏。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 11,
+       "title": "不到两个月后的第二张"
+      }
+     ]
+    },
+    {
+     "name": "Chris Coady",
+     "role": "制作、录音、混音",
+     "years": "2009 到 2015",
+     "note": "巴尔的摩出生的制作人和混音师。2001 年去纽约，在 Stay Gold 录音室和 Dave Sitek 共事，录过 Yeah Yeah Yeahs 和 TV on the Radio，混过 Grizzly Bear 的《Yellow House》。从《Teen Dream》到《Thank Your Lucky Stars》，四张专辑都由他参与制作和混音。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 5,
+       "title": "签约 Sub Pop，第一次请制作人"
+      }
+     ]
+    },
+    {
+     "name": "Peter Kember",
+     "role": "《7》制作",
+     "years": "2017 到 2018",
+     "note": "艺名 Sonic Boom。乐队欣赏他在 Spacemen 3 和 Spectrum 的作品，请他一起做《7》。他在〈Drunk in LA〉里拉了手风琴，也导演了这首歌的录影带。",
+     "projects": [
+      {
+       "name": "Spacemen 3",
+       "id": null
+      },
+      {
+       "name": "Spectrum",
+       "id": null
+      }
+     ],
+     "stories": [
+      {
+       "index": 12,
+       "title": "换掉制作人，请来 Sonic Boom"
+      }
+     ]
+    },
+    {
+     "name": "Alan Moulder",
+     "role": "混音",
+     "years": "2018 到 2021",
+     "note": "《7》的混音师，《Once Twice Melody》的混音也大部分出自他手。",
+     "projects": [],
+     "stories": []
+    }
+   ],
+   "stories": [
+    {
+     "title": "门廊上递过去的一张 CD",
+     "text": "2004 年，Legrand 对巴黎的戏剧学校失去兴趣，搬到了巴尔的摩，因为一个在瓦萨学院一起玩音乐的朋友也住在那里。经这位朋友介绍，她认识了 Scally：第一次见面在 Scally 家的门廊上，她递给他一张自己的 CD；第二次见面，两人就在 Legrand 家的地下室录起了音。那时他们都在一支叫 Daggerhearts 的乐队里，平时 Scally 跟父亲做木工，Legrand 在一家墨西哥餐馆当服务员。",
+     "year": 2004,
+     "source": "Wikipedia",
+     "person": "Victoria Legrand",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Beach_House"
+    },
+    {
+     "title": "名字来自〈House on the Hill〉",
+     "text": "2005 年 Daggerhearts 因为内部不和、方向不明而散伙，两人决定继续一起写歌。Scally 把他录四轨时用过、一直收着的几台风琴搬出来让 Legrand 试，两人在一次闲聊中写出了第一首歌〈Saltwater〉。11 月 13 日他们在巴尔的摩的 Talking Head Club 第一次登台，起先用过 Planetarium 和 Beach House on the Moon 两个名字，后者后来缩短成 Beach House，来自他们当时写的〈House on the Hill〉。他们也想过 Wisteria 这类植物名。至于为什么只有两个人，Legrand 说这是在给自己出题，两个人反而更容易做出新鲜的东西。",
+     "year": 2005,
+     "source": "Wikipedia",
+     "person": "Alex Scally",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Beach_House"
+    },
+    {
+     "title": "两天、四轨、一千美元",
+     "text": "首张专辑是在 Scally 家的地下室用四轨磁带录的，两天录完，据说预算约 1000 美元。2006 年 8 月 22 日，〈Apple Orchard〉被选进 Pitchfork 的 Infinite Mixtape 系列，排第 34 首，乐队由此第一次被更多人听到；10 月 3 日专辑由 Carpark 发行，后来被 Pitchfork 排进当年最佳专辑第 16 位。其中的〈Lovelier Girl〉是英国民谣三人组 Tony, Caro and John 的〈Snowdon Song〉改编重录，唱片上没有署原作者。Tony Dore 起初说既没见到版税，也没得到署名；几个月后他表示双方谈过，再版时会补上署名。",
+     "year": 2006,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "Beach House",
+     "url": "https://en.wikipedia.org/wiki/Beach_House"
+    },
+    {
+     "title": "蜡烛、蛋糕和一台旧 Yamaha",
+     "text": "第二张专辑写于 2007 年上半年，仍然在巴尔的摩的 Lord Baltimore 录音室和 Rob Girardi 合作。一台旧 Yamaha 键盘成了 Legrand 口中的乐队主乐器。〈Heart of Chambers〉写在 83 号州际公路旁的排练室，因为在 Scally 家录音招来了邻居投诉。封面是两人隔着点着蜡烛的桌子对坐，桌上一只白蛋糕，用蓝色糖霜写着专辑名，在 Legrand 的公寓里拍的。专辑 2008 年 2 月 26 日发行，第一次进入 Billboard 200，排第 195 位。细节上说法不一：这个条目一处说 7 月开录，一处说 8、9 月录制；首周销量它写约 3000 张，乐队条目写约 5000 张。这一年他们和 Papercuts 一起巡演，Papercuts 的 Jason Quever 还给他们打现场鼓。",
+     "year": 2008,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "Devotion",
+     "url": "https://en.wikipedia.org/wiki/Devotion_(Beach_House_album)"
+    },
+    {
+     "title": "和 Grizzly Bear 的交情",
+     "text": "2007 年 Beach House 给 Grizzly Bear 的一场演出暖过场。2009 年 Legrand 给 Grizzly Bear 的〈Two Weeks〉唱和声，10 月两支乐队一起上 Conan O'Brien 的《今夜秀》表演了这首歌；她还参与了 Grizzly Bear 为电影《暮光之城：新月》写的〈Slow Life〉。后来 Grizzly Bear 的 Daniel Rossen 加入了 Beach House 召集的 Gene Clark No Other Band。2025 年 10 月，Grizzly Bear 宣布 2019 年以来的第一轮巡演，Legrand 在大部分场次上台和他们一起唱。",
+     "year": 2009,
+     "source": "Wikipedia",
+     "person": "Victoria Legrand",
+     "release": "",
+     "url": "https://en.wikipedia.org/wiki/Victoria_Legrand"
+    },
+    {
+     "title": "签约 Sub Pop，第一次请制作人",
+     "text": "2009 年 9 月他们签约 Sub Pop。有了这份合约，乐队第一次请得起外面的制作人 Chris Coady，还能给每首歌配上影像，出一个 DVD 版本。和《Devotion》在巡演间隙写歌不同，这次巡演一结束就开始写，九个月写完；2009 年 7 月在纽约州 Hurley 的 Dreamland 录音室用三周录完大部分。Scally 说录音贵得离谱，拿到的每一分钱都花了进去。11 月先放出〈Norway〉，几天后整张专辑就在网上泄露，2010 年 1 月 26 日正式发行，Billboard 200 首周第 43 位。同一年 Katy Perry 出了《Teenage Dream》，Legrand 在推特上对名字撞车表示不满。",
+     "year": 2010,
+     "source": "Wikipedia",
+     "person": "Chris Coady",
+     "release": "Teen Dream",
+     "url": "https://en.wikipedia.org/wiki/Teen_Dream"
+    },
+    {
+     "title": "说唱歌手爱采样的独立乐队",
+     "text": "2011 年，The Weeknd 在首张混音带《House of Balloons》里两次采样了他们：〈The Party & the After Party〉以〈Master of None〉为底，〈Loft Music〉用的是《Devotion》里的〈Gila〉。第二年，制作人 DJ Dahi 把《Teen Dream》里〈Silver Soul〉的一段做成循环，成了 Kendrick Lamar〈Money Trees〉的伴奏；阿拉巴马的说唱组合 G-Side 也采样过〈10 Mile Stereo〉。文章也提到乐队一向抗拒商业化：2012 年他们拒绝了大众汽车的授权，对方的广告却用了一段很像〈Take Care〉的音乐。Scally 对 Pitchfork 说，他厌倦了“没有哪种艺术能躲开商业”这种想法。",
+     "year": 2011,
+     "source": "Phoenix New Times",
+     "person": "",
+     "release": "",
+     "url": "https://www.phoenixnewtimes.com/music/beach-house-hip-hop-kendrick-lamar-the-weeknd-9701752"
+    },
+    {
+     "title": "在得州边境录《Bloom》",
+     "text": "2011 年 3 月，他们回到巴尔的摩正式写第四张专辑。Legrand 说前后有至少 30 个点子，只有 10 个进了专辑；最早的〈Wild〉在《Teen Dream》混音时就写好了。先在排练室录小样，然后去得州 Tornillo 的 Sonic Ranch 正式录音。选那里，是因为有一次巡演住在埃尔帕索的汽车旅馆，喜欢上了那一带；到了才发现，录音室的尺寸和录《Teen Dream》的 Dreamland 几乎一模一样。整张专辑用 24 轨模拟磁带录，只用自己带去的乐器，现场鼓由 2008 年起的巡演鼓手 Daniel Franz 演奏，他一度被传是第三位成员。录了多久说法不一：有说九周，是《Teen Dream》的三倍，也有说七周或两个月。",
+     "year": 2011,
+     "source": "Wikipedia",
+     "person": "Daniel Franz",
+     "release": "Bloom",
+     "url": "https://en.wikipedia.org/wiki/Bloom_(Beach_House_album)"
+    },
+    {
+     "title": "封面是机场天花板上的灯",
+     "text": "发行前几个月，星巴克提出在门店里卖这张专辑，他们考虑之后拒绝了。2012 年 1 月，纽约的 Electric Lady 录音室在脸书上贴出乐队照片，说刚在 A 棚做完他们的新唱片，帖子很快删掉，Sub Pop 说是录音室抢先说漏了嘴。封面上的圆点，其实是 Legrand 巡演途中用手机拍的墨西哥城机场天花板灯，由 Brian Roettinger 设计，白色部分印了六层夜光油墨。说到专辑名，Scally 说他们由 bloom 想到 doom：开花，花谢，第二年再开。5 月 15 日发行，首周卖出 4.1 万张，登上 Billboard 200 第 7 位，是他们排名最高的一张。",
+     "year": 2012,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "Bloom",
+     "url": "https://en.wikipedia.org/wiki/Bloom_(Beach_House_album)"
+    },
+    {
+     "title": "向《Live at Pompeii》致敬的短片",
+     "text": "2013 年 2 月 4 日，他们放出短片《Forever Still》，由乐队和 Max Goldman 一起导演，灵感来自 Pink Floyd 的《Live at Pompeii》：两人在录《Bloom》的得州 Tornillo 周边几处地方演奏专辑里的歌。他们说，以前参加过太多现场录音、电台录制和拍照，成品远低于自己的标准，也想和网上那种重数量轻质量、重刺激轻细节的“内容”文化拉开距离，所以想做一件完全由自己掌控的东西。",
+     "year": 2013,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "Bloom",
+     "url": "https://en.wikipedia.org/wiki/Beach_House"
+    },
+    {
+     "title": "以为再也写不出歌之后",
+     "text": "《Bloom》的巡演结束后，两人休息了半年。Legrand 说那段时间一点创作的感觉都没有，甚至以为自己再也不会有新的音乐点子。巡演中的现场鼓也让他们厌倦：声音太满，把空间都填掉了。新歌在 2012 到 2014 年间于巴尔的摩写成，他们先把手机录的半成品发给 Chris Coady，2014 年 11 月到 2015 年 1 月在路易斯安那州 Bogalusa 的 Studio in the Country 录完。〈Sparks〉用的键盘是录《Bloom》时在得州买的，开头那段人声循环是在英国布里斯托试音时无意中录下的；〈Days of Candy〉请了 Pearl River 社区学院的八位歌手，叠成 24 个声部的合唱。实体版封面衬着红色天鹅绒。7 月专辑因为 Spin 网站的数据泄露提前流出，8 月 28 日正式发行，Billboard 200 第 8 位。",
+     "year": 2015,
+     "source": "Wikipedia",
+     "person": "Victoria Legrand",
+     "release": "Depression Cherry",
+     "url": "https://en.wikipedia.org/wiki/Depression_Cherry"
+    },
+    {
+     "title": "不到两个月后的第二张",
+     "text": "10 月 7 日，乐队在推特上突然宣布第六张专辑《Thank Your Lucky Stars》，10 月 16 日就发行了，离《Depression Cherry》不到两个月。两张专辑同一段时间在同一间录音室录成，但这批歌都写在《Depression Cherry》之后。乐队说它不是《Depression Cherry》的姊妹篇，不是惊喜，也不是 B 面合集，不过《Depression Cherry》的黑胶内圈刻着“Thank Your Lucky Stars”几个字。封面是 Legrand 母亲五十年代末的一张照片，现场鼓由 Graham Hill 演奏。专辑首周卖出一万张，Billboard 200 第 39 位。",
+     "year": 2015,
+     "source": "Wikipedia",
+     "person": "Graham Hill",
+     "release": "Thank Your Lucky Stars",
+     "url": "https://en.wikipedia.org/wiki/Thank_Your_Lucky_Stars_(Beach_House_album)"
+    },
+    {
+     "title": "换掉制作人，请来 Sonic Boom",
+     "text": "2017 年的合集《B-Sides and Rarities》在他们看来是一次清仓。做《7》时，他们不再只写现场能还原的编排，也不再和合作了四张专辑的 Chris Coady 一起做。先在巴尔的摩自家的 Apple Orchard 录音室断断续续地录，结果只完成了五首；为了加快进度，请来了 Sonic Boom，也就是 Peter Kember。前后十一个月，又去了康涅狄格州的 Carriage House 和洛杉矶的 Palmetto，巡演鼓手 James Barone 打现场鼓，Alan Moulder 混音。乐队说 2016、2017 年社会上的疯狂深深影响了这张专辑，很多歌词来自对社会加在女性身上的角色和压力的思考，以及光鲜背后的两面性。Kember 的角色说法略有不同：乐队条目称他为联合制作人，这个专辑条目则说这张专辑没有传统意义上的制作人。",
+     "year": 2018,
+     "source": "Wikipedia",
+     "person": "Peter Kember",
+     "release": "7",
+     "url": "https://en.wikipedia.org/wiki/7_(Beach_House_album)"
+    },
+    {
+     "title": "分四章发布的双专辑",
+     "text": "第八张专辑从 2018 年 5 月一直录到 2021 年 7 月，大部分在 Apple Orchard 录音室完成，其中一段赶上了新冠疫情。Scally 为此自学录音，Legrand 的人声都是他录的，前后花了五个月。David Campbell 写了弦乐编曲，这是他们第一次用真弦乐团，也是第一张完全由乐队自己制作的专辑。18 首歌、八十多分钟，分四个章节从 2021 年 11 月 10 日到 2022 年 2 月 18 日陆续发布。内页第一次把鼓手 James Barone 列为正式成员。专辑首周登上 Billboard 200 第 12 位。",
+     "year": 2022,
+     "source": "Wikipedia",
+     "person": "James Barone",
+     "release": "Once Twice Melody",
+     "url": "https://en.wikipedia.org/wiki/Once_Twice_Melody"
+    },
+    {
+     "title": "“这轮巡演是一次试验”",
+     "text": "2025 年春天，他们在 Kilby Block Party 等地演了一小轮，以 6 月的 Primavera Sound 收尾。5 月，乐队在乐迷的 Reddit 版块留言：这轮巡演算是一次试验，在长时间休息之后重新找找上路的感觉，也想清楚以后该怎么巡演；今年不会再加演出，也不会有新专辑，希望明年两样都有，但一切看时机。他们还说想做一套更小、更方便坐飞机带着走的现场布景，好去那些还从没去过的地方。",
+     "year": 2025,
+     "source": "Stereogum",
+     "person": "",
+     "release": "",
+     "url": "https://stereogum.com/2308905/beach-house-share-album-and-tour-update-via-subreddit/news"
+    },
+    {
+     "title": "给 The Strokes 当嘉宾，翻唱〈April Suzanne〉",
+     "text": "2026 年 6 月，The Strokes 宣布 10 月 2 日在纽约皇后区的法拉盛草原可乐娜公园办一场家乡演出，Beach House 和 TV on the Radio、Fcukers 一起担任嘉宾，之前他们还在纳什维尔、诺克斯维尔和匹兹堡安排了几场热身。9 月 16 日，他们发表了翻唱的〈April Suzanne〉，原曲是民谣歌手 Robert Lester Folsom 1976 年专辑《Music and Dreams》里的歌，这次和原曲的重新母带版一起，收进了这张专辑的 50 周年再版。",
+     "year": 2026,
+     "source": "Wikipedia",
+     "person": "",
+     "release": "April Suzanne",
+     "url": "https://en.wikipedia.org/wiki/Beach_House"
+    }
+   ],
+   "shows": [
+    {
+     "date": "2026-09-27",
+     "city": "纳什维尔",
+     "venue": "Brooklyn Bowl Nashville",
+     "note": "热身场"
+    },
+    {
+     "date": "2026-09-28",
+     "city": "诺克斯维尔",
+     "venue": "The Mill & Mine",
+     "note": "热身场"
+    },
+    {
+     "date": "2026-09-30",
+     "city": "匹兹堡",
+     "venue": "Stage AE",
+     "note": "热身场"
+    },
+    {
+     "date": "2026-10-02",
+     "city": "纽约（皇后区）",
+     "venue": "Flushing Meadows Corona Park",
+     "note": "The Strokes 的家乡演出，同台还有 TV on the Radio、Fcukers"
+    }
+   ],
+   "shows_checked": "2026-11-25",
+   "shows_source": "官网巡演页和 Live Nation 都显示目前没有新的场次；2026 年的四场来自 setlist.fm，并与维基百科和 FLOOD 的报道对得上。Songkick、JamBase 拒绝了脚本访问，场次可能不完整。",
+   "links": [
+    {
+     "id": "air",
+     "name": "Air",
+     "score": 5.5,
+     "reasons": [
+      "都是 梦幻流行",
+      "气质都偏 梦幻",
+      "都用英语演唱",
+      "都通向 Michel Legrand"
+     ]
+    },
+    {
+     "id": "ros-serey-sothea",
+     "name": "Ros Serey Sothea",
+     "score": 4.0,
+     "reasons": [
+      "气质都偏 忧郁",
+      "都关联到 爱情、心碎"
+     ]
+    },
+    {
+     "id": "sinn-sisamouth",
+     "name": "Sinn Sisamouth",
+     "score": 3.5,
+     "reasons": [
+      "气质都偏 忧郁、深情",
+      "都关联到 爱情"
+     ]
+    },
+    {
+     "id": "boy-harsher",
+     "name": "Boy Harsher",
+     "score": 3.5,
+     "reasons": [
+      "同样来自美国",
+      "声音上都有 合成器、鼓机",
+      "都用英语演唱"
+     ]
+    },
+    {
+     "id": "huoy-meas",
+     "name": "Huoy Meas",
+     "score": 2.5,
+     "reasons": [
+      "气质都偏 忧郁",
+      "都关联到 爱情"
+     ]
+    },
+    {
+     "id": "maya-ongaku",
+     "name": "maya ongaku",
+     "score": 2,
+     "reasons": [
+      "声音上都有 鼓机",
+      "气质都偏 梦幻"
+     ]
+    }
+   ],
+   "leads": [
+    {
+     "name": "Michel Legrand",
+     "why": "法国作曲家，Victoria Legrand 的叔叔"
+    },
+    {
+     "name": "Grizzly Bear",
+     "why": "Legrand 在〈Two Weeks〉里唱和声，2025 年又随他们巡演合唱"
+    },
+    {
+     "name": "Spacemen 3",
+     "why": "Peter Kember 的老乐队，Beach House 正是欣赏他在这里的作品才请他做《7》"
+    },
+    {
+     "name": "Gene Clark",
+     "why": "2014 年他们组了一支临时乐队，从头到尾演了他的《No Other》"
+    },
+    {
+     "name": "Daniel Johnston",
+     "why": "《Devotion》翻唱了他的〈Some Things Last a Long Time〉"
+    },
+    {
+     "name": "Tony, Caro and John",
+     "why": "〈Lovelier Girl〉改编自他们的〈Snowdon Song〉"
+    },
+    {
+     "name": "Papercuts",
+     "why": "2008 年一起巡演，Jason Quever 给他们打过现场鼓，后来也参与了《7》的录音"
+    },
+    {
+     "name": "Robert Lester Folsom",
+     "why": "2026 年他们翻唱了他的〈April Suzanne〉"
+    },
+    {
+     "name": "The Zombies",
+     "why": "受其影响"
+    },
+    {
+     "name": "Brian Wilson",
+     "why": "受其影响"
+    },
+    {
+     "name": "Neil Young",
+     "why": "受其影响"
+    },
+    {
+     "name": "Big Star",
+     "why": "受其影响"
+    },
+    {
+     "name": "Chris Bell",
+     "why": "受其影响"
+    },
+    {
+     "name": "The Cure",
+     "why": "受其影响"
+    },
+    {
+     "name": "Cocteau Twins",
+     "why": "受其影响"
+    }
+   ],
+   "timeline": {
+    "left": 70.13,
+    "width": 28.57,
+    "dots": [
+     {
+      "at": 70.13,
+      "year": 2004,
+      "title": "门廊上递过去的一张 CD"
+     },
+     {
+      "at": 71.43,
+      "year": 2005,
+      "title": "名字来自〈House on the Hill〉"
+     },
+     {
+      "at": 72.73,
+      "year": 2006,
+      "title": "两天、四轨、一千美元"
+     },
+     {
+      "at": 75.32,
+      "year": 2008,
+      "title": "蜡烛、蛋糕和一台旧 Yamaha"
+     },
+     {
+      "at": 76.62,
+      "year": 2009,
+      "title": "和 Grizzly Bear 的交情"
+     },
+     {
+      "at": 77.92,
+      "year": 2010,
+      "title": "签约 Sub Pop，第一次请制作人"
+     },
+     {
+      "at": 79.22,
+      "year": 2011,
+      "title": "说唱歌手爱采样的独立乐队"
+     },
+     {
+      "at": 79.22,
+      "year": 2011,
+      "title": "在得州边境录《Bloom》"
+     },
+     {
+      "at": 80.52,
+      "year": 2012,
+      "title": "封面是机场天花板上的灯"
+     },
+     {
+      "at": 81.82,
+      "year": 2013,
+      "title": "向《Live at Pompeii》致敬的短片"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "以为再也写不出歌之后"
+     },
+     {
+      "at": 84.42,
+      "year": 2015,
+      "title": "不到两个月后的第二张"
+     },
+     {
+      "at": 88.31,
+      "year": 2018,
+      "title": "换掉制作人，请来 Sonic Boom"
+     },
+     {
+      "at": 93.51,
+      "year": 2022,
+      "title": "分四章发布的双专辑"
+     },
+     {
+      "at": 97.4,
+      "year": 2025,
+      "title": "“这轮巡演是一次试验”"
+     },
+     {
+      "at": 98.7,
+      "year": 2026,
+      "title": "给 The Strokes 当嘉宾，翻唱〈April Suzanne〉"
      }
     ]
    }
@@ -11611,6 +14076,16 @@
      "reasons": [
       "声音上都有 极简留白、重复律动",
       "都通向 Suicide"
+     ]
+    },
+    {
+     "id": "beach-house",
+     "name": "Beach House",
+     "score": 3.5,
+     "reasons": [
+      "同样来自美国",
+      "声音上都有 合成器、鼓机",
+      "都用英语演唱"
      ]
     },
     {
@@ -12845,6 +15320,16 @@
      ]
     },
     {
+     "id": "jun-miyake",
+     "name": "三宅純",
+     "score": 2.5,
+     "reasons": [
+      "同样来自日本",
+      "气质都偏 梦幻",
+      "都用日语演唱"
+     ]
+    },
+    {
      "id": "sinn-sisamouth",
      "name": "Sinn Sisamouth",
      "score": 2,
@@ -12890,6 +15375,15 @@
      "score": 2,
      "reasons": [
       "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "beach-house",
+     "name": "Beach House",
+     "score": 2,
+     "reasons": [
+      "声音上都有 鼓机",
+      "气质都偏 梦幻"
      ]
     },
     {
@@ -13076,12 +15570,24 @@
     "label": "电影参照"
    },
    {
+    "key": "x:动画",
+    "label": "动画"
+   },
+   {
     "key": "x:电影配乐",
     "label": "电影配乐"
    },
    {
-    "key": "x:动画",
-    "label": "动画"
+    "key": "x:舞台",
+    "label": "舞台"
+   },
+   {
+    "key": "x:被采样",
+    "label": "被采样"
+   },
+   {
+    "key": "x:配乐",
+    "label": "配乐"
    }
   ],
   "bands": [
@@ -13296,6 +15802,14 @@
       "score": 4,
       "reasons": [
        "都是 迷幻摇滚、车库摇滚"
+      ]
+     },
+     {
+      "id": "beach-house",
+      "score": 3.5,
+      "reasons": [
+       "气质都偏 深情、忧郁",
+       "都关联到 爱情"
       ]
      },
      {
@@ -14153,6 +16667,14 @@
       ]
      },
      {
+      "id": "beach-house",
+      "score": 4.0,
+      "reasons": [
+       "气质都偏 忧郁",
+       "都关联到 爱情、心碎"
+      ]
+     },
+     {
       "id": "sun-city-girls",
       "score": 2,
       "reasons": [
@@ -14360,6 +16882,14 @@
        "同属 柬埔寨六七十年代摇滚",
        "都用高棉语演唱",
        "都通向 Sinn Sisamouth"
+      ]
+     },
+     {
+      "id": "beach-house",
+      "score": 2.5,
+      "reasons": [
+       "气质都偏 忧郁",
+       "都关联到 爱情"
       ]
      }
     ]
@@ -14764,6 +17294,15 @@
       ]
      },
      {
+      "id": "jun-miyake",
+      "score": 3.0,
+      "reasons": [
+       "都受 John Coltrane 影响",
+       "都用英语演唱",
+       "翻唱过相同：The Rolling Stones"
+      ]
+     },
+     {
       "id": "boy-harsher",
       "score": 2.5,
       "reasons": [
@@ -14960,6 +17499,226 @@
       "score": 2,
       "reasons": [
        "都是 迷幻摇滚"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "jun-miyake",
+    "name": "三宅純",
+    "where": "京都，日本",
+    "years": "1983 至今",
+    "formed": 1983,
+    "ended": null,
+    "status": "like",
+    "note": "听过《永遠乃掌》和《Glam Exotica!》。\n1958 年生于京都、在镰仓长大的作曲家，吹小号和富鲁格号。高中时去敲日野皓正的门，被推荐去了伯克利；1981 年回东京后一边出自己的唱片，一边写了三千多支广告配乐，把爵士、香颂、巴西音乐、保加利亚合唱这些互不相干的东西配在一起，自己管这叫“异种交配”。\n2005 年秋天搬到巴黎，曲子被 Pina Bausch 的舞团用进舞作，Wim Wenders 的纪录片《Pina》让更多人听到他，之后有《Lost Memory Theatre》三部曲。2024 年起住在纽约。",
+    "values": {
+     "country": [
+      "日本"
+     ],
+     "city": [
+      "京都"
+     ],
+     "genres": [
+      "爵士",
+      "实验流行",
+      "Exotica",
+      "波萨诺瓦",
+      "配乐"
+     ],
+     "scenes": [
+      "东京八十年代"
+     ],
+     "labels": [
+      "TDK Records",
+      "Switch",
+      "Sony",
+      "BEAMS RECORDS",
+      "P-VINE",
+      "enja/yellowbird"
+     ],
+     "members": [
+      "三宅純"
+     ],
+     "producers": [
+      "三宅純",
+      "Hal Willner"
+     ],
+     "influences": [
+      "Miles Davis",
+      "Charlie Parker",
+      "John Coltrane",
+      "日野皓正",
+      "Kurt Weill"
+     ],
+     "sound": [
+      "富鲁格号",
+      "世界音乐采撷",
+      "弦乐编曲",
+      "多语种人声",
+      "保加利亚合唱",
+      "采样拼贴"
+     ],
+     "moods": [
+      "怀旧",
+      "梦幻",
+      "精密"
+     ],
+     "themes": [
+      "失落的记忆",
+      "时间",
+      "异国情调"
+     ],
+     "languages": [
+      "英语",
+      "法语",
+      "葡萄牙语",
+      "日语",
+      "保加利亚语"
+     ],
+     "x:动画": [
+      "MEMORIES",
+      "牙 -KIBA-",
+      "ぜんまいざむらい"
+     ],
+     "x:电影配乐": [
+      "Pina",
+      "Les Traducteurs",
+      "Norman: The Moderate Rise and Tragic Fall of a New York Fixer",
+      "人間失格 太宰治と3人の女たち",
+      "Oxygen Station",
+      "Somebody Comes into the Light"
+     ],
+     "x:翻唱过": [
+      "The Rolling Stones"
+     ],
+     "x:舞台": [
+      "Rough Cut",
+      "Vollmond",
+      "Bamboo Blues",
+      "Sweet Mambo",
+      "The White Town",
+      "No.9－不滅の旋律－",
+      "シッダールタ"
+     ]
+    },
+    "counts": {
+     "releases": 24,
+     "people": 9,
+     "stories": 16
+    },
+    "stories": [
+     {
+      "year": 1976,
+      "title": "日野皓正在电话里替他做了决定"
+     },
+     {
+      "year": 1983,
+      "title": "Warhol 的广告和“爵士结束了”"
+     },
+     {
+      "year": 1984,
+      "title": "TDK 的两张是“一次危机”"
+     },
+     {
+      "year": 1987,
+      "title": "西麻布的 BOHEMIA 和“三宅组”"
+     },
+     {
+      "year": 1988,
+      "title": "《永遠乃掌》：一张八十年代东京的多国籍唱片"
+     },
+     {
+      "year": 1993,
+      "title": "Hal Willner：“当场被击倒”"
+     },
+     {
+      "year": 1999,
+      "title": "BEAMS RECORDS 的第一张唱片"
+     },
+     {
+      "year": 2003,
+      "title": "从 Wuppertal 打来的电话"
+     },
+     {
+      "year": 2005,
+      "title": "“那就巴黎吧”"
+     },
+     {
+      "year": 2007,
+      "title": "《Stolen from strangers》：还不敢叫它“记忆剧场”"
+     },
+     {
+      "year": 2011,
+      "title": "走得最远的一份小样"
+     },
+     {
+      "year": 2014,
+      "title": "不是消失，是压倒性地不在场"
+     },
+     {
+      "year": 2016,
+      "title": "里约闭幕式上的〈君が代〉"
+     },
+     {
+      "year": 2021,
+      "title": "从剧场走到庭园"
+     },
+     {
+      "year": 2024,
+      "title": "离开巴黎，去纽约"
+     },
+     {
+      "year": 2026,
+      "title": "《Oxygen Station》的原声终于发行"
+     }
+    ],
+    "links": [
+     {
+      "id": "cornelius",
+      "score": 6.0,
+      "reasons": [
+       "同样来自日本",
+       "都是 实验流行",
+       "声音上都有 采样拼贴",
+       "气质都偏 精密",
+       "都用英语、日语演唱"
+      ]
+     },
+     {
+      "id": "air",
+      "score": 4.0,
+      "reasons": [
+       "声音上都有 弦乐编曲",
+       "气质都偏 怀旧、梦幻",
+       "都用英语、法语演唱"
+      ]
+     },
+     {
+      "id": "ogre-you-asshole",
+      "score": 3.5,
+      "reasons": [
+       "同样来自日本",
+       "同在厂牌 P-VINE",
+       "都用日语演唱"
+      ]
+     },
+     {
+      "id": "television",
+      "score": 3.0,
+      "reasons": [
+       "都受 John Coltrane 影响",
+       "都用英语演唱",
+       "翻唱过相同：The Rolling Stones"
+      ]
+     },
+     {
+      "id": "maya-ongaku",
+      "score": 2.5,
+      "reasons": [
+       "同样来自日本",
+       "气质都偏 梦幻",
+       "都用日语演唱"
       ]
      }
     ]
@@ -15293,6 +18052,17 @@
       ]
      },
      {
+      "id": "jun-miyake",
+      "score": 6.0,
+      "reasons": [
+       "同样来自日本",
+       "都是 实验流行",
+       "声音上都有 采样拼贴",
+       "气质都偏 精密",
+       "都用日语、英语演唱"
+      ]
+     },
+     {
       "id": "air",
       "score": 3.5,
       "reasons": [
@@ -15471,6 +18241,25 @@
        "Beats Per Minute 的乐评说《Nothing Space Music》里有 Air 的影子",
        "声音上都有 模拟合成器",
        "气质都偏 松弛、梦幻"
+      ]
+     },
+     {
+      "id": "beach-house",
+      "score": 5.5,
+      "reasons": [
+       "都是 梦幻流行",
+       "气质都偏 梦幻",
+       "都用英语演唱",
+       "都通向 Michel Legrand"
+      ]
+     },
+     {
+      "id": "jun-miyake",
+      "score": 4.0,
+      "reasons": [
+       "声音上都有 弦乐编曲",
+       "气质都偏 怀旧、梦幻",
+       "都用英语、法语演唱"
       ]
      },
      {
@@ -15692,6 +18481,15 @@
       ]
      },
      {
+      "id": "jun-miyake",
+      "score": 3.5,
+      "reasons": [
+       "同样来自日本",
+       "同在厂牌 P-VINE",
+       "都用日语演唱"
+      ]
+     },
+     {
       "id": "the-electric-prunes",
       "score": 3,
       "reasons": [
@@ -15747,6 +18545,218 @@
       "score": 2,
       "reasons": [
        "都是 迷幻摇滚"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "beach-house",
+    "name": "Beach House",
+    "where": "巴尔的摩，美国",
+    "years": "2004 至今",
+    "formed": 2004,
+    "ended": null,
+    "status": "like",
+    "note": "听过《Bloom》和《Depression Cherry》。\n2004 年在巴尔的摩成立，核心是主唱兼键盘手 Victoria Legrand 和吉他手 Alex Scally 两个人，巡演鼓手 James Barone 在 2022 年正式入队。声音以风琴、合成器、滑棒吉他和鼓机为骨架，Legrand 低沉的女低音浮在混响之上。乐评常说他们让梦幻流行在新一代听众里重新流行起来，他们自己却不太喜欢这个标签。\n前两张专辑在 Carpark 发行，2010 年转投 Sub Pop 后的《Teen Dream》是突破之作。《Bloom》是他们在美国排名最高的专辑；《Depression Cherry》减少了现场鼓，回到更简单的编排，其中的〈Space Song〉多年后在 TikTok 上走红。最近一张录音室专辑是 2022 年的《Once Twice Melody》。",
+    "values": {
+     "country": [
+      "美国"
+     ],
+     "city": [
+      "巴尔的摩"
+     ],
+     "genres": [
+      "梦幻流行",
+      "独立流行",
+      "自赏"
+     ],
+     "scenes": [
+      "巴尔的摩独立场景"
+     ],
+     "labels": [
+      "Carpark",
+      "Sub Pop",
+      "Bella Union",
+      "Mistletone"
+     ],
+     "members": [
+      "Victoria Legrand",
+      "Alex Scally",
+      "James Barone"
+     ],
+     "producers": [
+      "Chris Coady",
+      "Peter Kember"
+     ],
+     "influences": [
+      "The Zombies",
+      "Brian Wilson",
+      "Neil Young",
+      "Big Star",
+      "Chris Bell",
+      "The Cure",
+      "Cocteau Twins",
+      "Gene Clark"
+     ],
+     "sound": [
+      "合成器",
+      "鼓机",
+      "风琴",
+      "滑棒吉他",
+      "混响"
+     ],
+     "moods": [
+      "梦幻",
+      "忧郁",
+      "深情"
+     ],
+     "themes": [
+      "爱情",
+      "心碎",
+      "渴望",
+      "女性处境"
+     ],
+     "languages": [
+      "英语"
+     ],
+     "x:翻唱过": [
+      "Daniel Johnston",
+      "Queen",
+      "Gene Clark",
+      "Robert Lester Folsom"
+     ],
+     "x:被采样": [
+      "The Weeknd",
+      "Kendrick Lamar",
+      "G-Side"
+     ],
+     "x:配乐": [
+      "This Must Be the Only Fantasy",
+      "Omega Mart",
+      "Along for the Ride"
+     ]
+    },
+    "counts": {
+     "releases": 14,
+     "people": 8,
+     "stories": 16
+    },
+    "stories": [
+     {
+      "year": 2004,
+      "title": "门廊上递过去的一张 CD"
+     },
+     {
+      "year": 2005,
+      "title": "名字来自〈House on the Hill〉"
+     },
+     {
+      "year": 2006,
+      "title": "两天、四轨、一千美元"
+     },
+     {
+      "year": 2008,
+      "title": "蜡烛、蛋糕和一台旧 Yamaha"
+     },
+     {
+      "year": 2009,
+      "title": "和 Grizzly Bear 的交情"
+     },
+     {
+      "year": 2010,
+      "title": "签约 Sub Pop，第一次请制作人"
+     },
+     {
+      "year": 2011,
+      "title": "说唱歌手爱采样的独立乐队"
+     },
+     {
+      "year": 2011,
+      "title": "在得州边境录《Bloom》"
+     },
+     {
+      "year": 2012,
+      "title": "封面是机场天花板上的灯"
+     },
+     {
+      "year": 2013,
+      "title": "向《Live at Pompeii》致敬的短片"
+     },
+     {
+      "year": 2015,
+      "title": "以为再也写不出歌之后"
+     },
+     {
+      "year": 2015,
+      "title": "不到两个月后的第二张"
+     },
+     {
+      "year": 2018,
+      "title": "换掉制作人，请来 Sonic Boom"
+     },
+     {
+      "year": 2022,
+      "title": "分四章发布的双专辑"
+     },
+     {
+      "year": 2025,
+      "title": "“这轮巡演是一次试验”"
+     },
+     {
+      "year": 2026,
+      "title": "给 The Strokes 当嘉宾，翻唱〈April Suzanne〉"
+     }
+    ],
+    "links": [
+     {
+      "id": "air",
+      "score": 5.5,
+      "reasons": [
+       "都是 梦幻流行",
+       "气质都偏 梦幻",
+       "都用英语演唱",
+       "都通向 Michel Legrand"
+      ]
+     },
+     {
+      "id": "ros-serey-sothea",
+      "score": 4.0,
+      "reasons": [
+       "气质都偏 忧郁",
+       "都关联到 爱情、心碎"
+      ]
+     },
+     {
+      "id": "sinn-sisamouth",
+      "score": 3.5,
+      "reasons": [
+       "气质都偏 忧郁、深情",
+       "都关联到 爱情"
+      ]
+     },
+     {
+      "id": "boy-harsher",
+      "score": 3.5,
+      "reasons": [
+       "同样来自美国",
+       "声音上都有 合成器、鼓机",
+       "都用英语演唱"
+      ]
+     },
+     {
+      "id": "huoy-meas",
+      "score": 2.5,
+      "reasons": [
+       "气质都偏 忧郁",
+       "都关联到 爱情"
+      ]
+     },
+     {
+      "id": "maya-ongaku",
+      "score": 2,
+      "reasons": [
+       "声音上都有 鼓机",
+       "气质都偏 梦幻"
       ]
      }
     ]
@@ -15869,6 +18879,15 @@
       "reasons": [
        "声音上都有 极简留白、重复律动",
        "都通向 Suicide"
+      ]
+     },
+     {
+      "id": "beach-house",
+      "score": 3.5,
+      "reasons": [
+       "同样来自美国",
+       "声音上都有 合成器、鼓机",
+       "都用英语演唱"
       ]
      },
      {
@@ -16169,6 +19188,15 @@
       ]
      },
      {
+      "id": "jun-miyake",
+      "score": 2.5,
+      "reasons": [
+       "同样来自日本",
+       "气质都偏 梦幻",
+       "都用日语演唱"
+      ]
+     },
+     {
       "id": "sinn-sisamouth",
       "score": 2,
       "reasons": [
@@ -16208,6 +19236,14 @@
       "score": 2,
       "reasons": [
        "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "beach-house",
+      "score": 2,
+      "reasons": [
+       "声音上都有 鼓机",
+       "气质都偏 梦幻"
       ]
      },
      {
