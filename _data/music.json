@@ -1,10 +1,10 @@
 {
- "synced": "2026-11-25",
+ "synced": "2026-11-27",
  "stats": {
-  "bands": 18,
-  "liked": 18,
-  "releases": 183,
-  "heard": 39,
+  "bands": 19,
+  "liked": 19,
+  "releases": 195,
+  "heard": 40,
   "countries": [
    "墨西哥",
    "日本",
@@ -13,9 +13,9 @@
    "美国"
   ],
   "newest": {
-   "name": "三宅純",
-   "id": "jun-miyake",
-   "added": "2026-11-25"
+   "name": "Hotel New Tokyo",
+   "id": "hotel-new-tokyo",
+   "added": "2026-11-27"
   }
  },
  "timeline": {
@@ -1424,6 +1424,14 @@
      "score": 2,
      "reasons": [
       "都是 迷幻摇滚"
+     ]
+    },
+    {
+     "id": "hotel-new-tokyo",
+     "name": "Hotel New Tokyo",
+     "score": 2,
+     "reasons": [
+      "都是 放克"
      ]
     },
     {
@@ -7999,6 +8007,17 @@
      ]
     },
     {
+     "id": "hotel-new-tokyo",
+     "name": "Hotel New Tokyo",
+     "score": 6,
+     "reasons": [
+      "同样来自日本",
+      "都是 爵士",
+      "声音上都有 采样拼贴",
+      "气质都偏 怀旧、梦幻"
+     ]
+    },
+    {
      "id": "air",
      "name": "Air",
      "score": 4.0,
@@ -9050,6 +9069,15 @@
      ]
     },
     {
+     "id": "hotel-new-tokyo",
+     "name": "Hotel New Tokyo",
+     "score": 4,
+     "reasons": [
+      "同在东京",
+      "气质都偏 松弛"
+     ]
+    },
+    {
      "id": "boy-harsher",
      "name": "Boy Harsher",
      "score": 4,
@@ -9928,6 +9956,15 @@
       "声音上都有 采样拼贴",
       "气质都偏 精密",
       "都用日语、英语演唱"
+     ]
+    },
+    {
+     "id": "hotel-new-tokyo",
+     "name": "Hotel New Tokyo",
+     "score": 4,
+     "reasons": [
+      "同在东京",
+      "声音上都有 采样拼贴"
      ]
     },
     {
@@ -10905,6 +10942,16 @@
       "Beats Per Minute 的乐评说《Nothing Space Music》里有 Air 的影子",
       "声音上都有 模拟合成器",
       "气质都偏 松弛、梦幻"
+     ]
+    },
+    {
+     "id": "hotel-new-tokyo",
+     "name": "Hotel New Tokyo",
+     "score": 6,
+     "reasons": [
+      "都是 Downtempo",
+      "声音上都有 Rhodes 电钢琴",
+      "气质都偏 松弛、怀旧、梦幻"
      ]
     },
     {
@@ -12027,6 +12074,16 @@
      ]
     },
     {
+     "id": "hotel-new-tokyo",
+     "name": "Hotel New Tokyo",
+     "score": 3,
+     "reasons": [
+      "同样来自日本",
+      "气质都偏 松弛",
+      "成立时间只差 2 年"
+     ]
+    },
+    {
      "id": "camedor",
      "name": "Camedor",
      "score": 3,
@@ -12191,6 +12248,1053 @@
       "at": 97.4,
       "year": 2025,
       "title": "在原村和 Cornelius 同台"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hotel-new-tokyo",
+   "name": "Hotel New Tokyo",
+   "aliases": [
+    "ホテルニュートーキョー",
+    "新东京酒店",
+    "ホテル ニュー トーキョー",
+    "HOTEL NEW TOKYO",
+    "ホテニュー"
+   ],
+   "country": "日本",
+   "city": "东京",
+   "where": "东京，日本",
+   "formed": 2003,
+   "ended": null,
+   "years": "2003 至今",
+   "status": "like",
+   "status_label": "喜欢",
+   "note": "听过《ガウディの憂鬱》。\n2003 年吉他手今谷忠弘一个人起头的项目，后来以乐队编制演出。音乐以器乐为主，钢鼓、Rhodes 电钢琴、萨克斯和小号搭在松弛的律动上，各家介绍都说它横跨爵士、放克、碎拍和摇滚；官网自己的说法是“另类摇滚乐队”，Last.fm 则叫它日本的爵士/器乐项目。\n唱片几乎都由曽我部恵一的 ROSE RECORDS 发行。乐手多是今谷相识十年以上的朋友，包括 toe 的鼓手柏倉隆史、键盘中村圭作和萨克斯後関好宏。OTOTOY 的简介说首张《ガウディの憂鬱》以“忧郁又超现实的世界观”受到注意。\n第三张《yes?》（2013）之后没有再出录音室专辑，但 2018、2023、2024 年都有新单曲，最近一首是 2024 年 7 月的〈ゆかしき世界〉，同月还上了 FUJI ROCK。\n还在演出，但没有查到巡演：官网能查到的最近一场乐队演出是 2025 年 7 月 11 日新宿 Zepp 的 HELLO INDIE 2025，和 Do Make Say Think、LITE 同台。此后官网列的多是今谷忠弘个人的 DJ 或客串（名字后面带着乐队名），最近一次是 2026 年 11 月 5 日 BnA_WALL 的歌单发布派对；截至 2026 年 11 月 27 日，官网没有公布之后的日期。官网列的 X 和 Instagram 都是今谷的个人账号（tadahiroimatani），没有找到 Bandcamp。",
+   "added": "2026-11-27",
+   "genres": [
+    "爵士",
+    "放克",
+    "Downtempo",
+    "器乐"
+   ],
+   "dims": [
+    {
+     "key": "genres",
+     "label": "类型",
+     "values": [
+      "爵士",
+      "放克",
+      "Downtempo",
+      "器乐"
+     ]
+    },
+    {
+     "key": "scenes",
+     "label": "场景与运动",
+     "values": [
+      "东京独立场景"
+     ]
+    },
+    {
+     "key": "labels",
+     "label": "厂牌",
+     "values": [
+      "ROSE RECORDS",
+      "White Noise Records",
+      "Niw! Records"
+     ]
+    },
+    {
+     "key": "members",
+     "label": "成员",
+     "values": [
+      "今谷忠弘",
+      "柏倉隆史",
+      "中村圭作",
+      "後関好宏",
+      "高田陽平",
+      "高橋充",
+      "ハンチョー",
+      "Yo Harding"
+     ]
+    },
+    {
+     "key": "producers",
+     "label": "制作人",
+     "values": [
+      "今谷忠弘"
+     ]
+    },
+    {
+     "key": "influences",
+     "label": "受谁影响",
+     "values": [
+      "Elliott Smith",
+      "James Blake",
+      "Vincent Gallo",
+      "Kip Hanrahan",
+      "Helmet",
+      "Us3"
+     ]
+    },
+    {
+     "key": "sound",
+     "label": "声音",
+     "values": [
+      "钢鼓",
+      "Rhodes 电钢琴",
+      "鼓机",
+      "碎拍",
+      "铜管",
+      "采样拼贴"
+     ]
+    },
+    {
+     "key": "moods",
+     "label": "气质",
+     "values": [
+      "忧郁",
+      "梦幻",
+      "松弛",
+      "怀旧"
+     ]
+    },
+    {
+     "key": "themes",
+     "label": "主题与文化关联",
+     "values": [
+      "东京",
+      "滑板文化",
+      "九十年代另类",
+      "Gus Van Sant"
+     ]
+    },
+    {
+     "key": "x:翻唱过",
+     "label": "翻唱过",
+     "values": [
+      "Elliott Smith"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "/images/music/3208636df95d008e35cd9d6fe559089d.webp",
+    "width": 600,
+    "height": 480
+   },
+   "photo_credit": "Soichiro Fukuda 摄，2010 年 OTOTOY 访谈配图，今谷忠弘坐在窗边抽烟，黑白；非自由授权",
+   "heard": 1,
+   "strip": {
+    "first": 2003,
+    "last": 2024,
+    "width": 640,
+    "pad": 14,
+    "dots": [
+     {
+      "x": 101.4,
+      "y": 37,
+      "year": 2006,
+      "title": "東京ワルツ Remixes",
+      "heard": false
+     },
+     {
+      "x": 101.4,
+      "y": 27,
+      "year": 2006,
+      "title": "ガウディの憂鬱",
+      "heard": true
+     },
+     {
+      "x": 130.6,
+      "y": 37,
+      "year": 2007,
+      "title": "ローラースケート☆ドリーム2 remixes",
+      "heard": false
+     },
+     {
+      "x": 188.9,
+      "y": 37,
+      "year": 2009,
+      "title": "2009 spring / summer",
+      "heard": false
+     },
+     {
+      "x": 218.0,
+      "y": 37,
+      "year": 2010,
+      "title": "トーキョー アブストラクト スケーター ep",
+      "heard": false
+     },
+     {
+      "x": 247.1,
+      "y": 37,
+      "year": 2011,
+      "title": "切り取られた時代のフェイク、その先にあるモノ。",
+      "heard": false
+     },
+     {
+      "x": 305.4,
+      "y": 37,
+      "year": 2013,
+      "title": "yes?",
+      "heard": false
+     },
+     {
+      "x": 305.4,
+      "y": 27,
+      "year": 2013,
+      "title": "Succession",
+      "heard": false
+     },
+     {
+      "x": 451.1,
+      "y": 37,
+      "year": 2018,
+      "title": "Bison EP",
+      "heard": false
+     },
+     {
+      "x": 509.4,
+      "y": 37,
+      "year": 2020,
+      "title": "2006-2018",
+      "heard": false
+     },
+     {
+      "x": 596.9,
+      "y": 37,
+      "year": 2023,
+      "title": "Let me turn you on 2023 (feat. Keishi Tanaka)",
+      "heard": false
+     },
+     {
+      "x": 626.0,
+      "y": 37,
+      "year": 2024,
+      "title": "ゆかしき世界 feat. 山㟢廣和 (toe)",
+      "heard": false
+     }
+    ]
+   },
+   "releases": [
+    {
+     "title": "東京ワルツ Remixes",
+     "year": 2006,
+     "kind": "单曲",
+     "note": "出道作，12 寸黑胶和 CD 单曲，2006 年 5 月由 ROSE RECORDS 发行（iTunes 上标作 EP）。收原版和三个混音：須永辰緒、曽我部恵一（featuring 大黒スケッチ），以及今谷自己的 subway dub mix。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/75457b515c53a614b568b6862bbc4592.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "東京ワルツ（original）",
+      "東京ワルツ（モダン・ジャズ入門 Remix）remixed by 須永辰緒",
+      "東京ワルツ（曽我部恵一 REWORK featuring 大黒スケッチ）",
+      "東京ワルツ（subway dub mix）remixed by tadahiro imatani"
+     ],
+     "stories": [
+      {
+       "index": 2,
+       "title": "在砧公园泼油漆做封套"
+      }
+     ]
+    },
+    {
+     "title": "ガウディの憂鬱",
+     "year": 2006,
+     "kind": "专辑",
+     "note": "首张专辑，2006 年 8 月 4 日 ROSE RECORDS 发行（编号 ROSE-39），CD 附一张 DVD，收〈Table Game〉〈Merry - Go - Around〉〈走れ！メロス〉〈ポルノショウ〉〈江ノ電〉五段影像。曽我部恵一的介绍写的是：浪声、异国的人声嘈杂、一男一女谈论爱情，钢鼓、Fender Rhodes、节奏机和干涩的吉他，小号带回旧时的记忆，是夏天里一场短暂而柔和的约会。第 5 首官网写作 dun du，iTunes 和 Discogs 写作 dun dun。〈ローラースケート☆ドリーム2〉更早收在 ROSE RECORDS 的第一张合辑、圣诞合辑《私たちの音楽 vol.1》里。",
+     "heard": true,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/e504d271d26eac97b83a9b40c214f4b6.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "ガウディの憂鬱",
+      "東京ワルツ",
+      "trip in jazz",
+      "空中庭園",
+      "dun du",
+      "トーキョー・スパイ",
+      "プレイガール",
+      "ローラースケート☆ドリーム2",
+      "pm 7:42"
+     ],
+     "stories": [
+      {
+       "index": 3,
+       "title": "只有一条能用的碎拍"
+      }
+     ]
+    },
+    {
+     "title": "ローラースケート☆ドリーム2 remixes",
+     "year": 2007,
+     "kind": "单曲",
+     "note": "从《ガウディの憂鬱》切出的第二张 12 寸。收原版、和キセル合作的自混音（偏人声浩室）、MANSFIELD 池田正典的混音（带浪声的 Balearic 浩室），B 面另收〈トーキョー・スパイ〉。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/a74171fb5a0a9565635458f59d347f1b.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "ローラースケート☆ドリーム2",
+      "ローラースケート☆ドリーム2（featuring キセル）remixed by TADAHIRO IMATANI",
+      "ローラースケート☆ドリーム2 remixed by MASANORI IKEDA aka MANSFIELD",
+      "トーキョー・スパイ"
+     ],
+     "stories": []
+    },
+    {
+     "title": "2009 spring / summer",
+     "year": 2009,
+     "kind": "专辑",
+     "note": "第二张专辑，2009 年 3 月 5 日。官网说这张以律动为重点；柏倉隆史全程打鼓。今谷说大多只有粗略的小样，先录素材再拼起来，结尾想不好就淡出。OTOTOY 的简介把标题误拼成 spring/suumer。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/4e904cd4f8c63289a910066af3897506.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "if you want it first time",
+      "a man & rooster",
+      "マークジェイコブス",
+      "let me turn you on",
+      "都会の肖像",
+      "young",
+      "ペリアンとグレイ",
+      "モダニズム進化論",
+      "bed in ホノルル",
+      "ガスステーション"
+     ],
+     "stories": [
+      {
+       "index": 4,
+       "title": "这家酒店建在今谷的脑子里"
+      }
+     ]
+    },
+    {
+     "title": "トーキョー アブストラクト スケーター ep",
+     "year": 2010,
+     "kind": "EP",
+     "note": "2010 年 6 月，8 首：新曲、上一张的两首自混音、现场录音、Elliott Smith〈The White Lady Loves You More〉的翻奏，最后一首是〈ガウディの憂鬱〉的现场剪辑版。今谷说这是第一次听他们最容易入门的一张。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/03824f2af5bd6f2bb966acc017074d96.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "トーキョー アブストラクト スケーター #1",
+      "The white lady loves you more",
+      "A man & rooster 90's",
+      "フォーエバー・ヤング",
+      "Dawn",
+      "Let me turn you on (electric city ver.)",
+      "トーキョー アブストラクト スケーター #2",
+      "ガウディの憂鬱 -live edit-"
+     ],
+     "stories": [
+      {
+       "index": 5,
+       "title": "井上雄彦、滑板和 Paranoid Park"
+      }
+     ]
+    },
+    {
+     "title": "切り取られた時代のフェイク、その先にあるモノ。",
+     "year": 2011,
+     "kind": "单曲",
+     "note": "由 EP 里的〈Dawn〉改写而成，2011 年在 OTOTOY 免费发布，后来收进《Bison EP》。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/e5825b3f4f7913b58e246da98471f41c.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "切り取られた時代のフェイク、その先にあるモノ。"
+     ],
+     "stories": [
+      {
+       "index": 6,
+       "title": "从〈Dawn〉改出来的免费单曲"
+      }
+     ]
+    },
+    {
+     "title": "yes?",
+     "year": 2013,
+     "kind": "专辑",
+     "note": "第三张专辑，2013 年 6 月 19 日，距上一张四年。柏倉隆史、中村圭作、後関好宏等人参加。今谷说这是他一个人起头十年后，终于成了理想中的乐队。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/f2daf9fc8930e90fceacc261c20428bb.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "カルトヒーロー",
+      "Good design makes me happy",
+      "Succession",
+      "フレミングの家",
+      "3+1",
+      "都市とモード",
+      "Weekender",
+      "マッドサイエンティスト",
+      "Ebony and Ivory",
+      "Bison"
+     ],
+     "stories": [
+      {
+       "index": 7,
+       "title": "“冒险、美丽、刺激而叛逆”"
+      },
+      {
+       "index": 8,
+       "title": "凌晨一点的 PYRAMID GARDEN"
+      }
+     ]
+    },
+    {
+     "title": "Succession",
+     "year": 2013,
+     "kind": "单曲",
+     "note": "《yes?》发行前先限期数字发行（iTunes 记 2013 年 5 月 22 日），10 月 4 日出 7 寸（JSROSE-001）。Yo Harding 演唱，官网形容是甜而柔的迪斯科；B 面是 YASU-PACINO 的混音。MV 里有演员バーンズ勇気。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/3a7d95265f372eb7b127538fed163586.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Succession (ORIGINAL)",
+      "Succession (YASU-PACINO REMIX)"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Bison EP",
+     "year": 2018,
+     "kind": "EP",
+     "note": "2018 年 7 月限期免费数字发行，配合 FUJI ROCK '18。Achico 演唱的新版〈Bison〉、重做的〈Succession〉，加上 2011 年那首免费单曲。封面是涂鸦作者 MAW 画的。",
+     "heard": false,
+     "fav": false,
+     "cover": null,
+     "tracks": [
+      "Bison feat. Achico",
+      "Succession (Re:work)",
+      "切り取られた時代のフェイク、その先にあるモノ。"
+     ],
+     "stories": [
+      {
+       "index": 9,
+       "title": "FUJI ROCK '18 和限期免费的《Bison EP》"
+      }
+     ]
+    },
+    {
+     "title": "2006-2018",
+     "year": 2020,
+     "kind": "精选",
+     "note": "第一张精选，2020 年 2 月数字发行，从三张专辑和两张 EP 里选了 13 首。2021 年香港的 White Noise Records 出了双 12 寸黑胶（WN1028），据 Discogs 限量 300 张。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/7d67491ae1783d75ecbfb3bf873d8645.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "トーキョー アブストラクト スケーター #2",
+      "Let me turn you on",
+      "Succession",
+      "Dawn",
+      "3+1",
+      "マークジェイコブス",
+      "カルトヒーロー",
+      "if you want it first time",
+      "The white lady loves you more",
+      "Ebony and Ivory",
+      "ローラースケート☆ドリーム2",
+      "Bison feat.Achico",
+      "ガウディの憂鬱 -live edit-"
+     ],
+     "stories": []
+    },
+    {
+     "title": "Let me turn you on 2023 (feat. Keishi Tanaka)",
+     "year": 2023,
+     "kind": "单曲",
+     "note": "2023 年 9 月 27 日数字发行，重录 2009 年的〈let me turn you on〉，由 Keishi Tanaka 演唱。OTOTSU 写发行方是 Niw! Records，iTunes 上的版权行写 diskunion。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/7187e41fcdfb3126f9bd5fd23c0267c0.webp",
+      "width": 400,
+      "height": 400
+     },
+     "tracks": [
+      "Let me turn you on 2023 (feat. Keishi Tanaka)"
+     ],
+     "stories": [
+      {
+       "index": 10,
+       "title": "和 Keishi Tanaka 重录〈Let me turn you on〉"
+      }
+     ]
+    },
+    {
+     "title": "ゆかしき世界 feat. 山㟢廣和 (toe)",
+     "year": 2024,
+     "kind": "单曲",
+     "note": "2024 年 7 月数字发行，toe 的山㟢廣和唱歌、弹吉他。封面用了摄影师佐藤健寿未发表的作品。香港 White Noise Records 出了 12 寸（WN1033），B 面是请佐藤健寿弹吉他的 IMATANI HOUSE ver.。",
+     "heard": false,
+     "fav": false,
+     "cover": {
+      "src": "/images/music/3d98d88f5ca16ade1034e0ed78bbb0d3.webp",
+      "width": 400,
+      "height": 395
+     },
+     "tracks": [
+      "ゆかしき世界 (Original Ver.)",
+      "ゆかしき世界 (Imatani House Ver.)"
+     ],
+     "stories": [
+      {
+       "index": 11,
+       "title": "〈ゆかしき世界〉：山㟢廣和来唱"
+      }
+     ]
+    }
+   ],
+   "people": [
+    {
+     "name": "今谷忠弘",
+     "role": "作曲、吉他、演唱、制作",
+     "years": "2003 至今",
+     "note": "Tadahiro Imatani，在东京长大。高中时常去王子一家叫 3D 的俱乐部，里面有滑板坡道，玩滑板的人会突然上台 DJ 或演奏，这让他很受冲击；那时听 Snuffy Smile、Badge 714 和 S.O.B、Lip Cream 一类的日本硬核。大学前后一直在玩激烈的乐队，后来觉得自己并没有那么多不满，就停了。ROSE RECORDS 和 OTOTOY 的介绍说他也为木村カエラ制作歌曲，写广告和舞台音乐；2013 年的访谈里他说前不久还在朋友开的汉堡店 Golden Brown 打工。乐队第一次演出时他站在中间，觉得不对，此后一直站在舞台边上弹。2024 年 FUJI ROCK 他还单独排了一场 DJ。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 0,
+       "title": "一个不会解散的乐队"
+      },
+      {
+       "index": 5,
+       "title": "井上雄彦、滑板和 Paranoid Park"
+      }
+     ]
+    },
+    {
+     "name": "柏倉隆史",
+     "role": "鼓",
+     "years": "2009 起",
+     "note": "toe 的鼓手。OTOTOY 的简介说他全程参加了《2009 spring/summer》，《yes?》也在。今谷在 CINRA 的访谈里说，录音上他对柏倉和录音师池内亮完全信任。柏倉和中村圭作都在木村カエラ的乐队里演奏，今谷说给カエラ写歌的机会就是这么来的。2014 年 FUJI ROCK 的报道里，那晚的鼓手是亀山雄三，不是柏倉。",
+     "projects": [
+      {
+       "name": "toe",
+       "id": null
+      },
+      {
+       "name": "sewing machine",
+       "id": null
+      }
+     ],
+     "stories": []
+    },
+    {
+     "name": "中村圭作",
+     "role": "键盘",
+     "years": "",
+     "note": "OTOTOY 列出的身份有 kowloon、stim、WUJA BIN BIN，还给 toe 和木村カエラ做现场支援。《yes?》的宣传里和柏倉、後関一起被点名。",
+     "projects": [
+      {
+       "name": "kowloon",
+       "id": null
+      },
+      {
+       "name": "stim",
+       "id": null
+      },
+      {
+       "name": "WUJA BIN BIN",
+       "id": null
+      }
+     ],
+     "stories": []
+    },
+    {
+     "name": "後関好宏",
+     "role": "萨克斯",
+     "years": "",
+     "note": "外号ゴセッキー，同时在在日ファンク、stim、WUJA BIN BIN 里吹，曾在 DATE COURSE PENTAGON ROYAL GARDEN。〈トーキョー アブストラクト スケーター #2〉混音前三天，今谷觉得少了点什么，打电话请後関在家录一段独奏，再刻成 CD-R 用 CDJ 胡乱搓碟。今谷说後関肯让人这样糟蹋自己的独奏，本身就很“另类”。",
+     "projects": [
+      {
+       "name": "在日ファンク",
+       "id": null
+      },
+      {
+       "name": "stim",
+       "id": null
+      },
+      {
+       "name": "WUJA BIN BIN",
+       "id": null
+      }
+     ],
+     "stories": []
+    },
+    {
+     "name": "曽我部恵一",
+     "role": "厂牌主理人、混音",
+     "years": "2006 起",
+     "note": "サニーデイ・サービス 的主唱，2004 年办起 ROSE RECORDS（据日文维基百科）。今谷的第一份小样就是交给他的。他为〈東京ワルツ〉做了一版 REWORK（featuring 大黒スケッチ），也为《ガウディの憂鬱》写了介绍文字。",
+     "projects": [
+      {
+       "name": "サニーデイ・サービス",
+       "id": null
+      }
+     ],
+     "stories": [
+      {
+       "index": 1,
+       "title": "交给曽我部恵一的四首小样"
+      }
+     ]
+    },
+    {
+     "name": "山㟢廣和",
+     "role": "嘉宾吉他、演唱",
+     "years": "2016 起同台",
+     "note": "toe 的吉他手兼主唱，旧官网的评语页写作山嵜廣和。今谷高中时在代代木的 Chocolate City 办活动，山㟢当时的乐队来演过，两人从那时就认识。2016 年 FUJI ROCK 山㟢和柏倉一起加入特别编制；2024 年山㟢在单曲〈ゆかしき世界〉里唱歌、弹吉他，同年 FUJI ROCK 作为嘉宾上台。",
+     "projects": [
+      {
+       "name": "toe",
+       "id": null
+      }
+     ],
+     "stories": [
+      {
+       "index": 4,
+       "title": "这家酒店建在今谷的脑子里"
+      },
+      {
+       "index": 11,
+       "title": "〈ゆかしき世界〉：山㟢廣和来唱"
+      }
+     ]
+    },
+    {
+     "name": "須永辰緒",
+     "role": "混音",
+     "years": "2006",
+     "note": "DJ。为出道 12 寸〈東京ワルツ〉做了“モダン・ジャズ入門 Remix”，评语里称他们是很有东京味道的“最酷的小编制乐队”，说他们懂爵士的规矩，又拿出最新的音像。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 2,
+       "title": "在砧公园泼油漆做封套"
+      }
+     ]
+    },
+    {
+     "name": "Yo Harding",
+     "role": "演唱",
+     "years": "2013 起",
+     "note": "官网把 Yo Harding（日文写作ヨー・ハーディング）列在乐手里。〈Succession〉由 Yo Harding 演唱；2014 年 FUJI ROCK 的报道也写到 Yo Harding 在台上。",
+     "projects": [],
+     "stories": [
+      {
+       "index": 8,
+       "title": "凌晨一点的 PYRAMID GARDEN"
+      }
+     ]
+    }
+   ],
+   "stories": [
+    {
+     "title": "一个不会解散的乐队",
+     "text": "今谷以前一直在乐队里当队长，投入很深，乐队却常为很无聊的理由散掉，比如有人失恋。他还爱把用不着的第二把吉他改派去打击乐，对方闹别扭，乐队又散了。所以他开 Hotel New Tokyo 时只定了一条：一个人起头，只要自己不退出就不会解散。他从零开始学用电脑做音乐，花了十年才做到他想要的方式，用他的话说就是“不会解散的乐队”的做法。",
+     "year": 2003,
+     "source": "OTOTOY",
+     "person": "今谷忠弘",
+     "release": "",
+     "url": "https://ototoy.jp/feature/20130612"
+    },
+    {
+     "title": "交给曽我部恵一的四首小样",
+     "text": "他用电脑先做了一份四首歌的小样，交给曽我部恵一。第二天曽我部就打来电话：要办一个厂牌，要不要出 CD？今谷说定下要出第一张之后，真正发行却拖了很久，因为一想认真做好就老觉得“哪里不对”。访谈没有说这是哪一年，只能确定是在 2003 年起步之后、2006 年出道之前。",
+     "year": 2003,
+     "source": "OTOTOY",
+     "person": "曽我部恵一",
+     "release": "",
+     "url": "https://ototoy.jp/feature/20130612"
+    },
+    {
+     "title": "在砧公园泼油漆做封套",
+     "text": "2006 年 5 月的出道 12 寸〈東京ワルツ〉附了須永辰緒和曽我部恵一的混音。須永在评语里说他们是带着东京味道的“最酷小编制”，很高兴能在出道时帮上忙。NATURAL CALAMITY 的森俊二收到唱片后写道，听说这张 12 寸的封套是在砧公园把油漆泼出来做的，看起来很好玩；森俊二还写到，周日夜里在浅草开车听《ガウディの憂鬱》，听得想整夜开下去。",
+     "year": 2006,
+     "source": "Hotel New Tokyo 旧官网（Wayback）",
+     "person": "須永辰緒",
+     "release": "東京ワルツ Remixes",
+     "url": "http://web.archive.org/web/20120623114506/http://www.hotelnewtokyo.com:80/discography_coment.html"
+    },
+    {
+     "title": "只有一条能用的碎拍",
+     "text": "2013 年回头看第一张，今谷说那是在当时技术极限上做出来的。他手里只有一张七十年代鼓 loop 的采样碟，里面觉得好的碎拍只有一条，只好原样照用，连速度都改不了。这张有一半像是家庭录音的延伸，不过现在的成员当时也参加了；唱片做出来之后像张名片，拉人入伙容易多了。",
+     "year": 2006,
+     "source": "OTOTOY",
+     "person": "",
+     "release": "ガウディの憂鬱",
+     "url": "https://ototoy.jp/feature/20130612"
+    },
+    {
+     "title": "这家酒店建在今谷的脑子里",
+     "text": "第二张发行时，曽我部恵一写道：这家酒店虽叫“新东京”，却不在赤坂、银座、六本木，而是在住在祖师谷大藏一带的今谷忠弘脑子里，所以旅游网站上查不到。toe 的山嵜廣和说，收到的 CD-R 第三首叫〈マークジェイコブス〉，山嵜还以为是暂定名；山嵜觉得这张是把《ガウディの憂鬱》打磨得更流行，让山嵜想起已经关门的惠比寿 MILK 的平日夜晚。",
+     "year": 2009,
+     "source": "Hotel New Tokyo 旧官网（Wayback）",
+     "person": "山㟢廣和",
+     "release": "2009 spring / summer",
+     "url": "http://web.archive.org/web/20120623114506/http://www.hotelnewtokyo.com:80/discography_coment.html"
+    },
+    {
+     "title": "井上雄彦、滑板和 Paranoid Park",
+     "text": "做这张 EP 的起因是 NHK《プロフェッショナル 仕事の流儀》里的井上雄彦：只有画出自己心里的东西才有真实感，挖到底会碰到不分年龄国籍的普遍的东西。今谷于是给这张定了四个关键词：井上雄彦、滑板文化、九十年代另类、Gus Van Sant。他最喜欢 Van Sant 的《Paranoid Park》，说电影、另类的气味和滑板文化在里面谁也不压谁，就那样混在一起。EP 里还有 Elliott Smith 的翻奏；今谷在 OTOTOY 的访谈里说，那首〈The White Lady Loves You More〉正是《Paranoid Park》里用过的。",
+     "year": 2010,
+     "source": "CINRA",
+     "person": "今谷忠弘",
+     "release": "トーキョー アブストラクト スケーター ep",
+     "url": "https://www.cinra.net/article/interview-2010-07-14-000000-php"
+    },
+    {
+     "title": "从〈Dawn〉改出来的免费单曲",
+     "text": "OTOTOY 的评论写到，原曲〈Dawn〉鼓点紧密、钢鼓和铜管铺得满满当当；改写后的这首从平静的吉他开始，慢慢展开，到结尾又把听的人突然拉回现实。同一篇还提到，地震之后乐队加入了 Candle JUNE 发起的“LOVE FOR NIPPON”。",
+     "year": 2011,
+     "source": "OTOTOY",
+     "person": "",
+     "release": "切り取られた時代のフェイク、その先にあるモノ。",
+     "url": "https://ototoy.jp/feature/20110529"
+    },
+    {
+     "title": "“冒险、美丽、刺激而叛逆”",
+     "text": "有人在演出现场对今谷说：“今ちゃん你反正是做时髦音乐的吧？”他很恼火。正好在《美術手帖》上读到摄影师 Ryan McGinley 说自己作品的主题是冒险、美丽、刺激而叛逆，觉得说中了自己。另一个刺激是 James Blake 的现场，那种电贝斯弹不出来、低到让人难受的低音。他于是放下对乐队编制的执着，在〈Succession〉里用了合成器贝斯。这次他认真做了小样再交给大家，没有排练就录完了。他开玩笑说这是 Kip Hanrahan 式的做法：乐队靠成员运转，哪天自己被踢下台也不奇怪。",
+     "year": 2013,
+     "source": "OTOTOY",
+     "person": "",
+     "release": "yes?",
+     "url": "https://ototoy.jp/feature/20130612"
+    },
+    {
+     "title": "凌晨一点的 PYRAMID GARDEN",
+     "text": "FUJI ROCK '14 的第二晚，他们在 Candle JUNE 布置的 PYRAMID GARDEN 演出，台前点满大大小小的蜡烛。台上是今谷、贝斯高橋充、鼓手亀山雄三、打击乐高田陽平、键盘中村圭作、演唱 Yo Harding，以及後関好宏、本澤賢士和松本浩典三支管乐。曲目从〈カルトヒーロー〉开始，经过〈マッドサイエンティスト〉〈Ebony and Ivory〉，以〈Succession〉和〈Bison〉收尾。撰稿人ノグチアキヒロ说，白衬衫的成员像童话里的小人乐团，整场像一场夜里的晚宴。",
+     "year": 2014,
+     "source": "FUJIROCK EXPRESS（Wayback）",
+     "person": "Yo Harding",
+     "release": "yes?",
+     "url": "http://web.archive.org/web/20230531111147/http://fujirockexpress.net/14/p_6094"
+    },
+    {
+     "title": "FUJI ROCK '18 和限期免费的《Bison EP》",
+     "text": "2018 年 7 月，ROSE RECORDS 宣布乐队 7 月 29 日在 FUJI ROCK 的 PYRAMID GARDEN 演出，同时放出限期免费的《Bison EP》。截止日期 ROSE 写 7 月 26 日，OTOTOY 的新闻写到 7 月 29 日。三首都是旧曲新做：Achico 演唱的〈Bison〉、律动换过的〈Succession (Re:work)〉，加上由〈Dawn〉改成的那首。封面由涂鸦作者 MAW 绘制，〈Succession (Re:work)〉的 MV 由影像导演 Tomoko Mikanagi 拍摄。",
+     "year": 2018,
+     "source": "ROSE RECORDS",
+     "person": "",
+     "release": "Bison EP",
+     "url": "https://rose-records.jp/2018/07/_fuji_rock_festival_18epmv.html"
+    },
+    {
+     "title": "和 Keishi Tanaka 重录〈Let me turn you on〉",
+     "text": "2023 年 9 月，他们宣布与创作歌手 Keishi Tanaka 合作重录〈Let me turn you on〉，9 月 27 日只在数字平台发行。OTOTSU 形容这首以乐队一贯的都市质感为底，人声淡淡地混进去，有夏末的感觉。宣布的第二天（9 月 2 日），两组人在涩谷 CLUB QUATTRO 的 T.K.H.R.NIW 二十周年活动上同台，同场还有 toe。",
+     "year": 2023,
+     "source": "OTOTSU（Wayback）",
+     "person": "",
+     "release": "Let me turn you on 2023 (feat. Keishi Tanaka)",
+     "url": "http://web.archive.org/web/20260808103016/https://www.oto-tsu.jp/features/archives/12991"
+    },
+    {
+     "title": "〈ゆかしき世界〉：山㟢廣和来唱",
+     "text": "2024 年的新单曲请 toe 的山㟢廣和唱歌、弹吉他。官网说这首在都市质感里带一点后摇的气息，并把今谷的主题写成“冒险、美丽、普遍而反抗”，和 2013 年访谈里的说法差了两个词。封面是专拍“奇界遗产”的摄影师佐藤健寿未发表的照片；香港的 White Noise Records 出了 12 寸，B 面的 IMATANI HOUSE ver. 请佐藤健寿弹吉他，官网说是一首“无国籍的舞曲”。",
+     "year": 2024,
+     "source": "Hotel New Tokyo 官网",
+     "person": "山㟢廣和",
+     "release": "ゆかしき世界 feat. 山㟢廣和 (toe)",
+     "url": "https://hotelnewtokyo.net/2024/08/20/169/"
+    }
+   ],
+   "shows": [
+    {
+     "date": "2025-03-09",
+     "city": "东京（世田谷）",
+     "venue": "NORDISK CAMP SUPPLY STORE SETAGAYA",
+     "note": "店铺活动，今谷忠弘与アチコ演出，免费入场"
+    },
+    {
+     "date": "2025-03-30",
+     "city": "藤泽（江之岛）",
+     "venue": "Enoshima Diner OPPA-LA",
+     "note": "啤酒发布派对，今谷忠弘列在 DJ 一栏"
+    },
+    {
+     "date": "2025-06-29",
+     "city": "东京",
+     "venue": "代代木公园活动广场",
+     "note": "能登赈灾活动 LOVE FOR NOTO Song of the Earth，今谷个人弹吉他"
+    },
+    {
+     "date": "2025-07-11",
+     "city": "东京",
+     "venue": "Zepp Shinjuku",
+     "note": "HELLO INDIE 2025，和 Do Make Say Think、LITE 三组同台，随意付费；官网能查到的最近一场乐队演出"
+    },
+    {
+     "date": "2025-09-13",
+     "city": "东京",
+     "venue": "渋谷 CLUB QUATTRO",
+     "note": "NEVER ENDING HOMIES feat. SNOW MONKEY BEER LIVE，今谷忠弘 DJ"
+    },
+    {
+     "date": "2025-11-07",
+     "city": "横滨",
+     "venue": "Arena Bar 7（K アリーナ横浜 7 楼）",
+     "note": "柏倉隆史 & 中村圭作 LIVE，今谷忠弘做嘉宾 DJ"
+    },
+    {
+     "date": "2025-11-16",
+     "city": "东京",
+     "venue": "新代田 FEVER",
+     "note": "活动 GIGANTOR，今谷忠弘 DJ；同场有 stim 和 タカハシミツル GROUP"
+    },
+    {
+     "date": "2026-05-16",
+     "city": "藤泽（江之岛）",
+     "venue": "Enoshima Diner OPPA-LA",
+     "note": "SPACE COLONY KIDS 专场，今谷忠弘 DJ，免费入场"
+    },
+    {
+     "date": "2026-11-05",
+     "city": "东京",
+     "venue": "BnA_WALL",
+     "note": "BnA MUSIC SELECTORS 2026 秋季歌单发布派对，今谷忠弘是这一季的选曲人"
+    }
+   ],
+   "shows_checked": "2026-11-27",
+   "shows_source": "Hotel New Tokyo 官网 NEWS（hotelnewtokyo.net/news/）",
+   "links": [
+    {
+     "id": "jun-miyake",
+     "name": "三宅純",
+     "score": 6,
+     "reasons": [
+      "同样来自日本",
+      "都是 爵士",
+      "声音上都有 采样拼贴",
+      "气质都偏 梦幻、怀旧"
+     ]
+    },
+    {
+     "id": "air",
+     "name": "Air",
+     "score": 6,
+     "reasons": [
+      "都是 Downtempo",
+      "声音上都有 Rhodes 电钢琴",
+      "气质都偏 梦幻、松弛、怀旧"
+     ]
+    },
+    {
+     "id": "yura-yura-teikoku",
+     "name": "ゆらゆら帝国（摇摆帝国）",
+     "score": 4,
+     "reasons": [
+      "同在东京",
+      "气质都偏 松弛"
+     ]
+    },
+    {
+     "id": "cornelius",
+     "name": "Cornelius",
+     "score": 4,
+     "reasons": [
+      "同在东京",
+      "声音上都有 采样拼贴"
+     ]
+    },
+    {
+     "id": "beach-house",
+     "name": "Beach House",
+     "score": 4,
+     "reasons": [
+      "声音上都有 鼓机",
+      "气质都偏 忧郁、梦幻",
+      "成立时间只差 1 年"
+     ]
+    },
+    {
+     "id": "maya-ongaku",
+     "name": "maya ongaku",
+     "score": 4,
+     "reasons": [
+      "同样来自日本",
+      "声音上都有 鼓机",
+      "气质都偏 梦幻、松弛"
+     ]
+    },
+    {
+     "id": "ogre-you-asshole",
+     "name": "Ogre You Asshole",
+     "score": 3,
+     "reasons": [
+      "同样来自日本",
+      "气质都偏 松弛",
+      "成立时间只差 2 年"
+     ]
+    },
+    {
+     "id": "yol-aularong",
+     "name": "Yol Aularong",
+     "score": 2,
+     "reasons": [
+      "都是 放克"
+     ]
+    }
+   ],
+   "leads": [
+    {
+     "name": "toe",
+     "why": "鼓手柏倉隆史是长期成员，吉他手山㟢廣和 2024 年在〈ゆかしき世界〉里演唱"
+    },
+    {
+     "name": "曽我部恵一",
+     "why": "ROSE RECORDS 的主理人，签下他们，还给〈東京ワルツ〉做了混音"
+    },
+    {
+     "name": "stim",
+     "why": "中村圭作、後関好宏和打击乐手高田陽平都在这支乐队里"
+    },
+    {
+     "name": "在日ファンク",
+     "why": "萨克斯手後関好宏所在的另一支乐队"
+    },
+    {
+     "name": "キセル",
+     "why": "〈ローラースケート☆ドリーム2〉的 12 寸里有一版和他们合作的自混音"
+    },
+    {
+     "name": "ランタンパレード",
+     "why": "ROSE RECORDS 的厂牌伙伴，一起出过分轨 12 寸《Till You Learn》"
+    },
+    {
+     "name": "Keishi Tanaka",
+     "why": "2023 年合作重录〈Let me turn you on〉"
+    },
+    {
+     "name": "木村カエラ",
+     "why": "今谷忠弘为她 2012 年的专辑《Sync》制作了〈MY WAY〉"
+    },
+    {
+     "name": "Elliott Smith",
+     "why": "受其影响"
+    },
+    {
+     "name": "James Blake",
+     "why": "受其影响"
+    },
+    {
+     "name": "Vincent Gallo",
+     "why": "受其影响"
+    },
+    {
+     "name": "Kip Hanrahan",
+     "why": "受其影响"
+    },
+    {
+     "name": "Helmet",
+     "why": "受其影响"
+    },
+    {
+     "name": "Us3",
+     "why": "受其影响"
+    }
+   ],
+   "timeline": {
+    "left": 68.83,
+    "width": 29.87,
+    "dots": [
+     {
+      "at": 68.83,
+      "year": 2003,
+      "title": "一个不会解散的乐队"
+     },
+     {
+      "at": 68.83,
+      "year": 2003,
+      "title": "交给曽我部恵一的四首小样"
+     },
+     {
+      "at": 72.73,
+      "year": 2006,
+      "title": "在砧公园泼油漆做封套"
+     },
+     {
+      "at": 72.73,
+      "year": 2006,
+      "title": "只有一条能用的碎拍"
+     },
+     {
+      "at": 76.62,
+      "year": 2009,
+      "title": "这家酒店建在今谷的脑子里"
+     },
+     {
+      "at": 77.92,
+      "year": 2010,
+      "title": "井上雄彦、滑板和 Paranoid Park"
+     },
+     {
+      "at": 79.22,
+      "year": 2011,
+      "title": "从〈Dawn〉改出来的免费单曲"
+     },
+     {
+      "at": 81.82,
+      "year": 2013,
+      "title": "“冒险、美丽、刺激而叛逆”"
+     },
+     {
+      "at": 83.12,
+      "year": 2014,
+      "title": "凌晨一点的 PYRAMID GARDEN"
+     },
+     {
+      "at": 88.31,
+      "year": 2018,
+      "title": "FUJI ROCK '18 和限期免费的《Bison EP》"
+     },
+     {
+      "at": 94.81,
+      "year": 2023,
+      "title": "和 Keishi Tanaka 重录〈Let me turn you on〉"
+     },
+     {
+      "at": 96.1,
+      "year": 2024,
+      "title": "〈ゆかしき世界〉：山㟢廣和来唱"
      }
     ]
    }
@@ -13153,6 +14257,16 @@
      "reasons": [
       "气质都偏 忧郁",
       "都关联到 爱情、心碎"
+     ]
+    },
+    {
+     "id": "hotel-new-tokyo",
+     "name": "Hotel New Tokyo",
+     "score": 4,
+     "reasons": [
+      "声音上都有 鼓机",
+      "气质都偏 梦幻、忧郁",
+      "成立时间只差 1 年"
      ]
     },
     {
@@ -15320,6 +16434,16 @@
      ]
     },
     {
+     "id": "hotel-new-tokyo",
+     "name": "Hotel New Tokyo",
+     "score": 4,
+     "reasons": [
+      "同样来自日本",
+      "声音上都有 鼓机",
+      "气质都偏 松弛、梦幻"
+     ]
+    },
+    {
      "id": "jun-miyake",
      "name": "三宅純",
      "score": 2.5,
@@ -16046,6 +17170,13 @@
       "score": 2,
       "reasons": [
        "都是 迷幻摇滚"
+      ]
+     },
+     {
+      "id": "hotel-new-tokyo",
+      "score": 2,
+      "reasons": [
+       "都是 放克"
       ]
      },
      {
@@ -17686,6 +18817,16 @@
       ]
      },
      {
+      "id": "hotel-new-tokyo",
+      "score": 6,
+      "reasons": [
+       "同样来自日本",
+       "都是 爵士",
+       "声音上都有 采样拼贴",
+       "气质都偏 怀旧、梦幻"
+      ]
+     },
+     {
       "id": "air",
       "score": 4.0,
       "reasons": [
@@ -17908,6 +19049,14 @@
       ]
      },
      {
+      "id": "hotel-new-tokyo",
+      "score": 4,
+      "reasons": [
+       "同在东京",
+       "气质都偏 松弛"
+      ]
+     },
+     {
       "id": "boy-harsher",
       "score": 4,
       "reasons": [
@@ -18060,6 +19209,14 @@
        "声音上都有 采样拼贴",
        "气质都偏 精密",
        "都用日语、英语演唱"
+      ]
+     },
+     {
+      "id": "hotel-new-tokyo",
+      "score": 4,
+      "reasons": [
+       "同在东京",
+       "声音上都有 采样拼贴"
       ]
      },
      {
@@ -18241,6 +19398,15 @@
        "Beats Per Minute 的乐评说《Nothing Space Music》里有 Air 的影子",
        "声音上都有 模拟合成器",
        "气质都偏 松弛、梦幻"
+      ]
+     },
+     {
+      "id": "hotel-new-tokyo",
+      "score": 6,
+      "reasons": [
+       "都是 Downtempo",
+       "声音上都有 Rhodes 电钢琴",
+       "气质都偏 松弛、怀旧、梦幻"
       ]
      },
      {
@@ -18498,6 +19664,15 @@
       ]
      },
      {
+      "id": "hotel-new-tokyo",
+      "score": 3,
+      "reasons": [
+       "同样来自日本",
+       "气质都偏 松弛",
+       "成立时间只差 2 年"
+      ]
+     },
+     {
       "id": "camedor",
       "score": 3,
       "reasons": [
@@ -18545,6 +19720,208 @@
       "score": 2,
       "reasons": [
        "都是 迷幻摇滚"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "hotel-new-tokyo",
+    "name": "Hotel New Tokyo",
+    "where": "东京，日本",
+    "years": "2003 至今",
+    "formed": 2003,
+    "ended": null,
+    "status": "like",
+    "note": "听过《ガウディの憂鬱》。\n2003 年吉他手今谷忠弘一个人起头的项目，后来以乐队编制演出。音乐以器乐为主，钢鼓、Rhodes 电钢琴、萨克斯和小号搭在松弛的律动上，各家介绍都说它横跨爵士、放克、碎拍和摇滚；官网自己的说法是“另类摇滚乐队”，Last.fm 则叫它日本的爵士/器乐项目。\n唱片几乎都由曽我部恵一的 ROSE RECORDS 发行。乐手多是今谷相识十年以上的朋友，包括 toe 的鼓手柏倉隆史、键盘中村圭作和萨克斯後関好宏。OTOTOY 的简介说首张《ガウディの憂鬱》以“忧郁又超现实的世界观”受到注意。\n第三张《yes?》（2013）之后没有再出录音室专辑，但 2018、2023、2024 年都有新单曲，最近一首是 2024 年 7 月的〈ゆかしき世界〉，同月还上了 FUJI ROCK。\n还在演出，但没有查到巡演：官网能查到的最近一场乐队演出是 2025 年 7 月 11 日新宿 Zepp 的 HELLO INDIE 2025，和 Do Make Say Think、LITE 同台。此后官网列的多是今谷忠弘个人的 DJ 或客串（名字后面带着乐队名），最近一次是 2026 年 11 月 5 日 BnA_WALL 的歌单发布派对；截至 2026 年 11 月 27 日，官网没有公布之后的日期。官网列的 X 和 Instagram 都是今谷的个人账号（tadahiroimatani），没有找到 Bandcamp。",
+    "values": {
+     "country": [
+      "日本"
+     ],
+     "city": [
+      "东京"
+     ],
+     "genres": [
+      "爵士",
+      "放克",
+      "Downtempo",
+      "器乐"
+     ],
+     "scenes": [
+      "东京独立场景"
+     ],
+     "labels": [
+      "ROSE RECORDS",
+      "White Noise Records",
+      "Niw! Records"
+     ],
+     "members": [
+      "今谷忠弘",
+      "柏倉隆史",
+      "中村圭作",
+      "後関好宏",
+      "高田陽平",
+      "高橋充",
+      "ハンチョー",
+      "Yo Harding"
+     ],
+     "producers": [
+      "今谷忠弘"
+     ],
+     "influences": [
+      "Elliott Smith",
+      "James Blake",
+      "Vincent Gallo",
+      "Kip Hanrahan",
+      "Helmet",
+      "Us3"
+     ],
+     "sound": [
+      "钢鼓",
+      "Rhodes 电钢琴",
+      "鼓机",
+      "碎拍",
+      "铜管",
+      "采样拼贴"
+     ],
+     "moods": [
+      "忧郁",
+      "梦幻",
+      "松弛",
+      "怀旧"
+     ],
+     "themes": [
+      "东京",
+      "滑板文化",
+      "九十年代另类",
+      "Gus Van Sant"
+     ],
+     "x:翻唱过": [
+      "Elliott Smith"
+     ]
+    },
+    "counts": {
+     "releases": 12,
+     "people": 8,
+     "stories": 12
+    },
+    "stories": [
+     {
+      "year": 2003,
+      "title": "一个不会解散的乐队"
+     },
+     {
+      "year": 2003,
+      "title": "交给曽我部恵一的四首小样"
+     },
+     {
+      "year": 2006,
+      "title": "在砧公园泼油漆做封套"
+     },
+     {
+      "year": 2006,
+      "title": "只有一条能用的碎拍"
+     },
+     {
+      "year": 2009,
+      "title": "这家酒店建在今谷的脑子里"
+     },
+     {
+      "year": 2010,
+      "title": "井上雄彦、滑板和 Paranoid Park"
+     },
+     {
+      "year": 2011,
+      "title": "从〈Dawn〉改出来的免费单曲"
+     },
+     {
+      "year": 2013,
+      "title": "“冒险、美丽、刺激而叛逆”"
+     },
+     {
+      "year": 2014,
+      "title": "凌晨一点的 PYRAMID GARDEN"
+     },
+     {
+      "year": 2018,
+      "title": "FUJI ROCK '18 和限期免费的《Bison EP》"
+     },
+     {
+      "year": 2023,
+      "title": "和 Keishi Tanaka 重录〈Let me turn you on〉"
+     },
+     {
+      "year": 2024,
+      "title": "〈ゆかしき世界〉：山㟢廣和来唱"
+     }
+    ],
+    "links": [
+     {
+      "id": "jun-miyake",
+      "score": 6,
+      "reasons": [
+       "同样来自日本",
+       "都是 爵士",
+       "声音上都有 采样拼贴",
+       "气质都偏 梦幻、怀旧"
+      ]
+     },
+     {
+      "id": "air",
+      "score": 6,
+      "reasons": [
+       "都是 Downtempo",
+       "声音上都有 Rhodes 电钢琴",
+       "气质都偏 梦幻、松弛、怀旧"
+      ]
+     },
+     {
+      "id": "yura-yura-teikoku",
+      "score": 4,
+      "reasons": [
+       "同在东京",
+       "气质都偏 松弛"
+      ]
+     },
+     {
+      "id": "cornelius",
+      "score": 4,
+      "reasons": [
+       "同在东京",
+       "声音上都有 采样拼贴"
+      ]
+     },
+     {
+      "id": "beach-house",
+      "score": 4,
+      "reasons": [
+       "声音上都有 鼓机",
+       "气质都偏 忧郁、梦幻",
+       "成立时间只差 1 年"
+      ]
+     },
+     {
+      "id": "maya-ongaku",
+      "score": 4,
+      "reasons": [
+       "同样来自日本",
+       "声音上都有 鼓机",
+       "气质都偏 梦幻、松弛"
+      ]
+     },
+     {
+      "id": "ogre-you-asshole",
+      "score": 3,
+      "reasons": [
+       "同样来自日本",
+       "气质都偏 松弛",
+       "成立时间只差 2 年"
+      ]
+     },
+     {
+      "id": "yol-aularong",
+      "score": 2,
+      "reasons": [
+       "都是 放克"
       ]
      }
     ]
@@ -18724,6 +20101,15 @@
       "reasons": [
        "气质都偏 忧郁",
        "都关联到 爱情、心碎"
+      ]
+     },
+     {
+      "id": "hotel-new-tokyo",
+      "score": 4,
+      "reasons": [
+       "声音上都有 鼓机",
+       "气质都偏 梦幻、忧郁",
+       "成立时间只差 1 年"
       ]
      },
      {
@@ -19185,6 +20571,15 @@
        "声音上都有 重复律动",
        "气质都偏 松弛",
        "都用日语演唱"
+      ]
+     },
+     {
+      "id": "hotel-new-tokyo",
+      "score": 4,
+      "reasons": [
+       "同样来自日本",
+       "声音上都有 鼓机",
+       "气质都偏 松弛、梦幻"
       ]
      },
      {
